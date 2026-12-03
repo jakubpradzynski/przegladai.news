@@ -42,9 +42,11 @@ i z polskiego streszczenia globalnego badania EY (Mam Startup) — tag zostaje, 
 instytucji, rynku lub prawa (Trasti, Żabka Jush, Politechnika Lubelska).
 
 ### Za paywallem
-**Oznaczenie idzie na koniec opisu jako „ [Za paywallem]”, nie do pola `Tagi`** (Kuba robi tak w Substacku
-od #39 i #45 — 2×). Tag `Za paywallem` nie trafia do `Tagi`. **Wyjątek:** gdy link jest odblokowany (np. NYT z `unlocked_article_code`),
-dopisku nie dajemy — w #46 Kuba usunął „[Za paywallem]” z opisu odblokowanego tekstu NYT, a w #47 z opisu Reutersa, którego pełny tekst był czytelny w Chrome (2×). **Dopisek tylko wtedy, gdy kluczowa część tekstu jest naprawdę zamknięta** (WSJ z urwanym tekstem, Bloomberg, Pragmatic Engineer); Reuters i NYT, gdy da się przeczytać całość — bez dopisku.
+**Oznaczenie idzie do pola `Tagi` jako `Za paywallem` (po innych tagach: `Bliżej technologii, Za paywallem`), nie jako dopisek w opisie.**
+W #49 Kuba 2× usunął „ [Za paywallem]” z końca opisu (Pragmatic Engineer o Rampie, Engineering Leadership o Stripe/OpenAI/Spotify)
+i dodał tag `Za paywallem` — to odwraca regułę z #39 i #45 (dopisek zamiast tagu); wygrywa nowsza. Opis nie zawiera już znacznika paywalla.
+**Wyjątek:** gdy link jest odblokowany (np. NYT z `unlocked_article_code`) albo pełny tekst da się przeczytać w Chrome (Reuters), tagu nie dajemy
+(w #46 i #47 Kuba usuwał oznaczenie z takich opisów). **Tag tylko wtedy, gdy kluczowa część tekstu jest naprawdę zamknięta** (WSJ z urwanym tekstem, Bloomberg, Pragmatic Engineer, płatne wydania Engineering Leadership).
 Treść w całości lub w kluczowej części tylko dla płacących. Typowo: płatne wydania
 The Pragmatic Engineer i Engineering Leadership, WSJ, Forbes, Reuters (część),
 Bloomberg, The Information. Uwaga na pisownię: `Za paywallem` (w #35 była literówka „Za paywałem”).

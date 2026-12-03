@@ -96,7 +96,7 @@ Nie dodajemy spekulacji. Gdy strony nie da się odczytać, nie zgadujemy (reguł
 - Przy wideo i podcastach: kto rozmawia (rola, nie tylko nazwisko), 2–3 konkretne wątki, kto skorzysta.
 - Bez uwag o tym, jak powstał opis i o czasie trwania demonstracji w odcinku – idzie do pola `Uwagi`.
 - Przy tekstach za paywallem nie udawać, że przeczytało się całość – opisywać to, co widać. Samego paywalla
-  nie komentujemy w treści opisu; oznaczenie to dopisek „ [Za paywallem]” na samym końcu opisu (zamiast tagu, #39 i #45); nie dopisujemy go przy linkach odblokowanych (NYT z `unlocked_article_code`, #46).
+  nie komentujemy w treści opisu; oznaczenie to tag `Za paywallem` w polu `Tagi`, a nie dopisek w opisie (od #49: Kuba 2× przeniósł „[Za paywallem]” z opisu do tagu; wcześniej, #39 i #45, było odwrotnie); nie dajemy go przy linkach odblokowanych (NYT z `unlocked_article_code`, #46).
 - Bez słów względnego czasu („dziś”, „wczoraj”, „w tym tygodniu”) – wydanie czyta się później.
 - **Bez zdań o braku informacji w źródle, o wiarygodności źródła i o ograniczeniach badania** (Kuba wycinał je
   w #39–#44: „Wartość transakcji nie została ujawniona”, „bez niezależnej weryfikacji”, „typowo marketingowy”,
@@ -141,6 +141,7 @@ Pełniejsza lista wzorców AI: skill `humanizer-pl`.
 
 _(uzupełnia `ucz-sie` na podstawie dziennika)_
 
+- #49 Opis (Ramp/Pragmatic Engineer, Stripe/OpenAI/Spotify/Engineering Leadership): usunięte „ [Za paywallem]” z końca opisu, a w `Tagi` dodane „Za paywallem” — paywall jako tag, nie dopisek (2×; odwrócenie reguły z #39/#45).
 - #46 Opis (Fowler/Thoughtworks): „Matteo Vaccari z Thoughtworks na martinfowler.com przekonuje” → „…z Thoughtworks przekonuje” — nazwa serwisu pomijana (jak nazwa bloga; 1×).
 - #46 Opis (Spotify, 3 PM-owie): usunięte zdanie o najlepszym wyniku roku zespołu modelu (uzgodniony pomiar przed architekturą) — poboczna ilustracja przed ostatnim wątkiem; opis kończy się główną tezą (kolejny raz po #43–#45 skracanie końcówki).
 - #47 Opis (Gemini Robotics 2.5): usunięte ostatnie zdanie „Jeśli śledzisz robotykę, to znak, że roboty ogólnego przeznaczenia wchodzą do fabryk.” — ogólny wniosek „to znak, że…” bez konkretnego działania (2× po #45; dopisane do listy „Nie używać”); opis kończy się na fakcie („Model trafia na razie do partnerów DeepMind.”).
