@@ -187,7 +187,8 @@
             "uwaga": "Brak rozbieżności. Drobne uwagi: (1) wątek X pisze 'wraca na stanowisko prezesa', LinkedIn 'prezesa i CEO' - warto ujednolicić na 'prezesa i CEO'; (2) post nie wspomina, że Huang wcześniej zrezygnował (12.11), więc 'wraca' bez kontekstu - opcjonalnie dodać; (3) kluczowe liczby o Claude Ship pochodzą wyłącznie od Anthropic i są oznaczone 'dane firmy'; (4) pytanie na końcu dotyczy wątku Claude Ship, nie hipotezy Riemanna - post jest wielotematyczny, więc dopuszczalne."
           }
         ]
-      }
+      },
+      "opublikowano": true
     },
     {
       "id": "t1",
@@ -917,7 +918,7 @@
         "infografika_plik": "obrazki/t4.png",
         "plik": "obrazki/t4.png"
       },
-      "termin": "2026-12-03 08:30",
+      "termin": "2026-11-29 09:00",
       "fakty": [
         "[weryfikacja] Cały artykuł epochal.com/blog/introducing-epochal odczytano w Chrome (WebFetch zwraca tylko tytuł): „indexed over a trillion pages … 30 years of history, with granularity down to the minute”; Time Portal to „time gated sandbox”, w którym agent może „search and browse the Internet exactly as it existed on a past date”; założyciele m.in. Guodong Zhang, Zihang Dai, Manuel Kroiss z zespołu założycielskiego xAI; cel: uczyć na punktowych problemach z przeszłości, bez wiedzy o tym, jak historia się skończyła.",
         "Zastosowania (dokumentacja przed zmianą API, cennik konkurenta, decyzja) to własne pomysły, w poście oznaczone jako takie."
@@ -1029,7 +1030,8 @@
             "uwaga": "Liczby, okres (30 lat), jednostka (minuta) i podmioty spójne w LinkedIn, X, infografice i memie; pytanie końcowe dotyczy tezy (cofnięty widok sieci). Jedyny drobny problem: 'To młoda firma' bez źródła. Cały post opiera się na jednym źródle (strona firmy)."
           }
         ]
-      }
+      },
+      "opublikowano": true
     },
     {
       "id": "t7",
@@ -1038,7 +1040,7 @@
       "link_newsa": "https://x.com/ubereng/status/2125008806249930999?a=k2tu-eTcykp4pWh21as",
       "tytul_newsa": "Uber ocenia milion wywołań agentowych skilli miesięcznie: jak zarządza 5 tysiącami skilli",
       "kat": "Tekst Ubera pokazuje, jak firma zarządza skillami agentów jak kodem (Git, linter, ewaluacje), a wiele z tego da się przełożyć na prywatne używanie AI.",
-      "linkedin": "Rok temu Uber miał w firmie jeden skill dla agentów AI, a dziś ma ich ponad 5000, a w jednym miesiącu agenci wywołali je ponad milion razy.\n\nSkill to plik Markdown, który uczy agenta jednej konkretnej pracy, na przykład zapytań do hurtowni danych albo przeglądu pull requesta. Uber opisał na swoim blogu inżynierskim, jak tym zarządza. Skille leżą we wspólnym repozytorium Git, więc każdy ma właściciela, review i historię zmian. Zespół może opublikować własny skill po jednej akceptacji i przejściu CI, a każdą zmianę w tych najpopularniejszych sprawdza zespół platformy.\n\nNajbardziej interesuje mnie jakość. Linter wymaga ponumerowanych kroków, w każdym konkretnego polecenia i sprawdzenia wyniku przed następnym krokiem, a do tego sekcji z obsługą błędów. Do testów Uber używa głównie prawdziwych promptów i ocenia nie tylko wynik, ale też to, czy agent użył właściwych narzędzi we właściwej kolejności. Jest też ablacja: te same prompty uruchamia się ze skillem i bez niego, a ślepy sędzia wybiera lepszą odpowiedź. Dla skilla do zapytań w hurtowni wygrał on w 87% takich porównań.\n\nPodoba mi się też, że agenci sami zgłaszają „papercuts”, czyli drobne problemy napotkane przy skillu: co próbowali zrobić, czego się spodziewali i co poszło nie tak. W trzy miesiące zebrały się tysiące zgłoszeń, a setki już naprawiono.\n\nZapoznałbym się z tym tekstem w całości, bo pokazuje, jak firma naprawdę pracuje z agentami, a wiele da się przełożyć na prywatne używanie AI. Po pierwsze, własne instrukcje i pliki w rodzaju CLAUDE.md warto trzymać z historią zmian. Po drugie, co jakiś czas sprawdzić, czy instrukcja coś daje, czyli uruchomić to samo zadanie z nią i bez niej, bo Uber zauważa, że przy nowszych modelach nadmiar instrukcji może szkodzić. Po trzecie, każdą wpadkę AI zapisać jako przypadek do ponownego sprawdzenia.\n\nW zespole zadałbym sobie podobne pytanie jeszcze zanim skilli zrobi się dużo: kto za który odpowiada i po czym poznamy, że przestał działać.\n\nCzy Twój zespół ma już wspólne skille albo instrukcje dla agentów i kto za nie odpowiada?",
+      "linkedin": "Rok temu Uber miał w firmie jeden skill dla agentów AI, a dziś ma ich ponad 5000, a w jednym miesiącu agenci wywołali je ponad milion razy.\n\nSkill to plik Markdown, który uczy agenta jednej konkretnej pracy, na przykład zapytań do hurtowni danych albo przeglądu pull requesta. Uber opisał na swoim blogu inżynierskim, jak tym zarządza. Skille leżą we wspólnym repozytorium Git, więc każdy ma właściciela, review i historię zmian. Zespół może opublikować własny skill po jednej akceptacji i przejściu CI, a każdą zmianę w tych najpopularniejszych sprawdza zespół platformy.\n\nNajbardziej interesuje mnie jakość. Linter wymaga ponumerowanych kroków, w każdym konkretnego polecenia i sprawdzenia wyniku przed następnym krokiem, a do tego sekcji z obsługą błędów. Do testów Uber używa głównie prawdziwych promptów i ocenia nie tylko wynik, ale też to, czy agent użył właściwych narzędzi we właściwej kolejności. Jest też ablacja: te same prompty uruchamia się ze skillem i bez niego, a \"ślepy sędzia\" wybiera lepszą odpowiedź. Dla skilla do zapytań w hurtowni wygrał on w 87% takich porównań.\n\nPodoba mi się też, że agenci sami zgłaszają „papercuts”, czyli drobne problemy napotkane przy skillu: co próbowali zrobić, czego się spodziewali i co poszło nie tak. W trzy miesiące zebrały się tysiące zgłoszeń, a setki już naprawiono.\n\nPolecam zapoznać się z tym tekstem w całości, bo pokazuje, jak firma naprawdę pracuje z agentami, a wiele da się przełożyć na prywatne używanie AI. Po pierwsze, własne instrukcje i pliki w rodzaju CLAUDE.md warto trzymać z historią zmian. Po drugie, co jakiś czas sprawdzić, czy instrukcja coś daje, czyli uruchomić to samo zadanie z nią i bez niej, bo Uber zauważa, że przy nowszych modelach nadmiar instrukcji może szkodzić. Po trzecie, każdą wpadkę AI zapisać jako przypadek do ponownego sprawdzenia.\n\nW zespole zadałbym sobie podobne pytanie jeszcze zanim skilli zrobi się dużo: kto za który odpowiada i po czym poznamy, że przestał działać.\n\nCzy Twój zespół ma już wspólne skille albo instrukcje dla agentów i kto za nie odpowiada?",
       "komentarz": "Pełny przegląd tygodnia w #48 PrzeglądAI: https://przegladai.substack.com/p/wydanie-48-hipoteza-riemanna-claude-ship-i-powrot-huanga-do-nvidii\nŹródło: https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/ (wątek Ubera na X: https://x.com/ubereng/status/2125008806249930999)",
       "x": [
         "W październiku 2025 Uber miał jeden skill dla agentów AI. Dziś ma ich ponad 5000, a w jednym miesiącu agenci wywołali je ponad milion razy. Skill to plik Markdown, który uczy agenta jednej konkretnej pracy.",
@@ -1066,7 +1068,7 @@
         "infografika_plik": "obrazki/t7.png",
         "plik": "obrazki/t7.png"
       },
-      "termin": "2026-12-03 20:00",
+      "termin": "2026-12-01 17:30",
       "fakty": [
         "Jeden skill w październiku 2025, ponad 5000 w rok, ponad 1 mln wywołań w jednym miesiącu: blog Ubera (uber.com/us/en/blog/optimizing-ubers-agent-skills/). Artykuł na X był za paywallem (402), treść potwierdzona na blogu.",
         "Skill = plik Markdown uczący agenta jednego workflow: opis z wydania i podsumowania bloga.",
@@ -1184,7 +1186,8 @@
             "uwaga": "Po poprawce LinkedIn i X mówią to samo (5000+, ponad milion w jednym miesiącu, 87%, tysiące/setki papercuts). Opinie Kuby oddzielone od faktów, pytanie końcowe pasuje do tezy. Infografika „5000+ od jednego w październiku 2025” zgodna ze źródłem."
           }
         ]
-      }
+      },
+      "opublikowano": true
     },
     {
       "id": "w-1lkhu",
@@ -1530,6 +1533,9 @@
     "wskazowka:t7:d798370a",
     "zmiana:glowny:linkedin:14f36a0b",
     "zmiana:t4:linkedin:38819215",
-    "zmiana:t6:linkedin:bcbc1b49"
+    "zmiana:t4:termin:7bf5c5c3",
+    "zmiana:t6:linkedin:bcbc1b49",
+    "zmiana:t7:linkedin:2b2cf10a",
+    "zmiana:t7:termin:a344f203"
   ]
 }

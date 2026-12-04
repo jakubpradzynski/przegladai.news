@@ -220,9 +220,7 @@ Każdy post ma propozycję obrazka; Kuba wybiera, co publikuje (`obrazek.wybrany
 
 _(uzupełnia `ucz-sie` na podstawie dziennika — etap `social`)_
 
-- #45 t4: „Agent to program, który sam planuje kolejne kroki do wykonania.” → „Agent sam planuje kolejne kroki do wykonania.” — definicja krótsza, bez „to program, który”.
 - #46 t5 (SQL od LLM-a, linkedin): środek posta z rozkładem 40/20/15/11,7/6,7% → „zbyt techniczny, trudny w czytaniu… za dużo liczb, za mało opowiedzenia historii”; po przepisaniu Kuba dopisał własne przykłady z praktyki (dashboard w HTML, wątki w kodzie), pogłębił wniosek (review i uczenie AI na przykładach) i zakończył wyzwaniem „jak pokazać wartość tej pracy interesariuszom”.
-- #46 t5 (obrazek): prompt (zapasowo infografika „40%” i mem) → „brak” — opublikowany bez obrazka (2. raz po #45).
 - #46 w-17spo (Business Hub, czat): „Widzę tu przesunięcie… Czy sprawdzasz już…?” → post jako zapowiedź i porady (możliwości, jak się przygotować, przyszłość), bez perspektywy Kuby i bez pytania na końcu — reguła „Nie każdy post to opinia Kuby ani kończy się pytaniem”.
 
 
@@ -234,3 +232,4 @@ _(uzupełnia `ucz-sie` na podstawie dziennika — etap `social`)_
 - #48 t4 (Epochal): usunięte „To moje pomysły na zastosowania, a nie opis tego, co dziś oferuje produkt.” — zbędne zastrzeżenie o własnych pomysłach (2. raz po Lato #47).
 - #48 post główny: „od review, przez poprawki, do decyzji o zatwierdzeniu” → „…, przez poprawki, aż do decyzji o zatwierdzeniu” — drobne słowo mówione dla rytmu zdania; pojedyncza poprawka.
 - #48 wybór: z 4 postów polecanych/pogłębionych do publikacji poszły KBS, Epochal, Uber i woda; IPO, Sierra, Claude Ship i OpenWorks zostają nieopublikowane (patrz „Wybór tematów”).
+- #48 t7 (Uber, linkedin): „Zapoznałbym się z tym tekstem w całości” → „Polecam zapoznać się z tym tekstem w całości”, „ślepy sędzia” → „\"ślepy sędzia\"” w cudzysłowie — polecenie źródła mówimy wprost, a przenośnię z żargonu branżowego dajemy w cudzysłowie (pojedyncza poprawka).

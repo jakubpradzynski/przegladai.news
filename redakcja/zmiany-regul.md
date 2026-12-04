@@ -320,3 +320,25 @@ Spisane z analizy wydań #29–#38: tytuły, opisy, tagi, priorytety, wstęp, SE
 - social.md, „Wybór tematów”: #48 — z 7 propozycji wybrane 5 i 3 dodane własne; do publikacji idą KBS (AI Act), Epochal, Uber i woda, a polecone IPO i Sierra nie (3. wydanie z rzędu, że polecone przegrywają); wskazówki dyktowane luźno traktujemy jako kąt merytoryczny.
 - social.md, przykłady: dodane 4 z #48, usunięte 5 najstarszych (#45).
 - social-platformy.md, o-mnie.md: bez zmian (terminy bez przesunięć względem propozycji; brak nawiązań osobistych).
+
+## 2026-12-03 — posty social #48 (uzupełnienie)
+
+- social-platformy.md: terminy — niedziela od 9:00, poniedziałek 17:30, wszystkie w 4 dni po wydaniu; AI znów proponowało 3.12 (na podstawie: 2× przesunięty termin, t4 Epochal i t7 Uber).
+- social.md, przykłady: dodana poprawka Ubera („Polecam zapoznać się”, „ślepy sędzia” w cudzysłowie), usunięte 2 najstarsze (#45 t4, #46 obrazek); bez nowej reguły — pojedyncza poprawka.
+
+
+## 2026-12-03 — przegląd stron #49
+
+- preselekcja.md: z 74 „może” Kuba wziął 6 (0 „tak”): agenci AI w płatnościach (Mam Startup ×2, IdoSell), AI Act (gov.pl), Google Search jako agent (Future Tools), ewaluacja modeli u Airbnb — dopisane do reguły o polskich źródłach; The Decoder 0/12 (5. raz), OpenAI 0/5, The Information 0/3 — liczniki zaktualizowane, bez zmiany ocen (na podstawie: 6× „może” → wzięty, 64× „może” → pominięty).
+- preselekcja.md: tabela „Skuteczność stron” odświeżona; przykłady decyzji: dodane 4 z #49, usunięte 4 najstarsze.
+
+## 2026-12-03 — wydanie #48 (nauka z Substacka)
+
+- seo.md: nowa reguła „Opis SEO bywa wstępem” — Kuba po raz drugi (#37, #48) zastąpił opis SEO całym wstępem; propozycja SEO ma być spójna ze wstępem; dodany przykład #48 (na podstawie: 2× opis_seo → wstęp).
+- Bez zmian reguł: wstęp (artefakt „Zasubskrybuj teraz”) oraz Opis + Czas wideo Abramczuka (przeniesienie „[16 min]” do opisu przy pustym Czas) to artefakty formatu Substacka, nie poprawki stylu.
+
+## 2026-12-03 — wydanie #49
+
+- tagi.md, opisy.md: paywall jako tag `Za paywallem` w `Tagi`, a nie dopisek „[Za paywallem]” w opisie — odwrócona reguła z #39/#45 (na podstawie: 2× w #49 dopisek usunięty z opisu i dodany tag; nowsze wygrywa).
+- priorytety.md: dopisane wnioski z selekcji #49 (odrzucony tylko IdoSell; Nvidia przed CellGemma).
+- tytuly.md: bez zmian — tytuł wydania #49 Kuba złożył sam po rozmowie (Ergo, Airbnb, pizza); w dzienniku zapisany jako „propozycja nr 1”, bo wstawiłem go do `wydanie_ai.json` przed generowaniem; wstęp i SEO przyjęte bez zmian.

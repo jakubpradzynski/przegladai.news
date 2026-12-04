@@ -199,6 +199,11 @@
       "nazwa": "Mam Startup",
       "url": "https://mamstartup.pl/",
       "feed": "https://mamstartup.pl/feed/"
+    },
+    {
+      "nazwa": "Airbnb Tech Blog",
+      "url": "https://airbnb.tech/blog/",
+      "feed": "https://airbnb.tech/feed.xml"
     }
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "numer": 49,
+  "slug": "wydanie-49-model-ergo-od-amazona-testy-modeli-w-airbnb-i-pizza-zamowiona-przez-agenta",
+  "tytul": "Wydanie #49: Model Ergo od Amazona, testy modeli w Airbnb i pizza zamówiona przez agenta",
+  "data": "2026-12-04",
+  "wstep": "Amazon pokazał otwarty model Ergo do kodowania. Wersja Turbo ma generować do 2200 tokenów na sekundę, choć na razie tylko w ograniczonym preview, a w jednym z testów model wyprzedza Claude Opus 5.5 i GPT-6 Astra. Airbnb trzyma 14 zestawów testów z 241 prawdziwymi zadaniami inżynierskimi i uruchamia je przy każdej premierze modelu, zanim wdroży go w firmie. A w Wielkiej Brytanii agent AI sam zamówił i opłacił pizzę z konta bankowego, bez karty ;)",
+  "opis_seo": "Otwarty model Ergo od Amazona, testy modeli do kodowania w Airbnb i pizza zamówiona przez agenta AI – przegląd newsów AI tego tygodnia.",
+  "okladka": "#49: Model Ergo od Amazona, testy modeli w Airbnb i pizza zamówiona przez agenta"
+}

@@ -1,6 +1,6 @@
 # Posty social — Wydanie #48: Hipoteza Riemanna, Claude Ship i powrót Huanga do Nvidii
 
-## 2026-11-27 09:30 — Wstęp wydania
+## [OPUBLIKOWANE] 2026-11-27 09:30 — Wstęp wydania
 
 Weryfikacja faktów: 15/15 potwierdzone
 
@@ -90,7 +90,7 @@ AI Act, załącznik III pkt 5(b): https://artificialintelligenceact.eu/annex/3/ 
 
 ---
 
-## 2026-12-03 08:30 — Wehikuł czasu dla internetu
+## [OPUBLIKOWANE] 2026-11-29 09:00 — Wehikuł czasu dla internetu
 
 Źródło: https://epochal.com/blog/introducing-epochal
 
@@ -137,7 +137,7 @@ Pełny przegląd tygodnia w #48 PrzeglądAI: https://przegladai.substack.com/p/w
 
 ---
 
-## 2026-12-03 20:00 — Uber i 5 tysięcy skilli agentów
+## [OPUBLIKOWANE] 2026-12-01 17:30 — Uber i 5 tysięcy skilli agentów
 
 Źródło: https://x.com/ubereng/status/2125008806249930999?a=k2tu-eTcykp4pWh21as
 
@@ -150,11 +150,11 @@ Rok temu Uber miał w firmie jeden skill dla agentów AI, a dziś ma ich ponad 5
 
 Skill to plik Markdown, który uczy agenta jednej konkretnej pracy, na przykład zapytań do hurtowni danych albo przeglądu pull requesta. Uber opisał na swoim blogu inżynierskim, jak tym zarządza. Skille leżą we wspólnym repozytorium Git, więc każdy ma właściciela, review i historię zmian. Zespół może opublikować własny skill po jednej akceptacji i przejściu CI, a każdą zmianę w tych najpopularniejszych sprawdza zespół platformy.
 
-Najbardziej interesuje mnie jakość. Linter wymaga ponumerowanych kroków, w każdym konkretnego polecenia i sprawdzenia wyniku przed następnym krokiem, a do tego sekcji z obsługą błędów. Do testów Uber używa głównie prawdziwych promptów i ocenia nie tylko wynik, ale też to, czy agent użył właściwych narzędzi we właściwej kolejności. Jest też ablacja: te same prompty uruchamia się ze skillem i bez niego, a ślepy sędzia wybiera lepszą odpowiedź. Dla skilla do zapytań w hurtowni wygrał on w 87% takich porównań.
+Najbardziej interesuje mnie jakość. Linter wymaga ponumerowanych kroków, w każdym konkretnego polecenia i sprawdzenia wyniku przed następnym krokiem, a do tego sekcji z obsługą błędów. Do testów Uber używa głównie prawdziwych promptów i ocenia nie tylko wynik, ale też to, czy agent użył właściwych narzędzi we właściwej kolejności. Jest też ablacja: te same prompty uruchamia się ze skillem i bez niego, a "ślepy sędzia" wybiera lepszą odpowiedź. Dla skilla do zapytań w hurtowni wygrał on w 87% takich porównań.
 
 Podoba mi się też, że agenci sami zgłaszają „papercuts”, czyli drobne problemy napotkane przy skillu: co próbowali zrobić, czego się spodziewali i co poszło nie tak. W trzy miesiące zebrały się tysiące zgłoszeń, a setki już naprawiono.
 
-Zapoznałbym się z tym tekstem w całości, bo pokazuje, jak firma naprawdę pracuje z agentami, a wiele da się przełożyć na prywatne używanie AI. Po pierwsze, własne instrukcje i pliki w rodzaju CLAUDE.md warto trzymać z historią zmian. Po drugie, co jakiś czas sprawdzić, czy instrukcja coś daje, czyli uruchomić to samo zadanie z nią i bez niej, bo Uber zauważa, że przy nowszych modelach nadmiar instrukcji może szkodzić. Po trzecie, każdą wpadkę AI zapisać jako przypadek do ponownego sprawdzenia.
+Polecam zapoznać się z tym tekstem w całości, bo pokazuje, jak firma naprawdę pracuje z agentami, a wiele da się przełożyć na prywatne używanie AI. Po pierwsze, własne instrukcje i pliki w rodzaju CLAUDE.md warto trzymać z historią zmian. Po drugie, co jakiś czas sprawdzić, czy instrukcja coś daje, czyli uruchomić to samo zadanie z nią i bez niej, bo Uber zauważa, że przy nowszych modelach nadmiar instrukcji może szkodzić. Po trzecie, każdą wpadkę AI zapisać jako przypadek do ponownego sprawdzenia.
 
 W zespole zadałbym sobie podobne pytanie jeszcze zanim skilli zrobi się dużo: kto za który odpowiada i po czym poznamy, że przestał działać.
 

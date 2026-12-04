@@ -64,9 +64,12 @@ W #47 Kuba opublikuje post główny (piątek 20.11, 9:30 — 3. raz z rzędu) i 
 
 Ostatnie poprawki terminów w #47: Lato z czwartku 27.11 na **niedzielę 22.11 o 10:30** (po wydaniu), LangChain ze środy 2.12 8:30 na **środę 25.11 o 20:00** — Kuba publikuje też wieczorem. Nie proponuj terminów po 2. tygodniu; pierwszy pogłębiony weekend po wydaniu (10:30–12:30), kolejne w tygodniu 8:30 albo ok. 20:00.
 
+W #48 znów wcześniej niż AI: Epochal na **niedzielę 29.11 o 9:00** (AI: 3.12 8:30), Uber na **poniedziałek 1.12 o 17:30** (AI: 3.12 20:00) — oba posty z 3. tygodnia po wydaniu, więc AI nadal proponuje za późno. Pierwszy pogłębiony: niedziela po wydaniu już od 9:00; reszta w ciągu 4 dni po wydaniu (także późne popołudnie ok. 17:30), nic po 2. tygodniu.
+
 Najlepszy (najmocniejszy haczyk) idzie na wtorek.
 
 ## Przykłady poprawek (AI → Kuba)
 
 _(uzupełnia `ucz-sie` na podstawie dziennika — etap `social`: pola `x`, `komentarz`, `termin`)_
 - #47 w-7g4bp, w-fp505 (termin): 27.11 8:30 → 22.11 10:30 (niedziela) oraz 2.12 8:30 → 25.11 20:00 — terminy zbliżone do wydania, także wieczorne.
+- #48 t4, t7 (termin): 3.12 8:30 → 29.11 9:00 (niedziela) oraz 3.12 20:00 → 1.12 17:30 (poniedziałek) — terminy w pierwszych 4 dniach po wydaniu, niedziela już od 9:00, wieczór także ok. 17:30.
