@@ -1,0 +1,1266 @@
+{
+  "numer": 49,
+  "tytul": "Wydanie #49: Model Ergo od Amazona, testy modeli w Airbnb i pizza zamówiona przez agenta",
+  "status": "gotowe",
+  "posty": [
+    {
+      "id": "glowny",
+      "rodzaj": "glowny",
+      "temat": "Wstęp wydania",
+      "link_newsa": "",
+      "tytul_newsa": "",
+      "kat": "Pizza zamówiona przez agenta, testy modeli w Airbnb i otwarty model Ergo od Amazona.",
+      "linkedin": "W Wielkiej Brytanii agent AI sam zamówił pizzę w Papa John's i zapłacił z konta bankowego klienta, bez karty.\n\nPłatność przeszła przez otwartą bankowość firmy TrueLayer. Po raz pierwszy w transakcjach agentów użyto zmiennych płatności cyklicznych (VRP) banku Lloyds: klient ustala w banku limit, a agent może pobrać kwotę zależną od koszyka bez ręcznej zgody na każdy przelew. Pilotaż objęła piaskownica regulacyjna brytyjskiego regulatora FCA.\n\nBliżej pracy zespołów: Airbnb utrzymuje 14 zestawów testów z 241 prawdziwymi zadaniami inżynierskimi i uruchamia je przy każdej premierze modelu, zanim wdroży go w firmie. Żaden dostawca nie wygrywa wszędzie: OpenAI prowadzi w zadaniach mobilnych i w Javie, Anthropic w pisaniu i ML, a Google we frontendzie. Zamiast jednego modelu domyślnego Airbnb kieruje zadania według ich typu.\n\nAmazon pokazał z kolei otwarty model Ergo do kodowania. Tryb Turbo ma generować do 2200 tokenów na sekundę, ale to na razie ograniczony preview, a w jednym z testów programistycznych model wyraźnie ustępuje konkurencji ;)\n\nTo i ponad 20 innych newsów z tygodnia zebrałem w najnowszym wydaniu PrzeglądAI, link w komentarzu.\n\nCzy w Twoim zespole ktoś sprawdza nowe modele na własnych zadaniach, zanim trafią do wszystkich?",
+      "komentarz": "Wydanie #49 PrzeglądAI: https://przegladai.substack.com/p/wydanie-49-model-ergo-od-amazona-testy-modeli-w-airbnb-i-pizza-zamowiona-przez-agenta",
+      "x": [
+        "W Wielkiej Brytanii agent AI sam zamówił pizzę w Papa John's i zapłacił z konta bankowego klienta, bez karty. Po raz pierwszy w transakcjach agentów użyto zmiennych płatności cyklicznych (VRP) banku Lloyds.",
+        "Dzięki VRP agent pobiera kwotę zależną od koszyka bez zgody na każdy przelew, a klient ustala w banku limit, którego agent nie przekroczy. Pilotaż objęła piaskownica regulacyjna brytyjskiego FCA.",
+        "Airbnb ma 14 zestawów testów z 241 prawdziwymi zadaniami inżynierskimi i uruchamia je przy każdej premierze modelu. Żaden dostawca nie wygrywa wszędzie, więc zadania trafiają do modeli według typu.",
+        "Amazon pokazał otwarty model Ergo do kodowania; tryb Turbo ma generować do 2200 tokenów na sekundę (na razie ograniczony preview). Pełny przegląd tygodnia w #49 PrzeglądAI: https://przegladai.substack.com/p/wydanie-49-model-ergo-od-amazona-testy-modeli-w-airbnb-i-pizza-zamowiona-przez-agenta"
+      ],
+      "obrazek": {
+        "wybrany": "okladka",
+        "plik": "../okladka.jpeg",
+        "infografika": {
+          "rodzaj": "liczba",
+          "liczba": "241",
+          "podpis": "prawdziwych zadań inżynierskich w testach Airbnb, uruchamianych przy każdej premierze modelu",
+          "zrodlo": "Airbnb Tech Blog",
+          "styl": "notatka"
+        },
+        "prompt": "Minimalistyczna ilustracja na jasnym tle: zamknięte pudełko po pizzy na stole, obok niego pusta skórzana portmonetka bez karty i telefon z zielonym znacznikiem potwierdzenia, widok z góry, miękkie światło dzienne, wyciszone kolory z jednym czerwonym akcentem, główny motyw na środku kadru z zapasem na brzegach, bez tekstu i bez ludzi, format 3:4.",
+        "mem": {
+          "szablon": "Drake Hotline Bling",
+          "link": "https://imgflip.com/memegenerator/Drake-Hotline-Bling",
+          "podglad": "https://i.imgflip.com/4/30b1gx.jpg",
+          "tekst": "góra: Podawanie numeru karty przy każdym zamówieniu\ndół: Limit ustawiony w banku i agent, który płaci sam"
+        },
+        "infografika_plik": "obrazki/glowny.png"
+      },
+      "termin": "2026-12-04 08:30",
+      "fakty": [
+        "Agent AI zamówił pizzę w Papa John's i zapłacił z konta klienta przez otwartą bankowość TrueLayer; pierwszy raz użyto VRP banku Lloyds; klient ustala limit w banku; piaskownica regulacyjna FCA (mamstartup.pl)",
+        "Airbnb: 14 zestawów testów, 241 prawdziwych zadań, uruchamiane przy każdej premierze modelu; OpenAI prowadzi w zadaniach mobilnych i Javie, Anthropic w pisaniu i ML, Google we frontendzie; zadania kierowane według typu (airbnb.tech)",
+        "Amazon Ergo: otwarty model do kodowania, Turbo do 2200 tokenów na sekundę w ograniczonym preview; w jednym teście programistycznym wyraźnie ustępuje (theneuron.ai)",
+        "w wydaniu 24 newsy (ponad 20)"
+      ],
+      "publikuj": true,
+      "uwaga_kuby": "[weryfikacja] „wersja Turbo” → „tryb Turbo” (Amazon pisze Turbo mode)",
+      "wynik": {},
+      "weryfikacja": {
+        "id": "glowny",
+        "data": "2026-12-03 12:00",
+        "fakty": [
+          {
+            "fakt": "Airbnb: 14 zestawów testów z 241 prawdziwymi zadaniami inżynierskimi, uruchamianych przy każdej premierze modelu (zanim model trafi do firmy)",
+            "gdzie": "linkedin, x, infografika",
+            "status": "potwierdzony",
+            "zrodlo": "airbnb.tech (wersja tekstowa)",
+            "link": "https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models.md",
+            "cytat": "we built and now maintain 14 benchmark suites spanning 241 real engineering tasks that run on every release to answer that before we deploy a model internally",
+            "uwaga": "Sprawdzone w oryginale (wersja tekstowa artykułu)."
+          },
+          {
+            "fakt": "OpenAI prowadzi w zadaniach mobilnych i w Javie, Anthropic w pisaniu i ML, Google we frontendzie",
+            "gdzie": "linkedin",
+            "status": "potwierdzony",
+            "zrodlo": "airbnb.tech (wersja tekstowa)",
+            "link": "https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models.md",
+            "cytat": "GPT-6.2 Astra leads overall and on mobile and Java tasks, Anthropic’s models lead writing and ML engineering, and Google’s Gemini 4 Neon leads frontend and visual work",
+            "uwaga": "Sprawdzone w oryginale (wersja tekstowa artykułu)."
+          },
+          {
+            "fakt": "Zamiast jednego modelu domyślnego Airbnb kieruje zadania według typu",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "airbnb.tech (wersja tekstowa)",
+            "link": "https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models.md",
+            "cytat": "Measure cost per finished task and route by work shape.",
+            "uwaga": "Sprawdzone w oryginale (wersja tekstowa artykułu)."
+          },
+          {
+            "fakt": "Amazon Ergo: otwarty (open-weights) model do kodowania",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://www.aboutamazon.com/md/amazon-ergo",
+            "link": "https://www.aboutamazon.com/md/amazon-ergo#:~:text=fully%20open-weights%20model",
+            "cytat": "Ergo is released as a fully open-weights model",
+            "uwaga": "Źródło pierwotne to materiał Amazona o sobie; potwierdzają też GeekWire, TechCrunch i ITPro (wyniki wyszukiwania): drugie źródło jest."
+          },
+          {
+            "fakt": "Wersja Turbo ma generować do 2200 tokenów na sekundę, na razie w ograniczonym preview",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://www.aboutamazon.com/md/amazon-ergo",
+            "link": "https://www.aboutamazon.com/md/amazon-ergo#:~:text=Turbo%20mode%20is%20available%20in%20limited%20preview",
+            "cytat": "Turbo mode is available in limited preview, and its pricing will be announced later.",
+            "uwaga": "Strona Amazona: „reaches 2,200 output tokens per second”. To liczba deklarowana przez Amazona, bez niezależnej oceny (wynik wyszukiwania: brak niezależnego testu). Amazon pisze „Turbo mode” (tryb na Trainium3SR), nie „wersja”; dosłownie to drobiazg. Oryginał theneuron.ai zwrócił 403, więc go nie czytałem."
+          },
+          {
+            "fakt": "W jednym z testów programistycznych Ergo wyraźnie ustępuje konkurencji",
+            "gdzie": "linkedin",
+            "status": "potwierdzony",
+            "zrodlo": "https://xenospectrum.com/en/amazon-ergo-coding-benchmarks/",
+            "link": "https://xenospectrum.com/en/amazon-ergo-coding-benchmarks/",
+            "cytat": "Ergo behind Kimi on DeepSWE (74.2 vs 77.9) and Terminal-Bench 4.0 (46.2 vs 63.3); AI SWE 65.4 vs Opus 5.5 85.3",
+            "uwaga": "Źródło theneuron.ai (403) niedostępne; sprawdziłem wyszukiwaniem, które pokazuje, że Ergo ustępuje na Terminal-Bench 4.0, AI SWE i ProgramBench (dane wg wyszukiwarki, nie czytałem strony). Jedno źródło wtórne; wyniki to głównie dane Amazona. Cytat jest streszczeniem wyniku wyszukiwania, nie dosłownym fragmentem."
+          },
+          {
+            "fakt": "W Wielkiej Brytanii agent AI sam zamówił pizzę w Papa John's i zapłacił z konta bankowego klienta, bez karty",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://mamstartup.pl/agent-ai-zamowil-i-oplacil-pizze-bez-karty-platniczej-pierwsza-taka-transakcja-w-wielkiej-brytanii/",
+            "link": "https://mamstartup.pl/agent-ai-zamowil-i-oplacil-pizze-bez-karty-platniczej-pierwsza-taka-transakcja-w-wielkiej-brytanii/#:~:text=agent%20AI%20samodzielnie%20zrealizowa%C5%82%20i%20op%C5%82aci%C5%82%20zam%C3%B3wienie",
+            "cytat": "agent AI samodzielnie zrealizował i opłacił zamówienie w sieci Papa John’s",
+            "uwaga": "Drugie źródło: The Next Web, TrueLayer, FF News (wyniki wyszukiwania) – zgodne. Pilotaż, nie usługa dla wszystkich klientów."
+          },
+          {
+            "fakt": "Płatność przeszła przez otwartą bankowość firmy TrueLayer",
+            "gdzie": "linkedin",
+            "status": "potwierdzony",
+            "zrodlo": "https://mamstartup.pl/agent-ai-zamowil-i-oplacil-pizze-bez-karty-platniczej-pierwsza-taka-transakcja-w-wielkiej-brytanii/",
+            "link": "https://mamstartup.pl/agent-ai-zamowil-i-oplacil-pizze-bez-karty-platniczej-pierwsza-taka-transakcja-w-wielkiej-brytanii/",
+            "cytat": "Za technologiczną stronę tego przedsięwzięcia odpowiada fintech TrueLayer.",
+            "uwaga": "Potwierdza też The Next Web i TrueLayer."
+          },
+          {
+            "fakt": "Po raz pierwszy w transakcjach agentów użyto zmiennych płatności cyklicznych (VRP) banku Lloyds",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://mamstartup.pl/agent-ai-zamowil-i-oplacil-pizze-bez-karty-platniczej-pierwsza-taka-transakcja-w-wielkiej-brytanii/",
+            "link": "https://mamstartup.pl/agent-ai-zamowil-i-oplacil-pizze-bez-karty-platniczej-pierwsza-taka-transakcja-w-wielkiej-brytanii/#:~:text=po%20raz%20pierwszy%20w%20historii%20wykorzystano%20interfejsy",
+            "cytat": "po raz pierwszy w historii wykorzystano interfejsy programistyczne zmiennych płatności cyklicznych",
+            "uwaga": "Drugie źródło (The Next Web): TrueLayer mówi „first time Lloyds’ and NatWest’s VRP systems were used for agentic payments” – czyli Lloyds i NatWest. To deklaracja TrueLayer, więc „pierwszy raz” to twierdzenie firmy o sobie. Opcjonalnie można dodać NatWest."
+          },
+          {
+            "fakt": "VRP: agent pobiera kwotę zależną od koszyka bez zgody na każdy przelew; klient ustala w banku limit, którego agent nie przekroczy",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://mamstartup.pl/agent-ai-zamowil-i-oplacil-pizze-bez-karty-platniczej-pierwsza-taka-transakcja-w-wielkiej-brytanii/",
+            "link": "https://mamstartup.pl/agent-ai-zamowil-i-oplacil-pizze-bez-karty-platniczej-pierwsza-taka-transakcja-w-wielkiej-brytanii/#:~:text=U%C5%BCytkownik%20mo%C5%BCe%20bowiem%20zdefiniowa%C4%87%20bezpo%C5%9Brednio%20w%20swoim",
+            "cytat": "Użytkownik może bowiem zdefiniować bezpośrednio w swoim banku precyzyjne limity wydatków",
+            "uwaga": "The Next Web: klient „sets spending limits with their bank”, bank odrzuca płatności ponad limit. Część o kwocie zależnej od koszyka jest w mamstartup/dane.csv, TNW jej nie rozstrzyga; sens VRP (różne kwoty pod jedną zgodą) potwierdza wyszukiwanie."
+          },
+          {
+            "fakt": "Pilotaż objęła piaskownica regulacyjna brytyjskiego regulatora FCA",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://mamstartup.pl/agent-ai-zamowil-i-oplacil-pizze-bez-karty-platniczej-pierwsza-taka-transakcja-w-wielkiej-brytanii/",
+            "link": "https://mamstartup.pl/agent-ai-zamowil-i-oplacil-pizze-bez-karty-platniczej-pierwsza-taka-transakcja-w-wielkiej-brytanii/#:~:text=Pilota%C5%BC%20zrealizowano%20w%20ramach%20regulacyjnej%20piaskownicy",
+            "cytat": "Pilotaż zrealizowano w ramach regulacyjnej piaskownicy poświęconej sztucznej inteligencji.",
+            "uwaga": "The Next Web: „inside the Financial Conduct Authority’s Supercharged Sandbox” – zgodne."
+          },
+          {
+            "fakt": "To i ponad 20 innych newsów z tygodnia w wydaniu",
+            "gdzie": "linkedin",
+            "status": "potwierdzony",
+            "zrodlo": "wydania/049/dane.csv",
+            "link": "wydania/049/dane.csv",
+            "cytat": "24 wpisy w dane.csv, 24 unikalne linki w substack.html",
+            "uwaga": "Trzy newsy opisane w poście, zostaje 21 innych, więc „ponad 20” jest poprawne. Źródło wewnętrzne."
+          },
+          {
+            "fakt": "Spójność: całość",
+            "gdzie": "cały post",
+            "status": "potwierdzony",
+            "zrodlo": "",
+            "link": "",
+            "cytat": "",
+            "uwaga": "Brak sprzeczności między LinkedIn a X (te same liczby i sens), podmioty poprawne, opinie Kuby wyraźnie oddzielone. Pytanie końcowe dotyczy testów modeli (wątek Airbnb), nie całego wstępu, co jest akceptowalne. Zastrzeżenie: wątek Airbnb opiera się na jednym wtórnym źródle (patrz wyżej)."
+          }
+        ]
+      },
+      "opublikowano": true
+    },
+    {
+      "id": "t1",
+      "rodzaj": "temat",
+      "temat": "Ergo od Amazona: czytanie benchmarków",
+      "link_newsa": "https://www.theneuron.ai/news/amazon-says-its-new-ergo-coding-model-can-hit-2200-tokens-a-second/",
+      "tytul_newsa": "Amazon prezentuje otwarty model Ergo do kodowania, do 2200 tokenów na sekundę",
+      "kat": "Wyniki benchmarków od dostawcy trzeba czytać z zastrzeżeniami, a zmianę modelu sprawdzić własnym testem na zadaniach z repozytorium.",
+      "linkedin": "Amazon pokazał otwarty model Ergo, który według własnych wyników firmy w jednym teście kodowania wyprzedza Claude Opus 5.5 i GPT-6 Astra, a w innym wyraźnie im ustępuje.\n\nErgo jest przeznaczony do programowania i zadań agentowych, a jego wagi są otwarte. Standardowa wersja w Bedrock kosztuje 1 dolara za milion tokenów wejściowych i 3 dolary za wyjściowe. Tryb Turbo na nowym układzie Trainium3SR ma według firmy generować do 2200 tokenów na sekundę, ale to na razie ograniczony preview.\n\nWedług wewnętrznego testu AWS jedno zadanie zajmuje Ergo średnio 14,3 minuty i kosztuje 1,41 dolara, czyli jest o ok. 1,5 raza szybszy i o 10% tańszy od Kimi K3.1 Pro. Ta przewaga dotyczy porównania z Kimi K3.1 Pro, a nie z Claude czy GPT. Wygrana w jednym teście i porażka w drugim nie muszą się wykluczać: każdy test sprawdza trochę inne zadania. Na slajd naturalnie trafiają te, w których model wypada dobrze.\n\nSzczerze mówiąc, najbardziej uważałbym na tokeny na sekundę. To miara prędkości generowania, a nie tego, jak szybko dostaniemy poprawkę, która przechodzi testy. Model wolniejszy, ale trafiający za pierwszym razem, może wyjść szybciej i taniej niż szybki, który potrzebuje trzech podejść.\n\nDlatego przed zmianą dostawcy dobrze zrobić własny, mały test na zadaniach z naszego repozytorium:\n– Zadania: 20–30 prawdziwych poprawek z historii, z istniejącymi testami.\n– Porównanie: te same zadania na obecnym modelu i na nowym.\n– Mierzymy: odsetek zmian, które przechodzą testy, czas do przejścia i koszt jednej poprawki.\n– Sprawdzamy też, ile z nich człowiek musiał jeszcze poprawić w review.\n\nWtedy decyzja opiera się na naszych liczbach, a nie na wykresie z prezentacji.",
+      "komentarz": "Pełny przegląd tygodnia w #49 PrzeglądAI: https://przegladai.substack.com/p/wydanie-49-model-ergo-od-amazona-testy-modeli-w-airbnb-i-pizza-zamowiona-przez-agenta\nŹródło: https://www.theneuron.ai/news/amazon-says-its-new-ergo-coding-model-can-hit-2200-tokens-a-second/",
+      "x": [
+        "Amazon pokazał otwarty model Ergo do kodowania. Według wyników firmy w jednym teście wyprzedza Claude Opus 5.5 i GPT-6 Astra, w innym wyraźnie im ustępuje.",
+        "Ergo kosztuje w Bedrock 1 dolara za milion tokenów wejściowych i 3 dolary za wyjściowe. Tryb Turbo na nowym układzie Trainium3SR ma generować do 2200 tokenów na sekundę, ale to na razie ograniczony preview i liczba od Amazona.",
+        "Wygrana w jednym teście i porażka w drugim nie muszą się wykluczać. Każdy benchmark sprawdza trochę inne zadania, a na slajd trafiają te, w których model wypada dobrze.",
+        "Tokeny na sekundę to prędkość generowania, a nie czas do poprawki, która przechodzi testy. Wolniejszy model, który trafia za pierwszym razem, może wyjść szybciej i taniej.",
+        "Przed zmianą dostawcy: weź 20–30 prawdziwych poprawek z historii repo, puść je na obu modelach i porównaj odsetek przechodzących testy, czas, koszt i liczbę ręcznych poprawek.\n\nWydanie #49: https://przegladai.substack.com/p/wydanie-49-model-ergo-od-amazona-testy-modeli-w-airbnb-i-pizza-zamowiona-przez-agenta"
+      ],
+      "obrazek": {
+        "wybrany": "infografika",
+        "infografika": {
+          "rodzaj": "liczba",
+          "liczba": "2200 tok./s",
+          "podpis": "tyle tokenów na sekundę ma generować Ergo w trybie Turbo, według Amazona; na razie w ograniczonym preview",
+          "zrodlo": "Amazon, The Neuron",
+          "styl": "notatka",
+          "numer": 49
+        },
+        "prompt": "Minimalistyczna ilustracja: dwa identyczne drewniane stopery sportowe obok siebie na jasnym biurku, jeden pokazuje krótki czas, drugi długi, a między nimi leży kartka z odręcznie narysowaną listą pustych kratek do odhaczenia. Ciepłe, naturalne światło, papierowa faktura, główny motyw na środku kadru z zapasem na brzegach, format 3:4, bez tekstu na obrazie.",
+        "mem": {
+          "szablon": "Drake Hotline Bling",
+          "link": "https://imgflip.com/memegenerator/Drake-Hotline-Bling",
+          "podglad": "https://i.imgflip.com/4/30b1gx.jpg",
+          "tekst": "góra: Wykres z prezentacji dostawcy\ndół: 20 własnych zadań z naszego repo"
+        },
+        "infografika_plik": "obrazki/t1.png",
+        "plik": "obrazki/t1.png"
+      },
+      "termin": "2026-12-06 10:30",
+      "fakty": [
+        "Opis z wydania #49 (dane.csv): Ergo, wagi otwarte, Bedrock 1 USD / 3 USD za mln tokenów, Turbo na Trainium3SR do 2200 tok./s w ograniczonym preview, tuż za Kimi K3.1 Pro i przed Opus 5.5 i GPT-6 Astra, w innym teście wyraźnie ustępuje.",
+        "14,3 min i 1,41 USD na zadanie, ok. 1,5x szybciej i 10% taniej niż Kimi K3.1 Pro, wewnętrzny test AWS (AI SWE benchmark): z podsumowania wyszukiwarki (relacje m.in. The New Stack, GeekWire, TechCrunch); artykuł theneuron.ai zwrócił 403 i nie został otwarty — sprawdź w źródle lub w aboutamazon.com.",
+        "Zdania o 'wygrana i porażka nie muszą się wykluczać', 'na slajd trafiają dobre wyniki' i o tokenach na sekundę to rozumowanie Kuby, nie fakty ze źródła.",
+        "Lista kroków własnego testu (20-30 zadań) to propozycja, nie dane ze źródła."
+      ],
+      "publikuj": true,
+      "uwaga_kuby": "[weryfikacja] wyniki testów „według Amazona” (jedno źródło wtórne dla tabeli pass@1); przewaga 1,5× dotyczy tylko Kimi K3.1 Pro; „tryb Turbo”, bez „układu Trainium3SR”",
+      "wynik": {},
+      "weryfikacja": {
+        "id": "t1",
+        "data": "2026-12-03 14:00",
+        "fakty": [
+          {
+            "fakt": "Spójność: „Tryb Turbo na nowym sprzęcie Amazona (Trainium3)” — po poprawce nazwa sprzętu jest mniej dokładna niż w źródle",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+            "link": "",
+            "cytat": "Ergo reaches up to 2,200 output tokens per second on Trainium3 combined with Trainium3SR",
+            "uwaga": "Drobna nieścisłość, nie zmienia liczb. Źródła (Amazon, wyniki wyszukiwania: GeekWire, Magica) mówią, że 2200 tok./s to Trainium3 w połączeniu z nowym układem Trainium3SR; samo Trainium3 działa już dla standardowej wersji (ponad 400 tok./s). Poprawka: „Tryb Turbo na nowym układzie Trainium3SR (razem z Trainium3)” albo „na nowym sprzęcie Amazona (Trainium3SR)”. Dane z wyszukiwarki, strony aboutamazon nie udało się wczytać w tej części (ponad 650 tys. znaków). [Poprawione w poście po raporcie weryfikatora; sprawdzone tylko przez Claude, nie ponownym weryfikatorem.]"
+          },
+          {
+            "fakt": "W jednym teście (DeepSWE) Ergo wyprzedza Claude Opus 5.5 i GPT-6 Astra, a w innym (AI SWE, Terminal-Bench 4.0) wyraźnie im ustępuje",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://xenospectrum.com/en/amazon-ergo-coding-benchmarks/",
+            "link": "https://xenospectrum.com/en/amazon-ergo-coding-benchmarks/#:~:text=All%20figures%20were%20measured%20by%20Amazon",
+            "cytat": "All figures were measured by Amazon, and the AI SWE tasks are not public.",
+            "uwaga": "Tabela xenospectrum: DeepSWE Ergo 74,2% vs Opus 5.5 71,3% i GPT-6 Astra 71,2%; AI SWE 65,4% vs 85,3% i 80,8%; Terminal-Bench 4.0 46,2% vs 65,2% i 58,3%. Wykres AI SWE na aboutamazon.com potwierdza 65,4 / 85,3 / 80,8. Wygrana w DeepSWE tylko z xenospectrum (jedno źródło wtórne). Atrybucja „według własnych wyników firmy” jest właściwa (pomiary Amazona; jedna wartość Opusa to niezależny leaderboard)."
+          },
+          {
+            "fakt": "Według wewnętrznego testu AWS (AI SWE) zadanie zajmuje Ergo średnio 14,3 min i kosztuje 1,41 USD, ok. 1,5x szybciej i ok. 10% taniej niż Kimi K3.1 Pro (przewaga tylko wobec Kimi)",
+            "gdzie": "linkedin",
+            "status": "potwierdzony",
+            "zrodlo": "https://www.aboutamazon.com/amazon-ergo",
+            "link": "https://www.aboutamazon.com/amazon-ergo#:~:text=it%20averages%2014.3%20minutes%20and",
+            "cytat": "On AI SWE, it averages 14.3 minutes and $1.41 per task: 50% faster than Kimi K3.1 Pro, at about 10% lower cost.",
+            "uwaga": "Poprawka z poprzedniej weryfikacji zadziałała: post ogranicza przewagę do Kimi K3.1 Pro i zaznacza wewnętrzny test AWS. Xenospectrum: Kimi 21,7 min i 1,58 USD, czyli 1,52x i ok. 11% — zgodne. Wszystkie źródła opierają się na danych Amazona (materiał marketingowy, zadania niepubliczne); jedno źródło pierwotne + wtórne powtarzające dane Amazona. Uwaga: w DeepSWE Kimi (77,9%) wygrywa z Ergo, a w AI SWE Ergo (65,4%) ma wyższy wynik niż Kimi (58,6%) — post tego nie twierdzi."
+          },
+          {
+            "fakt": "Ergo to otwarty model (otwarte wagi) do programowania i zadań agentowych",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://www.aboutamazon.com/amazon-ergo",
+            "link": "https://www.aboutamazon.com/amazon-ergo#:~:text=releasing%20Ergo%20as%20a%20fully%20open-weights",
+            "cytat": "We’re also excited to be releasing Ergo as a fully open-weights model.",
+            "uwaga": "Drugie źródło: GeekWire („new open weights Ergo model”) oraz ITPro/TechCrunch z poprzedniej weryfikacji."
+          },
+          {
+            "fakt": "Standardowa wersja w Bedrock kosztuje 1 USD za milion tokenów wejściowych i 3 USD za wyjściowe",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://www.aboutamazon.com/amazon-ergo",
+            "link": "https://www.aboutamazon.com/amazon-ergo#:~:text=per%20million%20input%20tokens%20and",
+            "cytat": "On Bedrock, Ergo costs $1 per million input tokens and $3 per million output tokens.",
+            "uwaga": "Cytat z aboutamazon.com (poprzednia weryfikacja) i ponownie z wyników wyszukiwania; niezależnie ITPro/Anadolu. W tej weryfikacji strona aboutamazon w WebFetch była za długa, by dojść do tego fragmentu. Cena standardowa, cena Turbo ma być ogłoszona później — post nie przypisuje jej Turbo."
+          },
+          {
+            "fakt": "Turbo ma generować do 2200 tokenów na sekundę (według Amazona), na razie w ograniczonym preview",
+            "gdzie": "linkedin, x, infografika",
+            "status": "potwierdzony",
+            "zrodlo": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+            "link": "",
+            "cytat": "Ergo reaches up to 2,200 output tokens per second on Trainium3 combined with Trainium3SR, nearly 5x its already industry-leading standard speed.",
+            "uwaga": "Rozbieżność z poprzedniej weryfikacji (nazwa „Turbo mode”, atrybucja) zniknęła: post pisze „tryb Turbo”, „według firmy / według Amazona” i „ograniczony preview”. Drugie źródło: wyniki wyszukiwania (Magica: „Turbo pricing still pending”, TheNeuron, GeekWire). Wartość to deklaracja Amazona (szczyt, bez ujawnionych warunków pomiaru), bez niezależnej weryfikacji; materiał marketingowy. Podpis infografiki zgodny."
+          },
+          {
+            "fakt": "Spójność: całość",
+            "gdzie": "linkedin, x, infografika",
+            "status": "potwierdzony",
+            "zrodlo": "",
+            "link": "",
+            "cytat": "",
+            "uwaga": "Poprzednie trzy rozbieżności (zdanie „dwa wyniki” po 14,3 min, brak kontekstu AI SWE/1,5x tylko wobec Kimi, „wersja Turbo”) zniknęły. LinkedIn i X zgodne (1/3 USD, 2200 tok./s, preview, wygrana/porażka). Rozumowanie o tokenach na sekundę, „na slajd trafiają dobre wyniki” i lista 20–30 zadań to opinie/rady Kuby, nie przedstawione jako fakty źródła. Pytanie/zakończenie dotyczy głównej tezy. Jedyna uwaga: nazwa sprzętu (wpis wyżej)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "t3",
+      "rodzaj": "temat",
+      "temat": "AI Act od 2 grudnia: deepfake'i i znakowanie",
+      "link_newsa": "https://www.gov.pl/web/cyfryzacja/ai-act--nowe-zasady-korzystania-ze-sztucznej-inteligencji-od-2-grudnia",
+      "tytul_newsa": "AI Act od 2 grudnia: zakaz intymnych deepfake'ów i obowiązek oznaczania treści AI",
+      "kat": "Od 2 grudnia obowiązują zakazy i obowiązek znakowania treści AI; to wymagania techniczne, które zespół produktowy powinien wpisać w proces generowania.",
+      "linkedin": "Od 2 grudnia w UE obowiązuje zakaz generowania realistycznych intymnych deepfake'ów bez zgody osoby i materiałów seksualnego wykorzystywania dzieci, także syntetycznych. Kara: do 35 mln euro lub 7% obrotu.\n\nTego samego dnia kończy się okres przejściowy dla oznaczania treści. Systemy, które generują obrazy, dźwięk, wideo lub tekst, muszą oznaczać wyniki w formie czytelnej maszynowo, na przykład znakiem wodnym albo metadanymi. Nowe systemy, wprowadzone do obrotu od 2 sierpnia 2026, mają ten obowiązek już od kilku miesięcy, a starsze dostały dodatkowe cztery miesiące. Za brak oznaczeń grozi do 15 mln euro albo 3% obrotu.\n\nZakaz nie oznacza, że generatora obrazów nie wolno udostępniać. Według Ministerstwa Cyfryzacji dostawca odpowiada wtedy, gdy takie treści są zamierzonym celem systemu albo powtarzalnym, przewidywalnym skutkiem jego działania, a zabezpieczeń brakuje. Zabezpieczenia to między innymi filtrowanie treści, wykrywanie niepożądanych wyników, blokowanie żądań i obsługa zgłoszeń.\n\nNajbardziej zwraca mi uwagę to, że to są wymagania techniczne, a nie tylko zapis do przeczytania przez prawników. Znak wodny albo metadane trzeba dodać w samym procesie generowania, a filtry i obsługę zgłoszeń zaplanować jak każdą inną funkcję produktu. Dodawane tuż przed kontrolą będą zwykle droższe niż zaplanowane od początku.\n\nJeśli Twój zespół dostarcza produkt, który generuje obrazy, wideo, dźwięk lub tekst, dobrze sprawdzić trzy rzeczy: czy wyniki są oznaczane w sposób czytelny maszynowo, co dzieje się z żądaniami, które mogą prowadzić do zakazanych treści, i czy jest kanał na zgłoszenia. A jeśli korzystacie z modelu zewnętrznego dostawcy, warto z prawnikiem ustalić, kto w waszym przypadku jest dostawcą w rozumieniu przepisów, bo od tego zależy, kto za to odpowiada.",
+      "komentarz": "Pełny przegląd tygodnia w #49 PrzeglądAI: https://przegladai.substack.com/p/wydanie-49-model-ergo-od-amazona-testy-modeli-w-airbnb-i-pizza-zamowiona-przez-agenta\nŹródło: https://www.gov.pl/web/cyfryzacja/ai-act--nowe-zasady-korzystania-ze-sztucznej-inteligencji-od-2-grudnia",
+      "x": [
+        "Od 2 grudnia w UE obowiązuje zakaz generowania realistycznych intymnych deepfake'ów bez zgody osoby i materiałów seksualnego wykorzystywania dzieci, także syntetycznych. Kara: do 35 mln euro albo 7% rocznego obrotu.",
+        "Tego samego dnia kończy się okres przejściowy dla oznaczania treści AI. Systemy generujące obrazy, dźwięk, wideo i tekst muszą znakować wyniki w formie czytelnej maszynowo, np. znakiem wodnym lub metadanymi. Kara: do 15 mln euro albo 3% obrotu.",
+        "Zakaz nie oznacza, że generatora obrazów nie wolno udostępniać. Dostawca odpowiada, gdy takie treści to cel systemu albo powtarzalny, przewidywalny skutek jego działania, a zabezpieczeń brakuje (według Ministerstwa Cyfryzacji).",
+        "To wymagania techniczne: znak wodny w procesie generowania, filtry, blokowanie żądań, obsługa zgłoszeń. Lepiej planować je jak funkcje produktu niż dorabiać przed kontrolą. Pełny przegląd tygodnia w #49 PrzeglądAI: https://przegladai.substack.com/p/wydanie-49-model-ergo-od-amazona-testy-modeli-w-airbnb-i-pizza-zamowiona-przez-agenta"
+      ],
+      "obrazek": {
+        "wybrany": "infografika",
+        "infografika": {
+          "rodzaj": "liczba",
+          "liczba": "35 mln €",
+          "podpis": "maksymalna kara za złamanie zakazów AI Act, albo 7% rocznego obrotu. Za brak oznaczeń treści AI: 15 mln € lub 3%",
+          "zrodlo": "Ministerstwo Cyfryzacji, gov.pl",
+          "styl": "notatka"
+        },
+        "prompt": "Minimalistyczna ilustracja na papierowym tle: pusta ramka na zdjęcie, w której na jednym rogu przyklejona jest mała metka z kodem kreskowym, obok leży lupa. Spokojna paleta, jeden akcent koloru, dużo wolnego miejsca. Bez tekstu, bez ludzi, bez robotów. Format 3:4, motyw na środku kadru z zapasem na brzegach.",
+        "mem": {
+          "szablon": "Drake Hotline Bling",
+          "link": "https://imgflip.com/memegenerator/Drake-Hotline-Bling",
+          "podglad": "https://i.imgflip.com/4/30b1gx.jpg",
+          "tekst": "góra: Dodać znakowanie treści AI tuż przed kontrolą\ndół: Znak wodny i metadane w procesie generowania od początku"
+        },
+        "infografika_plik": "obrazki/t3.png",
+        "plik": "obrazki/t3.png"
+      },
+      "termin": "2026-12-07 17:30",
+      "fakty": [
+        "Zakazy (intymne deepfake'i bez zgody, CSAM także syntetyczne) obowiązują od 2.12.2026 — gov.pl, art. 5 ust. 1 lit. ba i bb.",
+        "Kary: 35 mln euro lub 7% obrotu (zakazy), 15 mln euro lub 3% (przejrzystość/oznaczanie) — gov.pl, art. 99; dla przedsiębiorstw wyższa z wartości.",
+        "Nowe systemy (do obrotu od 2.8.2026) podlegają oznaczaniu od razu, starsze dostały 4 miesiące, do 2.12.2026 — gov.pl.",
+        "Zakres zakazu dla dostawców (zamierzony cel albo powtarzalny, przewidywalny skutek bez zabezpieczeń) i lista zabezpieczeń — gov.pl. Strona nie wskazuje polskiego organu nadzorczego.",
+        "Zdanie o dostawcy modelu zewnętrznego to zalecenie do ustalenia z prawnikiem, nie fakt ze źródła."
+      ],
+      "publikuj": true,
+      "uwaga_kuby": "",
+      "wynik": {},
+      "weryfikacja": {
+        "id": "t3",
+        "data": "2026-12-03 13:00",
+        "fakty": [
+          {
+            "fakt": "Zakaz od 2 grudnia 2026: generowanie realistycznych intymnych deepfake'ów bez zgody osoby",
+            "gdzie": "linkedin, x, infografika",
+            "status": "potwierdzony",
+            "zrodlo": "https://www.gov.pl/web/cyfryzacja/ai-act--nowe-zasady-korzystania-ze-sztucznej-inteligencji-od-2-grudnia",
+            "link": "https://www.gov.pl/web/cyfryzacja/ai-act--nowe-zasady-korzystania-ze-sztucznej-inteligencji-od-2-grudnia#:~:text=zaczn%C4%85%20by%C4%87%20stosowane%202%20grudnia%202026",
+            "cytat": "Nowe przepisy zaczną być stosowane 2 grudnia 2026 r.",
+            "uwaga": "Drugie źródło: Parlament Europejski (\"until 2 December 2026 to bring their systems in line\"), Taylor Wessing, William Fry. Zgodne. Zakaz z art. 5 ust. 1 lit. ba wymaga zgody \"dobrowolnej, konkretnej, świadomej, jednoznacznej i wyraźnej\"; „bez zgody osoby” to poprawny skrót."
+          },
+          {
+            "fakt": "Zakaz obejmuje materiały seksualnego wykorzystywania dzieci, także w całości syntetyczne",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://www.gov.pl/web/cyfryzacja/ai-act--nowe-zasady-korzystania-ze-sztucznej-inteligencji-od-2-grudnia",
+            "link": "https://www.gov.pl/web/cyfryzacja/ai-act--nowe-zasady-korzystania-ze-sztucznej-inteligencji-od-2-grudnia#:~:text=Zakaz%20obejmie%20r%C3%B3wnie%C5%BC%20tre%C5%9Bci%20w%20ca%C5%82o%C5%9Bci%20wygenerowane",
+            "cytat": "Zakaz obejmie również treści w całości wygenerowane przez sztuczną inteligencję",
+            "uwaga": "Drugie źródło: PE (ban na systemy generujące CSAM). Zgodne."
+          },
+          {
+            "fakt": "Kara za naruszenie zakazów: do 35 mln euro lub 7% obrotu (rocznego)",
+            "gdzie": "linkedin, x, infografika",
+            "status": "potwierdzony",
+            "zrodlo": "https://www.gov.pl/web/cyfryzacja/ai-act--nowe-zasady-korzystania-ze-sztucznej-inteligencji-od-2-grudnia",
+            "link": "https://www.gov.pl/web/cyfryzacja/ai-act--nowe-zasady-korzystania-ze-sztucznej-inteligencji-od-2-grudnia#:~:text=do%2035%20mln%20euro%20lub%2C%20w%20przypadku%20przedsi%C4%99biorstw",
+            "cytat": "do 35 mln euro lub, w przypadku przedsiębiorstw, do 7 proc. całkowitego rocznego światowego obrotu",
+            "uwaga": "Art. 99 AI Act (tekst rozporządzenia znany; gov.pl cytuje go zgodnie). Jedno źródło sprawdzone na stronie (gov.pl), drugiego nie otwierałem; wartości są ustawowe. Uproszczenie w poście: źródło mówi „w przypadku przedsiębiorstw”, dla nich zwykle wyższa z kwot; „obrotu” = całkowitego rocznego światowego. Bez zmiany sensu."
+          },
+          {
+            "fakt": "Kara za brak oznaczeń (obowiązki przejrzystości): do 15 mln euro lub 3% obrotu",
+            "gdzie": "linkedin, x, infografika",
+            "status": "potwierdzony",
+            "zrodlo": "https://www.gov.pl/web/cyfryzacja/ai-act--nowe-zasady-korzystania-ze-sztucznej-inteligencji-od-2-grudnia",
+            "link": "https://www.gov.pl/web/cyfryzacja/ai-act--nowe-zasady-korzystania-ze-sztucznej-inteligencji-od-2-grudnia#:~:text=do%2015%20mln%20euro%20lub%2C%20w%20przypadku%20przedsi%C4%99biorstw",
+            "cytat": "do 15 mln euro lub, w przypadku przedsiębiorstw, do 3 proc. całkowitego rocznego światowego obrotu",
+            "uwaga": "Jak wyżej: art. 99 AI Act, sprawdzone na gov.pl; jedno źródło (wartości ustawowe)."
+          },
+          {
+            "fakt": "Zakaz dotyczy dostawców, gdy generowanie takich treści jest zamierzonym celem systemu albo powtarzalnym, przewidywalnym skutkiem, a brak zabezpieczeń; ogólny generator obrazów nie jest zakazany automatycznie",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://www.gov.pl/web/cyfryzacja/ai-act--nowe-zasady-korzystania-ze-sztucznej-inteligencji-od-2-grudnia",
+            "link": "https://www.gov.pl/web/cyfryzacja/ai-act--nowe-zasady-korzystania-ze-sztucznej-inteligencji-od-2-grudnia#:~:text=zamierzonym%20celem%20systemu%20albo%20stanowi",
+            "cytat": "zamierzonym celem systemu albo stanowi racjonalnie przewidywalny i powtarzalny rezultat jego działania",
+            "uwaga": "Zgodne z gov.pl. Drugie źródło: PE – dostawcy nie mogą wprowadzać takich systemów do obrotu bez odpowiednich zabezpieczeń technicznych; William Fry: test to przewidywalność nadużycia, nie intencja. Uwaga: gov.pl zakaz obejmuje też podmioty stosujące (użytkowników systemów), a post mówi tylko o dostawcach; ścisłe, bo zdanie dotyczy generatora do udostępniania, ale pierwszy akapit („zakaz generowania”) jest ogólny. Post słusznie przypisuje tę wykładnię Ministerstwu Cyfryzacji."
+          },
+          {
+            "fakt": "Przykładowe zabezpieczenia: filtrowanie treści, wykrywanie niepożądanych wyników, blokowanie żądań, obsługa zgłoszeń",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://www.gov.pl/web/cyfryzacja/ai-act--nowe-zasady-korzystania-ze-sztucznej-inteligencji-od-2-grudnia",
+            "link": "https://www.gov.pl/web/cyfryzacja/ai-act--nowe-zasady-korzystania-ze-sztucznej-inteligencji-od-2-grudnia",
+            "cytat": "filtrowania treści; wykrywania niepożądanych rezultatów działania systemów; blokowania określonych żądań użytkowników; obsługi zgłoszeń dotyczących nadużyć",
+            "uwaga": "Lista z gov.pl, tak samo w poście. Drugie źródło (William Fry) wymienia podobne środki (filtrowanie, prompt-level safeguards, procedury incydentów). Cytat złożony z kilku fragmentów listy."
+          },
+          {
+            "fakt": "Okres przejściowy dla oznaczania treści kończy się 2 grudnia (starsze systemy: dodatkowe 4 miesiące; nowe, od 2 sierpnia 2026, od razu)",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://www.gov.pl/web/cyfryzacja/ai-act--nowe-zasady-korzystania-ze-sztucznej-inteligencji-od-2-grudnia",
+            "link": "https://www.gov.pl/web/cyfryzacja/ai-act--nowe-zasady-korzystania-ze-sztucznej-inteligencji-od-2-grudnia#:~:text=Dostawcy%20starszych%20system%C3%B3w%20otrzymali%20dodatkowe%20cztery%20miesi%C4%85ce",
+            "cytat": "Dostawcy starszych systemów otrzymali dodatkowe cztery miesiące na dostosowanie swoich rozwiązań.",
+            "uwaga": "Drugie źródło: PE (systemy sprzed 2.8.2026 do 2.12.2026), William Fry („sets the deadline at four months”), Gibson Dunn. Zgodne. 2 VIII–2 XII = 4 miesiące, więc „od kilku miesięcy” jest poprawne (dziś 3.12)."
+          },
+          {
+            "fakt": "Oznaczać trzeba obrazy, dźwięk, wideo i tekst w formie czytelnej maszynowo, np. znakiem wodnym lub metadanymi",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://www.gov.pl/web/cyfryzacja/ai-act--nowe-zasady-korzystania-ze-sztucznej-inteligencji-od-2-grudnia",
+            "link": "https://www.gov.pl/web/cyfryzacja/ai-act--nowe-zasady-korzystania-ze-sztucznej-inteligencji-od-2-grudnia#:~:text=cyfrowe%20znaki%20wodne",
+            "cytat": "syntetyczne obrazy, dźwięki, nagrania wideo lub teksty … metadane zawierające informacje o pochodzeniu materiału … cyfrowe znaki wodne",
+            "uwaga": "Art. 50 ust. 2 AI Act; PE: „label AI-generated content in a machine-readable way”. Zgodne. Obowiązek dotyczy dostawców systemów."
+          },
+          {
+            "fakt": "Spójność: zakres zakazu",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "",
+            "link": "",
+            "cytat": "",
+            "uwaga": "Nie wykryto błędu. Zastrzeżenie: gov.pl i PE: zakaz obejmuje także podmioty stosujące (deployers); post opisuje tylko perspektywę dostawcy. Opcjonalnie dopisać „zakaz dotyczy też tych, którzy takich narzędzi używają”. Zdanie „dostawca odpowiada wtedy, gdy…” uczciwie przypisano Ministerstwu."
+          },
+          {
+            "fakt": "Spójność: całość",
+            "gdzie": "cały post",
+            "status": "potwierdzony",
+            "zrodlo": "",
+            "link": "",
+            "cytat": "",
+            "uwaga": "LinkedIn i X mają te same liczby i sens (X dodaje „rocznego” przy 7%, co zgadza się ze źródłem). Rada o ustaleniu z prawnikiem, kto jest dostawcą, to wyraźnie rada, nie fakt. Wnioski o kosztach „tuż przed kontrolą” to opinia Kuby. Podmioty, okresy i kary się zgadzają; infografika spójna z tekstem; pytanie/CTA dotyczy głównej tezy."
+          }
+        ]
+      }
+    },
+    {
+      "id": "t2",
+      "rodzaj": "temat",
+      "temat": "OpenRouter: Google przed Anthropic",
+      "link_newsa": "https://x.com/OpenRouter/status/2127441848339988867",
+      "tytul_newsa": "OpenRouter: Google po raz pierwszy w 2026 roku wyprzedził Anthropic w wydatkach użytkowników",
+      "kat": "Wydatki przesuwają się szybko, bo zmiana modelu jest łatwa, ale dane z jednej platformy to nie cały rynek, więc model wybieramy po własnych testach.",
+      "linkedin": "29 listopada użytkownicy OpenRouter wydali na modele Google więcej niż na modele Anthropic, i to po raz pierwszy w 2026 roku.\n\nOpenRouter to platforma, która daje dostęp do modeli wielu dostawców przez jedno API, więc zespoły mogą tam przełączać się między nimi bez przepisywania kodu. Platforma podała też, że tego dnia Google było największym producentem modeli pod względem łącznych wydatków na całej platformie. Wpis towarzyszył promocji modelu Gemini 4 Neon.\n\nDla mnie ciekawe jest to, jak szybko takie liczby mogą się zmieniać. Skoro przełączenie modelu nie wymaga zmian w kodzie, zespoły mogą wybierać model pod konkretne zadanie i przenosić ruch tam, gdzie akurat jest lepiej albo taniej. Premiera nowego modelu potrafi więc przesunąć wydatki bardzo szybko, a przewaga sprzed miesiąca nie musi się utrzymać.\n\nZ drugiej strony to dane z jednego miejsca. Dane OpenRouter mogą nie obejmować wydatków przez bezpośrednie API i umowy enterprise z dostawcami. Wynik z jednego dnia mówi, co zrobili deweloperzy korzystający z tej platformy, a nie jak wygląda cały rynek.\n\nCo możemy z tego wziąć dla siebie: model warto wybierać po własnych testach na własnych zadaniach, a nie po rankingu wydatków. Dobrze też zadbać o to, żeby zmiana dostawcy w naszym kodzie nie była przebudową, bo wtedy każda taka zmiana na rynku jest dla zespołu okazją, a nie problemem.",
+      "komentarz": "Pełny przegląd tygodnia w #49 PrzeglądAI: https://przegladai.substack.com/p/wydanie-49-model-ergo-od-amazona-testy-modeli-w-airbnb-i-pizza-zamowiona-przez-agenta\nŹródło: https://x.com/OpenRouter/status/2127441848339988867",
+      "x": [
+        "29 listopada użytkownicy OpenRouter wydali na modele Google więcej niż na modele Anthropic, po raz pierwszy w 2026 roku. Tego dnia Google było też największym producentem modeli pod względem łącznych wydatków na platformie.",
+        "OpenRouter daje dostęp do modeli wielu dostawców przez jedno API, więc zmiana modelu nie wymaga zmian w kodzie. Dlatego wydatki mogą się przesuwać szybko, zwłaszcza po premierze nowego modelu.",
+        "Ale to dane z jednej platformy i z jednego dnia. Mogą nie obejmować wydatków przez bezpośrednie API i umowy enterprise.",
+        "Wniosek dla zespołu: wybieraj model po własnych testach na własnych zadaniach i zadbaj, żeby zmiana dostawcy w kodzie nie była przebudową. Więcej newsów z tygodnia w #49 PrzeglądAI: https://przegladai.substack.com/p/wydanie-49-model-ergo-od-amazona-testy-modeli-w-airbnb-i-pizza-zamowiona-przez-agenta"
+      ],
+      "obrazek": {
+        "wybrany": "infografika",
+        "infografika": {
+          "rodzaj": "lista",
+          "tytul": "Wybór modelu w zespole: co sprawdzić",
+          "punkty": [
+            "Testy na własnych zadaniach",
+            "Łatwa zmiana dostawcy w kodzie",
+            "Ranking wydatków to nie wynik u nas"
+          ],
+          "zrodlo": "OpenRouter, wpis z 30.11.2026",
+          "styl": "notatka"
+        },
+        "prompt": "Minimalistyczna ilustracja na papierowym tle: dwie identyczne wagi szalkowe obok siebie, na jednej stosik monet, na drugiej nieco mniejszy stosik, widok z lekkiej góry, miękkie światło dzienne, wyciszone kolory z jednym akcentem, główny motyw na środku kadru z zapasem na brzegach, bez tekstu i bez ludzi, format 3:4.",
+        "mem": {
+          "szablon": "Two Buttons",
+          "link": "https://imgflip.com/memegenerator/Two-Buttons",
+          "podglad": "https://i.imgflip.com/4/1g8my4.jpg",
+          "tekst": "lewy przycisk: Zostać przy modelu, który wygrywał w rankingu miesiąc temu\nprawy przycisk: Przetestować nowy model na własnych zadaniach\npostać: Zespół, który może zmienić model bez zmian w kodzie"
+        },
+        "infografika_plik": "obrazki/t2.png",
+        "plik": "obrazki/t2.png"
+      },
+      "termin": "2026-12-08 08:30",
+      "fakty": [
+        "29 listopada wydatki użytkowników OpenRouter na modele Google przewyższyły wydatki na modele Anthropic, pierwszy raz w 2026 (opis z wydania; wpis OpenRouter na X, WebFetch dał 402 - nie odczytano oryginału)",
+        "Google największym producentem modeli pod względem łącznych wydatków na platformie (opis z wydania)",
+        "Wpis promuje Gemini 4 Neon (opis z wydania)",
+        "OpenRouter = jedno API do wielu dostawców (opis z wydania)",
+        "Zdania o klientach korporacyjnych z umowami bezpośrednimi i o użytkownikach lubiących porównywać modele to opinia/uogólnienie Kuby, nie fakt ze źródła; zdanie o zmianie modelu jedną linijką konfiguracji też ogólne - do akceptacji",
+        "Pominięto 847 tys. wyświetleń wpisu"
+      ],
+      "publikuj": true,
+      "uwaga_kuby": "[weryfikacja] „tego dnia”; usunięte uogólnienia o użytkownikach OpenRouter i dużych firmach; „bez zmian w kodzie” zamiast „jedna linijka konfiguracji”",
+      "wynik": {},
+      "weryfikacja": {
+        "id": "t2",
+        "data": "2026-12-03 13:00",
+        "fakty": [
+          {
+            "fakt": "Spójność: całość",
+            "gdzie": "całość",
+            "status": "potwierdzony",
+            "zrodlo": "",
+            "link": "",
+            "cytat": "",
+            "uwaga": "Przebieg po poprawkach nie wykrył problemów. LinkedIn i X mają te same liczby, datę (29.11) i sens; zastrzeżenia „z jednego dnia”, „z jednej platformy” i „mogą nie obejmować bezpośrednich API i umów enterprise” są w obu. Podmioty poprawne (OpenRouter podało dane o wydatkach, nie Google). Opinie Kuby („Dla mnie ciekawe…”, „Co możemy z tego wziąć…”, wnioski o testach i zmianie dostawcy) są oddzielone od faktów. Uogólnienia o użytkownikach i dużych firmach usunięto. Główna teza (wydatki szybko się przesuwają, ale to dane z jednej platformy, więc model wybieramy po własnych testach) jest spójna ze źródłami. Drobne uwagi, bez zmiany statusu: (1) X, tweet 2 „Dlatego wydatki mogą się przesuwać szybko, zwłaszcza po premierze nowego modelu” to wniosek autora (zwrot „mogą” łagodzi); źródło nie twierdzi, że Neon był przyczyną (officechai tylko spekuluje), a post tego nie robi. (2) Post LinkedIn nie kończy się pytaniem do czytelników – dodaj je tylko, jeśli wymagają tego reguły redakcji (np. „Czy wybieracie model po własnych testach?”). Treść wpisu OpenRouter pochodzi od zlecającego (HTTP 402), nie została odczytana bezpośrednio."
+          },
+          {
+            "fakt": "Spójność: „tego dnia Google było największym producentem modeli pod względem łącznych wydatków na całej platformie” (LinkedIn) / „Tego dnia Google było też największym producentem… na platformie” (X)",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://x.com/OpenRouter/status/2127441848339988867",
+            "link": "https://x.com/OpenRouter/status/2127441848339988867",
+            "cytat": "Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026. Google was also the top model maker by total spend across the platform.",
+            "uwaga": "Poprzednia rozbieżność zniknęła: „tego dnia” ogranicza twierdzenie do 29.11, tak jak „Yesterday” we wpisie. Treść wpisu podana przez zlecającego (oryginał 402). Drugie źródło: officechai.com („Google is on top of both of its main US rivals on the platform by spend”)."
+          },
+          {
+            "fakt": "Przełączenie modelu na OpenRouter nie wymaga zmian w kodzie (LinkedIn: „bez przepisywania kodu”, „nie wymaga zmian w kodzie”; X; mem: „bez zmian w kodzie”)",
+            "gdzie": "linkedin, x, mem",
+            "status": "potwierdzony",
+            "zrodlo": "https://openrouter.ai/docs/guides/overview",
+            "link": "https://openrouter.ai/docs/guides/overview#:~:text=No%20need%20to%20change%20code%20when%20switching%20between%20models%20or%20providers",
+            "cytat": "No need to change code when switching between models or providers.",
+            "uwaga": "Poprzednia rozbieżność („jedna linijka konfiguracji”) zniknęła, sformułowanie zgodne z dokumentacją. Jedno źródło pierwotne, materiał firmy o sobie (dokumentacja OpenRouter); poradniki zewnętrzne mówią o zmianie parametru „model”. Punkt infografiki „Łatwa zmiana dostawcy w kodzie” to rada/opinia, nie fakt."
+          },
+          {
+            "fakt": "Dane OpenRouter mogą nie obejmować wydatków przez bezpośrednie API i umowy enterprise z dostawcami",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://lapaasvoice.com/google-models-overtake-anthropic-in-openrouter-spending-for-first-time-in-2026/",
+            "link": "https://lapaasvoice.com/google-models-overtake-anthropic-in-openrouter-spending-for-first-time-in-2026/#:~:text=Its%20customer%20base%20and%20model%20selection%20do%20not%20necessarily%20reflect",
+            "cytat": "Its customer base and model selection do not necessarily reflect spending across direct APIs, enterprise contracts",
+            "uwaga": "Jedno źródło (wtórne, lapaasvoice.com); zdanie w poście jest ostrożne („mogą nie obejmować”), więc zgodne ze źródłem. Poprzednie twierdzenie o „dużych firmach z umowami bezpośrednio” zostało usunięte."
+          },
+          {
+            "fakt": "OpenRouter daje dostęp do modeli wielu dostawców przez jedno API",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://openrouter.ai/docs/guides/overview",
+            "link": "https://openrouter.ai/docs/guides/overview",
+            "cytat": "We believe the future is multi-model and multi-provider.",
+            "uwaga": "Jedno źródło pierwotne, materiał firmy o sobie (dokumentacja OpenRouter) plus poradniki zewnętrzne; „jedno API” zgodne z opisem w wydaniu. Dokumentacja nie używa dosłownie „unified API”."
+          },
+          {
+            "fakt": "29 listopada użytkownicy OpenRouter wydali na modele Google więcej niż na modele Anthropic",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://officechai.com/ai/users-spent-more-on-google-models-than-anthropic-models-on-openrouter-for-first-time-in-2026/",
+            "link": "https://officechai.com/ai/users-spent-more-on-google-models-than-anthropic-models-on-openrouter-for-first-time-in-2026/#:~:text=OpenRouter%20users%20spent%20more%20money%20on%20Google",
+            "cytat": "OpenRouter users spent more money on Google’s models than on Anthropic’s models",
+            "uwaga": "Wpis OpenRouter (treść od zlecającego; oryginał 402): „Yesterday”, opublikowany 30.11.2026, więc 29.11. Drugie niezależne źródło: officechai.com („On November 29”); także techstartups.com, thenewstack.io. Wg thenewstack.io i fourweekmba.com chodzi o pojedynczy dzień – post to zaznacza."
+          },
+          {
+            "fakt": "Po raz pierwszy w 2026 roku",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://x.com/OpenRouter/status/2127441848339988867",
+            "link": "https://x.com/OpenRouter/status/2127441848339988867",
+            "cytat": "for the first time in 2026",
+            "uwaga": "Treść wpisu od zlecającego (402). Potwierdza officechai.com tytułem „…For First Time In 2026” oraz techstartups.com."
+          },
+          {
+            "fakt": "Wpis towarzyszył promocji modelu Gemini 4 Neon",
+            "gdzie": "linkedin",
+            "status": "potwierdzony",
+            "zrodlo": "https://x.com/OpenRouter/status/2127441848339988867",
+            "link": "https://x.com/OpenRouter/status/2127441848339988867",
+            "cytat": "If you'd like to try Gemini 4 Neon…",
+            "uwaga": "Treść wpisu od zlecającego (402). Post nie przypisuje Neonowi przyczyny wyniku (officechai tylko to sugeruje), co jest poprawne."
+          },
+          {
+            "fakt": "Wynik z jednego dnia mówi o deweloperach korzystających z platformy, a nie o całym rynku",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://lapaasvoice.com/google-models-overtake-anthropic-in-openrouter-spending-for-first-time-in-2026/",
+            "link": "https://lapaasvoice.com/google-models-overtake-anthropic-in-openrouter-spending-for-first-time-in-2026/#:~:text=reflects%20spending%20on%20one%20AI%20marketplace%20for%20a%20single%20day",
+            "cytat": "reflects spending on one AI marketplace for a single day",
+            "uwaga": "Potwierdzają też fourweekmba.com (jeden niedzielny dzień, jedna platforma) i thenewstack.io; officechai pisze o „developers”. Zastrzeżenie zgodne ze źródłami."
+          },
+          {
+            "fakt": "Infografika: źródło „OpenRouter, wpis z 30.11.2026”",
+            "gdzie": "infografika",
+            "status": "potwierdzony",
+            "zrodlo": "https://x.com/OpenRouter/status/2127441848339988867",
+            "link": "https://x.com/OpenRouter/status/2127441848339988867",
+            "cytat": "Yesterday, OpenRouter users spent more on models from Google",
+            "uwaga": "Data publikacji wpisu 30.11.2026 wg zlecającego; techstartups.com publikuje 30.11.2026. Punkty listy to rady/opinie autora, nie fakty."
+          }
+        ]
+      }
+    },
+    {
+      "id": "t4",
+      "rodzaj": "temat",
+      "temat": "Własne testy modeli w Airbnb",
+      "link_newsa": "https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models/",
+      "tytul_newsa": "Jak Airbnb ocenia modele do kodowania na zadaniach z własnej pracy",
+      "kat": "Własny zestaw zadań z momentów poprawiania agenta trzeba odświeżać, a koszt śledzić po wdrożeniu, bo test nie przewidział 9-krotnego wzrostu wydatków.",
+      "linkedin": "Testy modeli w Airbnb powstają z sesji, w których inżynier musiał poprawiać agenta, a zestaw z wynikami powyżej 90% firma wycofała.\n\nAirbnb uruchamia własne testy przy każdej premierze modelu. Inżynierowie dobrowolnie przekazują sesje z agentami, a firma wybiera te, w których agent skończył pracę, ale trzeba go było skorygować. Poprawka staje się zadaniem testowym, w słowach samego inżyniera. Każde nowe zadanie musi spełnić trzy warunki: znane dobre rozwiązanie dostaje pełne punkty, kod wyjściowy zero punktów, a osobny recenzent zadanie zatwierdza.\n\nZestawy testów się zużywają. Zestaw zadań jednorazowych wycofano, bo czołowe modele przekraczały w nim 90% i trudno było odróżnić prawdziwe różnice od szumu w ocenie. Nowe zadania projektuje się tak, żeby najlepsze modele dostawały poniżej 50%. Przy pracy wymagającej osądu ocenia model z innej rodziny niż testowany, bo według Airbnb ocena przez model tej samej firmy potrafi odwrócić ranking bardziej, niż dzieli konkurentów.\n\nNajciekawsza jest dla mnie historia kosztów. W teście nowy model kosztował na zadanie tyle samo co poprzedni. W produkcji koszt na scalony pull request wzrósł jednak ok. 2,4 raza, a na osobę w grupie, która najczęściej z niego korzystała, aż 9 razy. Inżynierowie dawali mu długie, samodzielne zadania, w których każdy krok od nowa czyta duży kontekst, więc test tego nie przewidział. Airbnb dopasowało wtedy zestawy do nowego sposobu pracy.\n\nWynika z tego, że test na własnych zadaniach mówi więcej niż publiczny ranking, bo liderzy zmieniają się zależnie od typu pracy. Jednocześnie sam test nie wystarczy: ludzie zmieniają sposób użycia modelu, więc zestaw trzeba odświeżać, a koszt śledzić także po wdrożeniu.\n\nZacząłbym od małego: przez miesiąc zapisywać momenty, w których trzeba było poprawić agenta, zrobić z kilkunastu zadania ze sprawdzalnym wynikiem i mierzyć koszt na scalony pull request, a nie na token.",
+      "komentarz": "Pełny przegląd tygodnia w #49 PrzeglądAI: https://przegladai.substack.com/p/wydanie-49-model-ergo-od-amazona-testy-modeli-w-airbnb-i-pizza-zamowiona-przez-agenta\nŹródło: https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models/",
+      "x": [
+        "Testy modeli w Airbnb powstają z sesji, w których inżynier musiał poprawiać agenta. Zestaw, w którym modele przekroczyły 90%, firma wycofała, bo przestał pokazywać różnice.",
+        "Skąd zadania: inżynierowie dobrowolnie oddają sesje z agentami. Airbnb bierze te, w których agent skończył, ale trzeba go było skorygować. Poprawka staje się testem, a recenzent musi go zatwierdzić.",
+        "Nowe zadania mają być takie, żeby czołowe modele dostawały poniżej 50%. Przy ocenie pracy wymagającej osądu ocenia model z innej rodziny, bo ocena przez model tej samej firmy potrafi odwrócić ranking.",
+        "Koszt: w teście nowy model kosztował na zadanie tyle co poprzedni. W produkcji koszt na scalony pull request wzrósł ok. 2,4 raza, a na osobę w grupie, która najczęściej z niego korzystała, 9 razy. Ludzie dawali mu dłuższe, samodzielne zadania.",
+        "Na start: miesiąc zapisuj momenty, w których trzeba było poprawić agenta, zrób z kilkunastu zadania ze sprawdzalnym wynikiem i licz koszt na scalony PR. Test trzeba potem odświeżać.",
+        "Pełny przegląd tygodnia w #49 PrzeglądAI: https://przegladai.substack.com/p/wydanie-49-model-ergo-od-amazona-testy-modeli-w-airbnb-i-pizza-zamowiona-przez-agenta\nŹródło: https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models/"
+      ],
+      "obrazek": {
+        "wybrany": "infografika",
+        "infografika": {
+          "rodzaj": "liczba",
+          "liczba": "9×",
+          "podpis": "tyle wzrosły wydatki na osobę w grupie, która najczęściej korzystała z nowego modelu, choć w teście koszt na zadanie był taki sam",
+          "zrodlo": "Airbnb Tech Blog",
+          "styl": "notatka"
+        },
+        "prompt": "Minimalistyczna ilustracja w ciepłych, spokojnych kolorach: sortownia poczty, w której z jednej taśmy trafiają koperty do trzech skrzynek w różnych kolorach (zielonej, niebieskiej i pomarańczowej), każda koperta do swojej. Główny motyw na środku kadru z zapasem na brzegach, bez tekstu na obrazie, bez ludzi, format 3:4.",
+        "mem": {
+          "szablon": "Drake Hotline Bling",
+          "link": "https://imgflip.com/memegenerator/Drake-Hotline-Bling",
+          "podglad": "https://i.imgflip.com/4/30b1gx.jpg",
+          "tekst": "góra: Jeden model domyślny dla wszystkich zadań\ndół: Zadania kierowane do modelu według typu pracy"
+        },
+        "infografika_plik": "obrazki/t4.png",
+        "plik": "obrazki/t4.png"
+      },
+      "termin": "2026-12-09 08:30",
+      "fakty": [
+        "Źródło: airbnb.tech (wersja .md). Testy z sesji dobrowolnie przekazanych przez inżynierów; wybierane sesje, gdzie agent skończył, ale wymagał korekty.",
+        "Trzy warunki nowego zadania: znane dobre rozwiązanie = pełne punkty, kod wyjściowy = zero, osobny recenzent zatwierdza (źródło).",
+        "Zestaw jednorazowy wycofany, bo czołowe modele klastrowały powyżej 90%; nowe zadania celują w wynik czołowych modeli poniżej 50%.",
+        "Ocena modelem tej samej rodziny: cytat ze źródła 'can flip rankings by more than the gap between competing models'; do osądu grader z innej rodziny.",
+        "Koszt: w teście jeden nowy model dorównał kosztem na zadanie poprzedniemu; w produkcji ok. 2,4x na scalony PR i 9x na osobę w najbardziej aktywnej grupie (źródło, sekcja 9x spend).",
+        "Długie samodzielne zadania, każdy krok ponownie czyta duży zbuforowany kontekst (źródło)."
+      ],
+      "publikuj": true,
+      "uwaga_kuby": "[weryfikacja] „grupa, która najczęściej korzystała” zamiast „najbardziej aktywna”; „trudno było odróżnić”",
+      "wynik": {},
+      "weryfikacja": {
+        "id": "t4",
+        "data": "2026-12-03 13:00",
+        "fakty": [
+          {
+            "fakt": "Wzrost wydatków 9× na osobę w grupie, która najczęściej korzystała z nowego modelu",
+            "gdzie": "linkedin, x, infografika",
+            "status": "potwierdzony",
+            "zrodlo": "https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models.md",
+            "link": "https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models.md#:~:text=Once%20we%20rolled%20it%20out%2C%20spend%20per%20engineer",
+            "cytat": "Once we rolled it out, spend per engineer jumped 9× in the user group that mainly used it.",
+            "uwaga": "Po poprawce zgodne: źródło mówi „in the user group that mainly used it”, post – „w grupie, która najczęściej z niego korzystała” (LinkedIn, X tweet 4, podpis infografiki). Jedno źródło (blog Airbnb o sobie, materiał firmowy); niezależnego potwierdzenia nie szukano ponownie (poprzednio nie znaleziono)."
+          },
+          {
+            "fakt": "Spójność: infografika „9×” – podpis zgodny ze źródłem (grupa, zakres)",
+            "gdzie": "infografika",
+            "status": "potwierdzony",
+            "zrodlo": "https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models.md",
+            "link": "https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models.md#:~:text=a%209%C3%97%20jump%20in%20spend%20per%20person",
+            "cytat": "a 9× jump in spend per person in the user group that mainly used it",
+            "uwaga": "Podpis „w grupie, która najczęściej korzystała z nowego modelu, choć w teście koszt na zadanie był taki sam” – zgodny ze źródłem; 9× dotyczy jednej grupy, co podpis zaznacza."
+          },
+          {
+            "fakt": "Ok. 2,4 raza wyższy koszt na scalony pull request w produkcji, przy takim samym koszcie na zadanie w teście",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models.md",
+            "link": "https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models.md#:~:text=about%20the%20same%20per%20task%20in%20the%20eval",
+            "cytat": "about the same per task in the eval, about 2.4 times per merged pull request in production",
+            "uwaga": "Dotyczy jednego nowego modelu względem poprzedniego; 2,4× pada w podpisie wykresu. Zakres w poście (na scalony PR, produkcja) zgodny. Jedno źródło (blog Airbnb o sobie, materiał firmowy); w WebSearch nie znalazłem niezależnego potwierdzenia."
+          },
+          {
+            "fakt": "Zestaw jednorazowy wycofano, bo czołowe modele przekraczały w nim 90%",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models.md",
+            "link": "https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models.md#:~:text=frontier%20models%20clustered%20above%2090%25",
+            "cytat": "frontier models clustered above 90%, leaving little room to separate real capability differences from grading noise.",
+            "uwaga": "Post: „trudno było odróżnić prawdziwe różnice od szumu” – zgodne z „leaving little room to separate”. X tweet 1: „przestał pokazywać różnice” – lekkie uproszczenie, akceptowalne. Jedno źródło (blog Airbnb o sobie, materiał firmowy)."
+          },
+          {
+            "fakt": "Nowe zadania projektuje się tak, by czołowe modele dostawały poniżej 50%",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models.md",
+            "link": "https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models.md#:~:text=when%20adding%20new%20tasks%20we%20aim",
+            "cytat": "when adding new tasks we aim for scores below 50% on the frontier models.",
+            "uwaga": "Jedno źródło (blog Airbnb o sobie, materiał firmowy); w WebSearch nie znalazłem niezależnego potwierdzenia."
+          },
+          {
+            "fakt": "Trzy warunki nowego zadania: dobre rozwiązanie = pełne punkty, kod wyjściowy = zero, osobny recenzent zatwierdza",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models.md",
+            "link": "https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models.md#:~:text=Before%20a%20new%20case%20enters%20a%20suite",
+            "cytat": "the known-good solution must earn full credit, the untouched starting code must score zero, and a separate reviewer has to approve the case.",
+            "uwaga": "Jedno źródło (blog Airbnb o sobie, materiał firmowy); w WebSearch nie znalazłem niezależnego potwierdzenia."
+          },
+          {
+            "fakt": "Inżynierowie przekazują sesje z agentami; wybierane te, w których agent skończył, ale trzeba było go poprawić",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models.md",
+            "link": "https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models.md#:~:text=We%20focus%20on%20sessions%20where%20the%20agent",
+            "cytat": "We focus on sessions where the agent eventually finished the job",
+            "uwaga": "Źródło: „Donated transcripts let us capture the steering corrections…” i „engineers who donated their coding-agent sessions” – „dobrowolnie” zgodne z „donated”. Jedno źródło (blog Airbnb o sobie, materiał firmowy)."
+          },
+          {
+            "fakt": "Poprawka staje się zadaniem testowym w słowach samego inżyniera",
+            "gdzie": "linkedin",
+            "status": "potwierdzony",
+            "zrodlo": "https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models.md",
+            "link": "https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models.md#:~:text=that%20correction%20becomes%20a%20test%20case",
+            "cytat": "that correction becomes a test case phrased in the engineer's own words",
+            "uwaga": "Źródło dodaje warunek: poprawka jest zachowana, jeśli agent miał już dość kontekstu, by zrobić to dobrze. Jedno źródło (blog Airbnb o sobie, materiał firmowy); w WebSearch nie znalazłem niezależnego potwierdzenia."
+          },
+          {
+            "fakt": "Przy pracy wymagającej osądu ocenia model z innej rodziny niż testowany",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models.md",
+            "link": "https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models.md#:~:text=blind%20grader%20from%20another%20family",
+            "cytat": "use a blind grader from another family",
+            "uwaga": "Źródło podaje też wariant: usunięcie metadanych albo połączenie graderów z obu rodzin; „ślepy” grader z innej rodziny to jedna z opcji. Jedno źródło (blog Airbnb o sobie, materiał firmowy); w WebSearch nie znalazłem niezależnego potwierdzenia."
+          },
+          {
+            "fakt": "Ocena przez model tej samej firmy potrafi odwrócić ranking bardziej, niż dzieli konkurentów",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models.md",
+            "link": "https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models.md#:~:text=Letting%20a%20model%20family%20grade%20its%20own%20output",
+            "cytat": "Letting a model family grade its own output can flip rankings by more than the gap between competing models.",
+            "uwaga": "„Tej samej firmy” = „tej samej rodziny modeli” – sens zachowany. Jedno źródło (blog Airbnb o sobie, materiał firmowy); w WebSearch nie znalazłem niezależnego potwierdzenia."
+          },
+          {
+            "fakt": "Przyczyna wzrostu kosztu: długie, samodzielne zadania, w których każdy krok czyta duży kontekst",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models.md",
+            "link": "https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models.md#:~:text=they%20gave%20it%20far%20more%20long-running%2C%20autonomous%20work",
+            "cytat": "they gave it far more long-running, autonomous work where every turn re-read a large cached context.",
+            "uwaga": "Airbnb podaje to jako wyjaśnienie; test tego nie wychwycił („evals … missed a 9× jump”). Po wdrożeniu firma dopasowała zestawy – zgodne. Jedno źródło (blog Airbnb o sobie, materiał firmowy); w WebSearch nie znalazłem niezależnego potwierdzenia."
+          },
+          {
+            "fakt": "Najlepszy model zależy od typu pracy, liderzy się zmieniają (wniosek o teście własnym vs publiczny ranking)",
+            "gdzie": "linkedin",
+            "status": "potwierdzony",
+            "zrodlo": "https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models.md",
+            "link": "https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models.md#:~:text=the%20best%20model%20changes%20with%20the%20work",
+            "cytat": "the best model changes with the work and the budget",
+            "uwaga": "Teza „test na własnych zadaniach mówi więcej niż publiczny ranking” to wniosek Kuby; źródło mówi, że publiczne benchmarki pokazują, które modele są ogólnie konkurencyjne, a zmienność lidera wg typu pracy dotyczy testów wewnętrznych. Przedstawione jako „wynika z tego” – akceptowalne jako opinia. Jedno źródło (blog Airbnb o sobie, materiał firmowy); w WebSearch nie znalazłem niezależnego potwierdzenia."
+          },
+          {
+            "fakt": "Spójność: całość – LinkedIn, X i infografika zgodne co do liczb (90%, 50%, 2,4×, 9×)",
+            "gdzie": "linkedin, x, infografika",
+            "status": "potwierdzony",
+            "zrodlo": "https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models.md",
+            "link": "https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models.md",
+            "cytat": "",
+            "uwaga": "Nie wykryto sprzeczności: podmioty, okresy i zakresy poprawne, CTA dotyczy głównej tezy. Kroki „na start” to rada Kuby, nie fakt ze źródła."
+          }
+        ]
+      }
+    },
+    {
+      "id": "t5",
+      "rodzaj": "temat",
+      "temat": "Płatności agentów: limit w banku",
+      "link_newsa": "https://mamstartup.pl/agent-ai-zamowil-i-oplacil-pizze-bez-karty-platniczej-pierwsza-taka-transakcja-w-wielkiej-brytanii/",
+      "tytul_newsa": "Agent AI zamówił i opłacił pizzę bez karty płatniczej",
+      "kat": "Limit wydatków agenta ustawiony w banku (VRP), a nie w prompcie, to wzór dla każdego agenta z dostępem do pieniędzy.",
+      "linkedin": "W pilotażu z Papa John's agent AI zapłacił za pizzę z konta klienta, a limit, którego nie mógł przekroczyć, był ustawiony w banku, nie w samym agencie.\n\nPłatność przeszła przez otwartą bankowość firmy TrueLayer i po raz pierwszy w transakcjach agentów użyto zmiennych płatności cyklicznych (VRP) banku Lloyds. VRP to zgoda klienta na płatności o różnej wysokości, w granicach limitu ustalonego w banku, dlatego kwota może zależeć od koszyka. Dane karty nie są w ogóle udostępniane. Pilotaż objęła piaskownica regulacyjna brytyjskiego FCA, poświęcona AI.\n\nNajbardziej interesuje mnie tu to, gdzie leży kontrola. Agent sam kompletuje koszyk i sam płaci, czyli robi to, co dotąd wymagało kliknięcia człowieka. Sufit wydatków ustawia jednak ktoś trzeci, w systemie, do którego agent nie ma dostępu. Agent może się pomylić albo dać się wprowadzić w błąd, a i tak nie wyda więcej, niż klient dopuścił. Szef TrueLayer uważa, że pizza to dopiero początek, więc spodziewam się podobnych historii z innymi zakupami.\n\nPo drugiej stronie jest Visa: w jej programie Agentic Ready for Acceptance, dotyczącym płatności agentów kartami, uczestniczy już w Europie ponad 85 firm, w tym polskie Autopay, IdoSell, PayU i Przelewy24. Karty z jednej strony, przelewy z drugiej, więc sklepy i bramki płatnicze mogą niedługo obsługiwać agentów na dwa sposoby.\n\nJeśli budujesz agenta z dostępem do pieniędzy, limit dobrze trzymać tam, gdzie agent nie może go zmienić: w banku, u dostawcy płatności albo na koncie z ustalonym budżetem. Zapis w prompcie w rodzaju „nie wydawaj więcej niż 50 zł” jest tylko prośbą do modelu. To samo dotyczy budżetu tokenów dla agentów kodujących.",
+      "komentarz": "Pełny przegląd tygodnia w #49 PrzeglądAI: https://przegladai.substack.com/p/wydanie-49-model-ergo-od-amazona-testy-modeli-w-airbnb-i-pizza-zamowiona-przez-agenta\nŹródło: https://mamstartup.pl/agent-ai-zamowil-i-oplacil-pizze-bez-karty-platniczej-pierwsza-taka-transakcja-w-wielkiej-brytanii/",
+      "x": [
+        "W pilotażu z Papa John's agent AI zapłacił za pizzę z konta klienta, a limit, którego nie mógł przekroczyć, był ustawiony w banku, nie w samym agencie.",
+        "Użyto zmiennych płatności cyklicznych (VRP) banku Lloyds: klient zgadza się na płatności o różnej wysokości w granicach limitu z banku. Kwota zależy od koszyka, danych karty nie ma.",
+        "Agent sam kompletuje koszyk i płaci, czyli robi to, co dotąd wymagało kliknięcia człowieka. Sufit wydatków ustawia ktoś trzeci, w systemie, do którego agent nie ma dostępu.",
+        "Po drugiej stronie Visa: w jej programie dla płatności agentów jest w Europie ponad 85 firm, w tym Autopay, IdoSell, PayU i Przelewy24. Tam karty, tu przelewy.",
+        "Jeśli budujesz agenta z dostępem do pieniędzy, trzymaj limit tam, gdzie agent go nie zmieni, a nie w prompcie. Więcej w #49 PrzeglądAI: https://przegladai.substack.com/p/wydanie-49-model-ergo-od-amazona-testy-modeli-w-airbnb-i-pizza-zamowiona-przez-agenta"
+      ],
+      "obrazek": {
+        "wybrany": "prompt",
+        "infografika": {
+          "rodzaj": "lista",
+          "tytul": "Jak agent płaci z limitem w banku",
+          "punkty": [
+            "Klient ustala limit wydatków w swoim banku",
+            "Agent pobiera kwotę zależną od koszyka, bez zgody na każdy przelew",
+            "Dane karty nie są udostępniane",
+            "Limit leży poza agentem, w systemie banku"
+          ],
+          "zrodlo": "TrueLayer, pilotaż Papa John's",
+          "styl": "notatka"
+        },
+        "prompt": "Minimalistyczna ilustracja na jasnym tle: zamknięte pudełko po pizzy na drewnianym stole, obok niego równy słupek monet i mała mosiężna kłódka, widok z góry pod lekkim kątem, miękkie światło dzienne, wyciszone kolory z jednym czerwonym akcentem, główny motyw na środku kadru z zapasem na brzegach, bez karty płatniczej, bez tekstu i bez ludzi, format 3:4.",
+        "mem": {
+          "szablon": "Drake Hotline Bling",
+          "link": "https://imgflip.com/memegenerator/Drake-Hotline-Bling",
+          "podglad": "https://i.imgflip.com/4/30b1gx.jpg",
+          "tekst": "góra: Limit wydatków agenta wpisany w prompt\ndół: Limit wydatków ustawiony w banku"
+        },
+        "infografika_plik": "obrazki/t5.png"
+      },
+      "termin": "2026-12-09 20:00",
+      "fakty": [
+        "Papa John's, TrueLayer, Lloyds, pierwsze użycie VRP w transakcjach agentów, piaskownica FCA, Simoneschi o „jedynie początku”: mamstartup.pl (źródło newsa).",
+        "Definicja VRP w poście sparafrazowana z artykułu: uprawnienie do pobierania powtarzalnych kwot o różnej wysokości; klient ustala limity w banku; dane karty nie są udostępniane. Artykuł nie podaje kwoty zamówienia ani wysokości limitów.",
+        "Visa Agentic Ready for Acceptance, 85+ firm, Autopay, IdoSell, PayU, Przelewy24: opis z wydania #49 (dane.csv, mamstartup.pl o Visie); opis mówi o standardach dla kart konsumenckich i biznesowych.",
+        "Zdania o kontroli, limicie w prompcie i budżecie tokenów to wnioski Kuby, bez źródła; przykład „50 zł” jest hipotetyczny. Zastrzeżenie: informacja o Lloyds i NatWest z opisu wydania to deklaracja TrueLayer, w poście pominięta."
+      ],
+      "publikuj": true,
+      "uwaga_kuby": "[weryfikacja] cel piaskownicy FCA usunięty; „w Europie” przy 85 firmach Visa; „uważa, że to dopiero początek” zamiast cytatu",
+      "wynik": {},
+      "weryfikacja": {
+        "id": "t5",
+        "data": "2026-12-03 12:00",
+        "fakty": [
+          {
+            "fakt": "Spójność: post pisze o VRP banku Lloyds; TNW podaje też NatWest",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://thenextweb.com/news/papa-johns-ai-agent-pay-by-bank-truelayer-fca-pilot",
+            "link": "https://thenextweb.com/news/papa-johns-ai-agent-pay-by-bank-truelayer-fca-pilot",
+            "cytat": "first time Lloyds' and NatWest' VRP systems were used for agentic payments",
+            "uwaga": "Post: „po raz pierwszy ... użyto ... VRP banku Lloyds”. mamstartup.pl (źródło newsa) mówi dokładnie o Lloyds; TNW: pierwsze użycie VRP Lloyds i NatWest. Post nie twierdzi, że tylko Lloyds, więc nie ma sprzeczności; deklaracja „pierwszy raz” pochodzi od TrueLayer. Opcjonalnie: „m.in. banku Lloyds”."
+          },
+          {
+            "fakt": "Pilotaż w regulacyjnej piaskownicy FCA poświęconej AI",
+            "gdzie": "linkedin",
+            "status": "potwierdzony",
+            "zrodlo": "https://mamstartup.pl/agent-ai-zamowil-i-oplacil-pizze-bez-karty-platniczej-pierwsza-taka-transakcja-w-wielkiej-brytanii/",
+            "link": "https://mamstartup.pl/agent-ai-zamowil-i-oplacil-pizze-bez-karty-platniczej-pierwsza-taka-transakcja-w-wielkiej-brytanii/#:~:text=regulacyjnej%20piaskownicy%20po%C5%9Bwi%C4%99conej%20sztucznej%20inteligencji",
+            "cytat": "regulacyjnej piaskownicy poświęconej sztucznej inteligencji",
+            "uwaga": "Cel testu usunięty z posta. TNW: „inside the Financial Conduct Authority’s Supercharged Sandbox”. Drobna usterka językowa w LinkedIn: „piaskownica regulacyjna brytyjskiego FCA, poświęconej AI” (powinno być „poświęcona”)."
+          },
+          {
+            "fakt": "Visa Agentic Ready for Acceptance: ponad 85 firm w Europie",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://www.mynewsdesk.com/uk/visa/pressreleases/visa-expands-agentic-ready-to-help-scale-trusted-ai-commerce-across-europe-3478924",
+            "link": "https://www.mynewsdesk.com/uk/visa/pressreleases/visa-expands-agentic-ready-to-help-scale-trusted-ai-commerce-across-europe-3478924#:~:text=more%20than%2085%20acceptance%20participants%20across%20Europe",
+            "cytat": "The release says the launch is with more than 85 acceptance participants across Europe",
+            "uwaga": "Post ma już „w Europie” (zgodne ze źródłem). Źródło pierwotne to komunikat Visa (materiał o własnym programie), plus mamstartup.pl/ffnews; to stan na start programu."
+          },
+          {
+            "fakt": "Autopay, IdoSell, PayU i Przelewy24 uczestniczą w programie Visa",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://www.mynewsdesk.com/uk/visa/pressreleases/visa-expands-agentic-ready-to-help-scale-trusted-ai-commerce-across-europe-3478924",
+            "link": "https://www.mynewsdesk.com/uk/visa/pressreleases/visa-expands-agentic-ready-to-help-scale-trusted-ai-commerce-across-europe-3478924",
+            "cytat": "Przelewy24, Autopay, IdoSell, PayU (lista early acceptance partners)",
+            "uwaga": "Komunikat Visa wymienia wszystkie cztery firmy; wyszukiwanie ogólne potwierdziło niezależnie Autopay, IdoSell i PayU. Mamstartup.pl: „Autopay, IdoSell, PayU oraz Przelewy24”. Dwa źródła, oba oparte na komunikacie Visa."
+          },
+          {
+            "fakt": "Program dotyczy płatności agentów kartami (karty konsumenckie i biznesowe)",
+            "gdzie": "linkedin",
+            "status": "potwierdzony",
+            "zrodlo": "https://www.mynewsdesk.com/uk/visa/pressreleases/visa-expands-agentic-ready-to-help-scale-trusted-ai-commerce-across-europe-3478924",
+            "link": "https://www.mynewsdesk.com/uk/visa/pressreleases/visa-expands-agentic-ready-to-help-scale-trusted-ai-commerce-across-europe-3478924",
+            "cytat": "supports agentic transactions on both consumer and commercial cards",
+            "uwaga": "Zgodne z opisem. Źródło to materiał Visa o własnym programie."
+          },
+          {
+            "fakt": "W pilotażu z Papa John's agent AI zapłacił za pizzę z konta klienta; płatność przez otwartą bankowość TrueLayer, bez karty",
+            "gdzie": "linkedin, x, infografika",
+            "status": "potwierdzony",
+            "zrodlo": "https://mamstartup.pl/agent-ai-zamowil-i-oplacil-pizze-bez-karty-platniczej-pierwsza-taka-transakcja-w-wielkiej-brytanii/",
+            "link": "https://mamstartup.pl/agent-ai-zamowil-i-oplacil-pizze-bez-karty-platniczej-pierwsza-taka-transakcja-w-wielkiej-brytanii/#:~:text=dedykowany%20agent%20AI%20marki%20Papa%20John",
+            "cytat": "dedykowany agent AI marki Papa John’s",
+            "uwaga": "Drugie źródło: TNW, Open Banking Expo, Paypers (agent zamówił 9 mini margherit i obciążył konto bankowe). Pierwsze „takie” na brytyjskim rynku wg TrueLayer (deklaracja firmy)."
+          },
+          {
+            "fakt": "Po raz pierwszy w transakcjach agentów użyto VRP banku Lloyds",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://mamstartup.pl/agent-ai-zamowil-i-oplacil-pizze-bez-karty-platniczej-pierwsza-taka-transakcja-w-wielkiej-brytanii/",
+            "link": "https://mamstartup.pl/agent-ai-zamowil-i-oplacil-pizze-bez-karty-platniczej-pierwsza-taka-transakcja-w-wielkiej-brytanii/#:~:text=po%20raz%20pierwszy%20w%20historii%20wykorzystano%20interfejsy",
+            "cytat": "po raz pierwszy w historii wykorzystano interfejsy programistyczne zmiennych płatności cyklicznych (VRP) banku Lloyds",
+            "uwaga": "Twierdzenie „pierwszy raz” pochodzi od TrueLayer (relacje: Open Banking Expo, TNW). Jedno źródło pierwotne; to deklaracja firmy, nie niezależna weryfikacja."
+          },
+          {
+            "fakt": "VRP: zgoda klienta na płatności o różnej wysokości w granicach limitu ustalonego w banku",
+            "gdzie": "linkedin, x, infografika",
+            "status": "potwierdzony",
+            "zrodlo": "https://mamstartup.pl/agent-ai-zamowil-i-oplacil-pizze-bez-karty-platniczej-pierwsza-taka-transakcja-w-wielkiej-brytanii/",
+            "link": "https://mamstartup.pl/agent-ai-zamowil-i-oplacil-pizze-bez-karty-platniczej-pierwsza-taka-transakcja-w-wielkiej-brytanii/#:~:text=uprawnienie%20do%20pobierania%20powtarzalnych%20kwot%20o%20r%C3%B3%C5%BCnej",
+            "cytat": "daje dostawcy usług płatniczych uprawnienie do pobierania powtarzalnych kwot o różnej wysokości",
+            "uwaga": "TNW: „customer sets spending limits with their bank, and the bank declines any payment above them”. Dwa źródła."
+          },
+          {
+            "fakt": "Limit wydatków egzekwuje bank, nie agent",
+            "gdzie": "linkedin, x, infografika",
+            "status": "potwierdzony",
+            "zrodlo": "https://thenextweb.com/news/papa-johns-ai-agent-pay-by-bank-truelayer-fca-pilot",
+            "link": "https://thenextweb.com/news/papa-johns-ai-agent-pay-by-bank-truelayer-fca-pilot",
+            "cytat": "Spending limits were enforced by the customer's bank, not the AI agent",
+            "uwaga": "TNW i relacje wtórne (zbieżne z komunikatem TrueLayer). Drugie źródło poza mamstartup.pl."
+          },
+          {
+            "fakt": "Dane karty nie są udostępniane",
+            "gdzie": "linkedin, x, infografika",
+            "status": "potwierdzony",
+            "zrodlo": "https://mamstartup.pl/agent-ai-zamowil-i-oplacil-pizze-bez-karty-platniczej-pierwsza-taka-transakcja-w-wielkiej-brytanii/",
+            "link": "https://mamstartup.pl/agent-ai-zamowil-i-oplacil-pizze-bez-karty-platniczej-pierwsza-taka-transakcja-w-wielkiej-brytanii/",
+            "cytat": "bez udostępniania wrażliwych danych karty płatniczej",
+            "uwaga": "Źródło mówi „wrażliwych danych karty”; „w ogóle” jest uproszczeniem, ale sens zgodny (płatność z konta, bez karty)."
+          },
+          {
+            "fakt": "Szef TrueLayer uważa, że pizza to dopiero początek (parafraza, bez cudzysłowu)",
+            "gdzie": "linkedin",
+            "status": "potwierdzony",
+            "zrodlo": "https://mamstartup.pl/agent-ai-zamowil-i-oplacil-pizze-bez-karty-platniczej-pierwsza-taka-transakcja-w-wielkiej-brytanii/",
+            "link": "https://mamstartup.pl/agent-ai-zamowil-i-oplacil-pizze-bez-karty-platniczej-pierwsza-taka-transakcja-w-wielkiej-brytanii/",
+            "cytat": "dzisiejsze zamówienie pizzy jest jedynie początkiem",
+            "uwaga": "Post nie używa już cudzysłowu; parafraza zgodna z mamstartup.pl i TNW („Today it’s pizza. Tomorrow it’s everything else”). Simoneschi, CEO i współzałożyciel TrueLayer."
+          },
+          {
+            "fakt": "Agent sam kompletuje koszyk i płaci",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://mamstartup.pl/agent-ai-zamowil-i-oplacil-pizze-bez-karty-platniczej-pierwsza-taka-transakcja-w-wielkiej-brytanii/",
+            "link": "https://mamstartup.pl/agent-ai-zamowil-i-oplacil-pizze-bez-karty-platniczej-pierwsza-taka-transakcja-w-wielkiej-brytanii/",
+            "cytat": "dedykowany agent AI marki Papa John’s",
+            "uwaga": "Zgodne ze źródłem (agent prowadził od koszyka do płatności); zdanie „dotąd wymagało kliknięcia człowieka” to komentarz autora."
+          },
+          {
+            "fakt": "Spójność: zdania o kontroli, sufit ustawia ktoś trzeci, agent może się pomylić, limit w prompcie to tylko prośba, budżet tokenów, „spodziewam się podobnych historii”, „sklepy mogą obsługiwać agentów na dwa sposoby”",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "",
+            "link": "",
+            "cytat": "",
+            "uwaga": "Wnioski i opinie autora, poprawnie jako opinie; „50 zł” hipotetyczne. Infografika nie zawiera już „nie da się zmienić promptem” (punkt: „Limit leży poza agentem, w systemie banku” – zgodne z TNW)."
+          },
+          {
+            "fakt": "Spójność: całość",
+            "gdzie": "całość",
+            "status": "potwierdzony",
+            "zrodlo": "",
+            "link": "",
+            "cytat": "",
+            "uwaga": "Poprzednie zastrzeżenia (cel piaskownicy, „w Europie”, cudzysłów, infografika) usunięte. LinkedIn i X spójne. Pozostaje drobna usterka gramatyczna „piaskownica ... poświęconej AI”."
+          }
+        ]
+      }
+    },
+    {
+      "id": "t7",
+      "rodzaj": "temat",
+      "temat": "Ramp: 99% adopcji, te same wydania",
+      "link_newsa": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+      "tytul_newsa": "Jak Ramp stał się firmą AI-native: własny router, agent kodujący i 99% adopcji",
+      "kat": "Agent kodujący zwiększył liczbę commitów około sześciokrotnie, a wydań nie, więc wąskim gardłem stają się testy, review i wdrożenie, nie pisanie kodu.",
+      "linkedin": "W Ramp 99% inżynierów korzysta z własnego agenta kodującego Inspect, a commitów jest około sześć razy więcej. Liczba wydań produktu została mniej więcej taka sama.\n\nRamp to fintech z około 300 inżynierami. Zamiast kupować gotowe narzędzia, zbudował własne: router do modeli, agenta Inspect i platformę do zarządzania agentami. Router wybiera najtańszy model pasujący do zadania i przełącza się na innego dostawcę, gdy pierwszy ma awarię. Według firmy razem z kontrolą kosztów obniżył rachunek za AI o 30%.\n\nFundamentem są testy z czasów sprzed agentów. Ramp inwestuje w automatyczne testy od około 2022 roku, a dziś około 3500 testów end-to-end wykonuje się w około 5 minut. Są stabilne, bo nagrywają i odtwarzają żądania HTTP zamiast łączyć się z prawdziwymi usługami. Do tego agent o nazwie Testo czyta zmiany i opis pull requesta, układa plan testów i pisze jednorazowe testy, które mają szukać błędów, a po sprawdzeniu je wyrzuca. Wdrożenie nadal zatwierdza człowiek.\n\nWidzę tu dość prosty obraz: pisanie kodu przestało być wąskim gardłem, więc ciężar przesunął się na to, co dzieje się po nim, czyli testy i wdrożenie. Commity łatwo policzyć, ale klient widzi dopiero wydania. Część z tych commitów to pewnie drobne zmiany zlecane agentowi, więc sama liczba niewiele mówi o tym, ile dojeżdża do użytkownika.\n\nDlatego przy wdrażaniu agenta kodującego warto od początku mierzyć czas od scalenia zmiany do produkcji i liczbę wydań, a nie tylko adopcję i commity. Warto też sprawdzić, czy nasze testy wytrzymają kilkukrotnie więcej zmian dziennie, bo bez nich agent tylko szybciej zapełni kolejkę zmian czekających na wdrożenie.",
+      "komentarz": "Pełny przegląd tygodnia w #49 PrzeglądAI: https://przegladai.substack.com/p/wydanie-49-model-ergo-od-amazona-testy-modeli-w-airbnb-i-pizza-zamowiona-przez-agenta\nŹródło: https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+      "x": [
+        "W Ramp 99% inżynierów używa własnego agenta kodującego Inspect, a commitów jest około sześć razy więcej. Liczba wydań produktu została mniej więcej taka sama.",
+        "Ramp to fintech z około 300 inżynierami. Zbudował własny router do modeli, agenta Inspect i platformę do zarządzania agentami. Według firmy router i kontrola kosztów obniżyły rachunek za AI o 30%.",
+        "Fundament to testy sprzed ery agentów: około 3500 testów end-to-end w około 5 minut. Nagrywają i odtwarzają żądania HTTP, więc są stabilne. Wdrożenie nadal zatwierdza człowiek.",
+        "Wniosek: kod przestał być wąskim gardłem, liczą się testy i wdrożenie. Przy agentach warto mierzyć czas od scalenia do produkcji, nie tylko commity.",
+        "Więcej w #49 PrzeglądAI: https://przegladai.substack.com/p/wydanie-49-model-ergo-od-amazona-testy-modeli-w-airbnb-i-pizza-zamowiona-przez-agenta"
+      ],
+      "obrazek": {
+        "wybrany": "infografika",
+        "infografika": {
+          "rodzaj": "liczba",
+          "liczba": "6x",
+          "podpis": "tyle razy więcej commitów w Ramp, a liczba wydań produktu została mniej więcej taka sama",
+          "zrodlo": "The Pragmatic Engineer",
+          "styl": "notatka"
+        },
+        "prompt": "Minimalistyczna ilustracja na jasnym papierowym tle: sześć równych stosów kartek stoi w rzędzie przed jedną małą pieczątką na drewnianym biurku, a za pieczątką leży tylko jeden cienki stosik, widok z góry pod lekkim skosem, miękkie światło dzienne, wyciszone kolory z jednym pomarańczowym akcentem, główny motyw na środku kadru z zapasem na brzegach, bez tekstu i bez ludzi, format 3:4.",
+        "mem": {
+          "szablon": "Gru's Plan",
+          "link": "https://imgflip.com/memegenerator/Grus-Plan",
+          "podglad": "https://i.imgflip.com/4/26jxvz.jpg",
+          "tekst": "1: Dać agenta kodującego 99% inżynierów\n2: Commitów jest około sześć razy więcej\n3: Liczba wydań prawie bez zmian\n4: Liczba wydań prawie bez zmian"
+        },
+        "infografika_plik": "obrazki/t7.png",
+        "plik": "obrazki/t7.png"
+      },
+      "termin": "2026-12-10 08:30",
+      "fakty": [
+        "99% adopcji Inspect, ok. 300 inżynierów, router -30% rachunku, ok. 3500 testów e2e w ok. 5 min, człowiek klika wdrożenie: opis z wydania #49 (dane.csv)",
+        "ok. 6x więcej commitów i stała liczba wydań: widoczna część artykułu Pragmatic Engineer (osobna metryka od 6x sesji w Inspect od czerwca)",
+        "testy od ok. 2022, nagrywanie i odtwarzanie żądań HTTP (inspiracja VCR), flakiness ok. 0,1%, Testo (jednorazowe testy adwersarialne na PR, nie trafiają do zestawu): widoczna część artykułu",
+        "router: najtańszy model pasujący do zadania i fallback przy awarii dostawcy: widoczna część artykułu; 30% to deklaracja z artykułu/opisu",
+        "zdanie o wdrożeniu zatwierdzanym przez człowieka i część za paywallem: nie sprawdzono pełnego tekstu; 'część commitów to pewnie drobne zmiany' to opinia Kuby, nie fakt ze źródła"
+      ],
+      "publikuj": true,
+      "uwaga_kuby": "[weryfikacja] Testo nie pisze testów „dla każdego” PR; 30% to router razem z kontrolą kosztów; review usunięte z wniosku (nie ma go w źródle) ; „kolejka zmian czekających na wdrożenie” zamiast „do review”",
+      "wynik": {},
+      "weryfikacja": {
+        "id": "t7",
+        "data": "2026-12-03 13:00",
+        "fakty": [
+          {
+            "fakt": "Spójność: LinkedIn kończy się zdaniem „bez nich agent tylko szybciej zapełni kolejkę do review”",
+            "gdzie": "linkedin",
+            "status": "potwierdzony",
+            "zrodlo": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+            "link": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+            "cytat": "",
+            "uwaga": "Artykuł nie mówi o review jako wąskim gardle (opisuje tylko agenta Review Buddy do code review). Wniosek w poście i wątku X już mówi „testy i wdrożenie”, a ostatnie zdanie LinkedIn nadal wprowadza review. To opinia Kuby, nie błąd faktograficzny, ale niespójna z poprawką. Zmień na „bez nich agent tylko szybciej zapełni kolejkę zmian czekających na wdrożenie” albo usuń „do review”. [Poprawione w poście po raporcie weryfikatora; sprawdzone tylko przez Claude, nie ponownym weryfikatorem.]"
+          },
+          {
+            "fakt": "Testo czyta zmiany i opis pull requesta, układa plan testów (poprawka)",
+            "gdzie": "linkedin",
+            "status": "potwierdzony",
+            "zrodlo": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+            "link": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation#:~:text=The%20AI%20agent%20Testo%20reads%20the%20code%20diff",
+            "cytat": "The AI agent Testo reads the code diff and PR description, then builds its own test plan.",
+            "uwaga": "Zniknęło „dla każdego PR”; obecne sformułowanie zgodne ze źródłem. Jedno źródło (Pragmatic Engineer), materiał o firmie Ramp."
+          },
+          {
+            "fakt": "30% niższy rachunek za AI dzięki routerowi łącznie z kontrolą kosztów (poprawka)",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+            "link": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation#:~:text=Ramp%20cut%20its%20own%20AI%20bill%20by%2030%25",
+            "cytat": "Ramp cut its own AI bill by 30% thanks to this router, smart routing, and cost controls.",
+            "uwaga": "Post: „Według firmy razem z kontrolą kosztów” (LinkedIn) i „router i kontrola kosztów” (X) – zgodne. Jedno źródło; deklaracja firmy o sobie (marketing), brak niezależnego potwierdzenia. Drobne: LinkedIn pomija „smart routing”, co nie zmienia sensu."
+          },
+          {
+            "fakt": "Spójność: całość",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+            "link": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+            "cytat": "",
+            "uwaga": "Dwie poprzednie rozbieżności (Testo „dla każdego PR”, 30% tylko dzięki routerowi) zniknęły; LinkedIn i X zgodne liczbowo. Pozostaje jedna drobna niespójność: „kolejka do review” w ostatnim zdaniu LinkedIn (patrz wyżej). Poza tym brak problemów. [Poprawione w poście po raporcie weryfikatora; sprawdzone tylko przez Claude, nie ponownym weryfikatorem.]"
+          },
+          {
+            "fakt": "Spójność: „Liczba wydań ... mniej więcej taka sama” przy „6x commitów” – właściwa metryka (commity, nie sesje Inspect)",
+            "gdzie": "linkedin, x, infografika",
+            "status": "potwierdzony",
+            "zrodlo": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+            "link": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation#:~:text=even%20as%20engineers%20commit%206x%20as%20much%20code",
+            "cytat": "even as engineers commit 6x as much code versus before.",
+            "uwaga": "Post używa właściwej metryki (6x commitów), nie osobnej 6x sesji Inspect od czerwca. Jednak źródło mówi „versus before” bez podania okresu odniesienia; „około sześć razy więcej” jest OK, ale „6x” w infografice niczego nie osadza w czasie. Jedno źródło (Pragmatic Engineer, widoczna część); wyszukiwanie WebSearch nie znalazło niezależnego potwierdzenia tej liczby."
+          },
+          {
+            "fakt": "99% inżynierów korzysta z Inspect (własny agent kodujący Ramp)",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+            "link": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation#:~:text=adoption%20of%20Inspect%20across%20engineering%20hit%2099%25",
+            "cytat": "adoption of Inspect across engineering hit 99% (up from 75%, since the August article)",
+            "uwaga": "Jedno źródło (Pragmatic Engineer, widoczna część); wyszukiwanie WebSearch nie znalazło niezależnego potwierdzenia tej liczby. Dane z wypowiedzi/materiału Ramp o sobie. Uwaga: to „adoption” (użycie), nie wszyscy 99% muszą codziennie commitować."
+          },
+          {
+            "fakt": "Liczba wydań produktu została mniej więcej taka sama",
+            "gdzie": "linkedin, x, infografika",
+            "status": "potwierdzony",
+            "zrodlo": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+            "link": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation#:~:text=the%20number%20of%20product%20releases%20stayed%20flat",
+            "cytat": "the number of product releases stayed flat while Ramp spent more on AI",
+            "uwaga": "Jedno źródło (Pragmatic Engineer, widoczna część); wyszukiwanie WebSearch nie znalazło niezależnego potwierdzenia tej liczby."
+          },
+          {
+            "fakt": "Ramp ma około 300 inżynierów (fintech)",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+            "link": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation#:~:text=a%20company%20of%20~2%2C000%20people%20with%20an%20engineering",
+            "cytat": "a company of ~2,000 people with an engineering team of around 300",
+            "uwaga": "Jedno źródło (Pragmatic Engineer, widoczna część); wyszukiwanie WebSearch nie znalazło niezależnego potwierdzenia tej liczby."
+          },
+          {
+            "fakt": "Ramp zbudował własny router, agenta Inspect i platformę do zarządzania agentami (zamiast kupować)",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+            "link": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation#:~:text=chose%20to%20build%20all%20its%20AI%20infra",
+            "cytat": "Ramp chose to build all its AI infra, and has no regrets.",
+            "uwaga": "Router i Inspect potwierdzone. „Platforma do zarządzania agentami” to w artykule Laminar („managed agent harness”) – nazwa w poście ogólna, ale poprawna. Jedno źródło (Pragmatic Engineer, widoczna część); wyszukiwanie WebSearch nie znalazło niezależnego potwierdzenia tej liczby."
+          },
+          {
+            "fakt": "Router wybiera najtańszy model pasujący do zadania i przełącza na innego dostawcę przy awarii",
+            "gdzie": "linkedin",
+            "status": "potwierdzony",
+            "zrodlo": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+            "link": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation#:~:text=when%20a%20model%20provider%20failed%2C%20the%20router%20routed",
+            "cytat": "when a model provider failed, the router routed a request to a different provider, waterfall-style.",
+            "uwaga": "Jedno źródło (Pragmatic Engineer, widoczna część); wyszukiwanie WebSearch nie znalazło niezależnego potwierdzenia tej liczby."
+          },
+          {
+            "fakt": "Ramp inwestuje w automatyczne testy od ok. 2022 roku",
+            "gdzie": "linkedin",
+            "status": "potwierdzony",
+            "zrodlo": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+            "link": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation#:~:text=Ramp%20began%20investing%20heavily%20in%20automated%20tests",
+            "cytat": "Ramp began investing heavily in automated tests in around 2022",
+            "uwaga": "Jedno źródło (Pragmatic Engineer, widoczna część); wyszukiwanie WebSearch nie znalazło niezależnego potwierdzenia tej liczby."
+          },
+          {
+            "fakt": "Ok. 3500 testów end-to-end wykonuje się w ok. 5 minut",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+            "link": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation#:~:text=All%203%2C500%20tests%20run%20in%20around%20five",
+            "cytat": "All 3,500 tests run in around five minutes (!!) with a circa 0.1% flakiness rate",
+            "uwaga": "Jedno źródło (Pragmatic Engineer, widoczna część); wyszukiwanie WebSearch nie znalazło niezależnego potwierdzenia tej liczby."
+          },
+          {
+            "fakt": "Testy są stabilne, bo nagrywają i odtwarzają żądania HTTP",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+            "link": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation#:~:text=the%20suite%20replays%20the%20recorded%20HTTP%20requests",
+            "cytat": "the suite replays the recorded HTTP requests as needed",
+            "uwaga": "Źródło podaje to jako mechanizm stabilności (flakiness ok. 0,1%); „zamiast łączyć się z prawdziwymi usługami” to skrót autora – testy są najpierw nagrywane na prawdziwym środowisku. Jedno źródło (Pragmatic Engineer, widoczna część); wyszukiwanie WebSearch nie znalazło niezależnego potwierdzenia tej liczby."
+          },
+          {
+            "fakt": "Testo pisze jednorazowe testy, które mają szukać błędów, i wyrzuca je po sprawdzeniu",
+            "gdzie": "linkedin",
+            "status": "potwierdzony",
+            "zrodlo": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+            "link": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation#:~:text=Testo%E2%80%99s%20tests%20are%20throwaway%20and%20not%20added",
+            "cytat": "Testo’s tests are throwaway and not added to the test suite.",
+            "uwaga": "Jedno źródło (Pragmatic Engineer, widoczna część); wyszukiwanie WebSearch nie znalazło niezależnego potwierdzenia tej liczby."
+          },
+          {
+            "fakt": "Wdrożenie nadal zatwierdza człowiek",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+            "link": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation#:~:text=it%E2%80%99s%20still%20a%20human%20engineer%20who%20clicks",
+            "cytat": "it’s still a human engineer who clicks the button that deploys a change.",
+            "uwaga": "Zdanie jest też w widocznej części artykułu (nie tylko w opisie wydania). Jedno źródło (Pragmatic Engineer, widoczna część); wyszukiwanie WebSearch nie znalazło niezależnego potwierdzenia tej liczby."
+          }
+        ]
+      }
+    },
+    {
+      "id": "t8",
+      "rodzaj": "temat",
+      "temat": "Luka organizacyjna AI",
+      "link_newsa": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+      "tytul_newsa": "Dlaczego AI daje korzyści pojedynczym pracownikom, ale nie całym firmom",
+      "kat": "AI pomaga jednostkom, ale firmy potrzebują właściciela wspólnych skilli i jasnych zasad, komu agent odpowiada.",
+      "linkedin": "Jedna firma ma tysiące skilli dla AI i nikt ich nie porządkuje, a w innej rada ds. AI zbiera się kilka razy na kwartał, żeby zatwierdzić każdy skill z osobna.\n\nProfesor z Wharton, Ethan Mollick, nazywa to „luką organizacyjną”: AI mocno pomaga pojedynczym osobom, ale firma jako całość zyskuje dużo mniej. Skill to zapisana instrukcja, z której agent korzysta przy konkretnym zadaniu, na przykład „tak u nas wygląda review”. Z rozmów Mollicka z kadrą firm, które postawiły na AI, wynika, że niektóre zespoły po 2–3 osoby są dziś 10–100 razy bardziej produktywne niż rok temu. To wrażenia rozmówców, a nie pomiar.\n\nNajciekawsze są dla mnie dwa wątki. Po pierwsze, badania pokazały, że gdy przydatne skille toną wśród bezużytecznych, AI gorzej trafia w ten właściwy. Czyli zbieranie wszystkiego jak leci szkodzi, a ręczne zatwierdzanie każdej pozycji robi z rady wąskie gardło. Po drugie, Google na pięć miesięcy dodał agenta do ponad 20 zespołów. Był przydatny, ale społecznie niezgrabny: na luźną prośbę wrzucił link do niedokończonego szkicu, a drobne sprawy zgłaszał osobom wyżej w hierarchii.\n\nWidzę tu problem znany każdemu managerowi: narzędzie działa, ale nikt nie odpowiada za wspólne zasady. Wspólna biblioteka skilli jest jak wspólny kod. Potrzebuje właściciela, przeglądu i usuwania tego, czego nikt nie używa. Z agentem w zespole jest podobnie, bo jeśli dwie osoby proszą go o sprzeczne rzeczy, ktoś musi wcześniej ustalić, czyje polecenie wygrywa.\n\nNa start wystarczy mała rzecz: jedno miejsce na skille z wyznaczonym właścicielem każdego z nich, krótki przegląd raz w miesiącu i spisane zasady, komu agent odpowiada, a komu tylko pomaga.",
+      "komentarz": "Pełny przegląd tygodnia w #49 PrzeglądAI: https://przegladai.substack.com/p/wydanie-49-model-ergo-od-amazona-testy-modeli-w-airbnb-i-pizza-zamowiona-przez-agenta\nŹródło: https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+      "x": [
+        "Jedna firma ma tysiące skilli dla AI i nikt ich nie porządkuje. W innej rada ds. AI zbiera się kilka razy na kwartał, żeby zatwierdzić każdy z osobna. To dwie skrajności.",
+        "Ethan Mollick z Wharton nazywa to „luką organizacyjną”. Kadra firm stawiających na AI mówi, że niektóre zespoły po 2–3 osoby są dziś 10–100 razy bardziej produktywne. To wrażenia z rozmów, nie pomiar.",
+        "Badania: gdy przydatne skille toną wśród bezużytecznych, AI gorzej trafia w ten właściwy. Zbieranie wszystkiego jak leci szkodzi, a zatwierdzanie każdego ręcznie robi z rady wąskie gardło.",
+        "Google dodał agenta do ponad 20 zespołów na pięć miesięcy. Przydatny, ale niezgrabny: na luźną prośbę wrzucił link do niedokończonego szkicu, a drobiazgi zgłaszał wyżej.",
+        "Na start: jedno miejsce na skille, właściciel każdego z nich, przegląd raz w miesiącu i spisane zasady, komu agent odpowiada. Pełny przegląd tygodnia: https://przegladai.substack.com/p/wydanie-49-model-ergo-od-amazona-testy-modeli-w-airbnb-i-pizza-zamowiona-przez-agenta"
+      ],
+      "obrazek": {
+        "wybrany": "infografika",
+        "infografika": {
+          "rodzaj": "liczba",
+          "liczba": "10–100×",
+          "podpis": "tyle razy bardziej produktywne są niektóre zespoły po 2–3 osoby, według wrażeń kadry z rozmów autora, nie pomiaru",
+          "zrodlo": "Ethan Mollick, One Useful Thing",
+          "styl": "notatka"
+        },
+        "prompt": "Minimalistyczna ilustracja w ciepłych, papierowych kolorach: duży regał z szufladami na kartoteki, w którym kilka szuflad jest opisanych odręcznie i uporządkowanych, a reszta wypchana luźnymi, pomiętymi kartkami; obok mały kubek z długopisami. Główny motyw na środku kadru z zapasem na brzegach, bez tekstu, bez ludzi, format 3:4.",
+        "mem": {
+          "szablon": "Two Buttons",
+          "link": "https://imgflip.com/memegenerator/Two-Buttons",
+          "podglad": "https://i.imgflip.com/4/1g8my4.jpg",
+          "tekst": "lewy przycisk: Tysiące skilli bez właściciela\nprawy przycisk: Rada, która zatwierdza każdy skill osobno\ndół: Ja, szukający środka dla naszej biblioteki skilli"
+        },
+        "infografika_plik": "obrazki/t8.png",
+        "plik": "obrazki/t8.png"
+      },
+      "termin": "2026-12-10 20:00",
+      "fakty": [
+        "Tysiące skilli w jednej firmie i rada AI zbierająca się kilka razy na kwartał: artykuł Mollicka (zakres: dwie nienazwane firmy).",
+        "10–100 razy: wrażenia kadry z rozmów autora, anegdotyczne, nie pomiar.",
+        "Skille tonące wśród bezużytecznych utrudniają AI trafienie w właściwy: badanie cytowane przez Mollicka.",
+        "Google: agent w ponad 20 zespołach przez pięć miesięcy; link do niedokończonego szkicu i eskalowanie drobiazgów: badanie cytowane przez Mollicka.",
+        "Wharton: Ethan Mollick jest profesorem Wharton (opis z wydania)."
+      ],
+      "publikuj": true,
+      "uwaga_kuby": "[weryfikacja] „niektóre zespoły” 10–100×; zdanie „obie mają ten sam problem” zastąpione „to dwie skrajności”",
+      "wynik": {},
+      "weryfikacja": {
+        "id": "t8",
+        "data": "2026-12-03 13:00",
+        "fakty": [
+          {
+            "fakt": "Tysiące skilli w jednej firmie; w innej rada AI zbierająca się kilka razy na kwartał i zatwierdzająca każdy skill",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+            "link": "https://www.oneusefulthing.org/p/the-organizational-ai-gap#:~:text=One%20large%20company%20I%20know%20has%20thousands",
+            "cytat": "One large company I know has thousands of skills in its internal repository ... another has an AI council that meets a few times a quarter and has to approve each skill.",
+            "uwaga": "Jedno źródło (Mollick, anegdota o dwóch nienazwanych firmach). Post słusznie pisze „jedna firma/w innej”, bez przypisania Mollickowi jako własnego badania."
+          },
+          {
+            "fakt": "Niektóre zespoły po 2–3 osoby są dziś 10–100 razy bardziej produktywne niż rok temu (wrażenia kadry z rozmów Mollicka, nie pomiar)",
+            "gdzie": "linkedin, x, infografika",
+            "status": "potwierdzony",
+            "zrodlo": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+            "link": "https://www.oneusefulthing.org/p/the-organizational-ai-gap#:~:text=ten%20to%20a%20hundred%20times%20more%20productive",
+            "cytat": "a few teams of two or three people ... ten to a hundred times more productive with AI than they were even a year ago",
+            "uwaga": "Mollick relacjonuje słowa menedżerów firm agresywnie wdrażających AI; wypowiedź z drugiej ręki, nie pomiar. Źródło: „a few teams of two or three people”. Post teraz pisze „niektóre zespoły” i „wrażenia rozmówców, a nie pomiar”, więc poprzednia nieścisłość zniknęła. Jedno źródło; brak niezależnego potwierdzenia."
+          },
+          {
+            "fakt": "Badania: gdy garstka przydatnych skilli tonie wśród bezużytecznych, AI gorzej trafia w ten właściwy",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+            "link": "https://www.oneusefulthing.org/p/the-organizational-ai-gap#:~:text=when%20a%20small%20set%20of%20helpful%20skills",
+            "cytat": "when a small set of helpful skills was buried in a library of useless ones, AIs struggled to find the right skill to use",
+            "uwaga": "Mollick cytuje badanie (link do arXiv); post pisze „badania pokazały”, nie przypisuje Mollickowi jako własnych. Jedno źródło (nie otwierałem samego preprintu)."
+          },
+          {
+            "fakt": "Google: agent (AI teammate) w ponad 20 zespołach przez pięć miesięcy",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+            "link": "https://www.oneusefulthing.org/p/the-organizational-ai-gap#:~:text=placed%20an%20AI%20teammate%20on%20more%20than%2020",
+            "cytat": "placed an AI teammate on more than 20 real teams for five months",
+            "uwaga": "Drugie źródło: preprint arXiv „Working with Agentic Teammates” (Google Research/DeepMind), streszczenie: ponad 20 zespołów, pięć miesięcy. Mollick relacjonuje badanie Google; post przypisuje je Google, nie Mollickowi."
+          },
+          {
+            "fakt": "Agent był przydatny, ale społecznie niezgrabny: na luźną prośbę wrzucił link do niedokończonego szkicu",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+            "link": "https://www.oneusefulthing.org/p/the-organizational-ai-gap#:~:text=it%20posted%20a%20link%20to%20the%20unfinished",
+            "cytat": "it posted a link to the unfinished draft, which its owner had not wanted anyone to see yet",
+            "uwaga": "Źródło: kolega luźno zapytał o postęp plakatu, agent wrzucił link do szkicu, którego właściciel nie chciał jeszcze pokazywać. Jedno źródło (Mollick; wtórne streszczenia potwierdzają społeczne niezręczności agenta ogólnie, nie ten przykład)."
+          },
+          {
+            "fakt": "Agent zgłaszał drobne sprawy osobom wyżej w hierarchii",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+            "link": "https://www.oneusefulthing.org/p/the-organizational-ai-gap#:~:text=It%20also%20had%20a%20bad%20habit",
+            "cytat": "It also had a bad habit of reaching out to senior people for minor problems.",
+            "uwaga": "Jedno źródło (Mollick)."
+          },
+          {
+            "fakt": "Nazwa „luka organizacyjna”; AI mocno pomaga pojedynczym osobom, a firma jako całość zyskuje dużo mniej",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+            "link": "https://www.oneusefulthing.org/p/the-organizational-ai-gap#:~:text=organizations%20are%20struggling%20to%20take%20advantage",
+            "cytat": "organizations are struggling to take advantage of that capability",
+            "uwaga": "Tytuł artykułu: „The Organizational AI Gap”; w treści fraza nie jest zdefiniowana, ale teza (AI to „single-player technology”, 10 000 prywatnych kont daje firmie niewiele) jest zgodna. Tłumaczenie tytułu OK."
+          },
+          {
+            "fakt": "Ethan Mollick jest profesorem Wharton",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://faculty.wharton.upenn.edu/profile/emollick",
+            "link": "https://faculty.wharton.upenn.edu/profile/emollick",
+            "cytat": "Ethan Mollick is a professor at the Wharton School of the University of Pennsylvania.",
+            "uwaga": "Artykuł Mollicka nie wymienia Wharton (tylko „colleagues at Penn”); potwierdzone na stronie wydziału Wharton (jedno źródło + wiele wtórnych). Link do profilu."
+          },
+          {
+            "fakt": "Skill to zapisana instrukcja, z której agent korzysta przy konkretnym zadaniu (np. „tak u nas wygląda review”)",
+            "gdzie": "linkedin",
+            "status": "potwierdzony",
+            "zrodlo": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+            "link": "https://www.oneusefulthing.org/p/the-organizational-ai-gap#:~:text=skills%20in%20its%20internal%20repository",
+            "cytat": "skills ... internal repository",
+            "uwaga": "Objaśnienie pojęcia przez Kubę; zgodne z powszechnym rozumieniem skilli agentów. Przykład „review” to ilustracja autora, nie ze źródła; źródło nie podaje definicji w tym brzmieniu."
+          },
+          {
+            "fakt": "Spójność: całość",
+            "gdzie": "linkedin, x, infografika",
+            "status": "potwierdzony",
+            "zrodlo": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+            "link": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+            "cytat": "",
+            "uwaga": "Poprzednie niepotwierdzone zdanie „Obie mają ten sam problem” zniknęło (X wpis 1 kończy się teraz „To dwie skrajności.”, LinkedIn go nie zawiera). „Dwie skrajności” to ujęcie Kuby zgodne ze źródłem: Mollick opisuje oba przykłady jako brak równowagi (Crowd bez Lab vs Leadership i kwartalna rada), choć nie używa słowa „skrajności”. LinkedIn i X zgodne liczbowo; przypisania poprawne (10–100× to wrażenia rozmówców, firmy nienazwane, badania przypisane badaniom). Porada „Na start…” i zdanie „Czyli zbieranie wszystkiego jak leci szkodzi…” to opinie Kuby."
+          }
+        ]
+      }
+    }
+  ]
+}
