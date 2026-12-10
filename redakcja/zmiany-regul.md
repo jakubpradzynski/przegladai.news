@@ -342,3 +342,20 @@ Spisane z analizy wydań #29–#38: tytuły, opisy, tagi, priorytety, wstęp, SE
 - tagi.md, opisy.md: paywall jako tag `Za paywallem` w `Tagi`, a nie dopisek „[Za paywallem]” w opisie — odwrócona reguła z #39/#45 (na podstawie: 2× w #49 dopisek usunięty z opisu i dodany tag; nowsze wygrywa).
 - priorytety.md: dopisane wnioski z selekcji #49 (odrzucony tylko IdoSell; Nvidia przed CellGemma).
 - tytuly.md: bez zmian — tytuł wydania #49 Kuba złożył sam po rozmowie (Ergo, Airbnb, pizza); w dzienniku zapisany jako „propozycja nr 1”, bo wstawiłem go do `wydanie_ai.json` przed generowaniem; wstęp i SEO przyjęte bez zmian.
+
+## 2026-12-10 — wydanie #50 (preselekcja stron)
+
+- preselekcja.md: premiera modelu w produkcie Google bez źródła pierwotnego (Nano Banana 3 w Google Pics) przeniesiona z „tak” do „może” (na podstawie: 1 „tak” pominięte; reguła jak przy Antigravity).
+- preselekcja.md: nowa pozycja w „Zwykle może” — wspólne oświadczenia czołowych labów i rundy ~100 mln $ w mniej znanych firmach (Anthropic–OpenAI o kryptografii, Viktor), po 1 wziętym; przy powtórce „tak”.
+- preselekcja.md: polskie źródła — w #50 wzięte 3 z 21 „może” z Mam Startup i 1 z Nowy Marketing (polityka AI, inwestycje, prognozy); reguła „może” bez zmian.
+- preselekcja.md: potwierdzone „nie” dla The Decoder (6. przegląd, 0/10 „może”), OpenAI News (0/3) i Future Tools (0/20 „może”); reguły automatyczne bez zmian. Zaktualizowana tabela skuteczności stron i przykłady decyzji.
+
+## 2026-12-10 — wydanie #49 (poprawki z Substacka)
+
+- Bez zmian reguł: Opis + Czas wideo Antigravity (przeniesienie „[12 min]” do opisu przy pustym Czas) to artefakt formatu Substacka, jak w #48.
+
+## 2026-12-10 — wydanie #50
+
+- priorytety.md: dopisane wnioski z selekcji #50 — źródło pierwotne (viktor.com) przed polskim omówieniem o wyższej ocenie (Viktor); odrzucone poradniki o harnessie/specyfikacji (oba 5) przy nadmiarze tekstów o agentach; kolejność „największy news pierwszy” (Gemini 4 Live, Nano Banana 3, szyfrowanie) (na podstawie: wybór z rezerwy viktor.com + odrzucone xyz.pl, 2 odrzucone z TOP, 4 zmiany kolejności).
+- tagi.md: dwa przykłady — „Polska” zdjęte z Muse (globalny produkt uruchomiony w Polsce; 2× razem z #42, wzmocnione w opisie tagu), Instagram bez tagu „Nowości” (zmiana zasad platformy) (na podstawie: 2 zmiany tagów, 1× dodane „Polska” Viktorowi).
+- tytuly.md, wstep.md, seo.md: bez zmian — własny tytuł Kuby („Viktor wart 2 mld dolarów, Nano Banana 3 i agent Muse w Polsce”) wybrany jako 4. propozycja dopisana po rozmowie, wstęp i SEO przyjęte bez poprawek.
