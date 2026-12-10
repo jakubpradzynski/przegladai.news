@@ -359,3 +359,10 @@ Spisane z analizy wydań #29–#38: tytuły, opisy, tagi, priorytety, wstęp, SE
 - priorytety.md: dopisane wnioski z selekcji #50 — źródło pierwotne (viktor.com) przed polskim omówieniem o wyższej ocenie (Viktor); odrzucone poradniki o harnessie/specyfikacji (oba 5) przy nadmiarze tekstów o agentach; kolejność „największy news pierwszy” (Gemini 4 Live, Nano Banana 3, szyfrowanie) (na podstawie: wybór z rezerwy viktor.com + odrzucone xyz.pl, 2 odrzucone z TOP, 4 zmiany kolejności).
 - tagi.md: dwa przykłady — „Polska” zdjęte z Muse (globalny produkt uruchomiony w Polsce; 2× razem z #42, wzmocnione w opisie tagu), Instagram bez tagu „Nowości” (zmiana zasad platformy) (na podstawie: 2 zmiany tagów, 1× dodane „Polska” Viktorowi).
 - tytuly.md, wstep.md, seo.md: bez zmian — własny tytuł Kuby („Viktor wart 2 mld dolarów, Nano Banana 3 i agent Muse w Polsce”) wybrany jako 4. propozycja dopisana po rozmowie, wstęp i SEO przyjęte bez poprawek.
+
+## 2026-12-10 — wydanie #50 (posty social)
+
+- social-platformy.md: termin posta głównego 9:30 → 9:00 (1×, nie zmieniam domyślnej godziny; przy powtórce ustawić 9:00).
+- social.md: wybór tematów #50 — z 8 propozycji 3 polecone + 2 własne, do publikacji tylko post główny; zalecenie różnicowania kątów (koszt / organizacja pracy / produkt) zamiast kilku postów o agentach kodujących (na podstawie: 5 postów pogłębionych bez publikacji, 3. wydanie z rzędu z 1–2 opublikowanymi).
+- Bez zmian reguł stylu: żadnej poprawki tekstu posta przez Kubę; korekty `[weryfikacja]` (okres 84% i 71%, zakres 31%, koszt zapisu cache'u) dotyczyły faktów, nie stylu.
+

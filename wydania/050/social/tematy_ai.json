@@ -1,0 +1,69 @@
+{
+ "numer": 50,
+ "tematy": [
+  {
+   "id": "t1",
+   "link": "https://openrouter.ai/state-of-ai/2026",
+   "tytul_newsa": "State of AI 2026 – co pokazują dane z 3 kwadrylionów tokenów w OpenRouter",
+   "kat": "Dane z 3 kwadrylionów tokenów w OpenRouter: od listopada 79% tokenów generują agenci, a średnia cena za milion tokenów spadła o 84% — co to mówi o budżetowaniu AI w zespole i o uzależnieniu od jednego dostawcy.",
+   "dlaczego": "Duże liczby rynkowe, które da się przełożyć na decyzje o koszcie i wyborze dostawcy.",
+   "rekomendowany": true
+  },
+  {
+   "id": "t2",
+   "link": "https://newsletter.eng-leadership.com/p/how-ramp-and-uber-build-software",
+   "tytul_newsa": "Jak Ramp zbudował własnego agenta kodującego Inspect",
+   "kat": "Ramp: własny agent kodujący Inspect odpowiada za 74% scalonych pull requestów, a człowiek zatwierdza każdy — ważniejsze od modelu jest to, czy agent umie zweryfikować swój wynik.",
+   "dlaczego": "Konkretna liczba z dużego zespołu inżynierskiego i wniosek do zastosowania przy budowie własnego agenta.",
+   "rekomendowany": true
+  },
+  {
+   "id": "t3",
+   "link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+   "tytul_newsa": "Dlaczego agenci kodujący na Claude kosztują więcej niż na GPT – wina 5-minutowego cache'u",
+   "kat": "Agenci kodujący na Claude kosztują więcej niż na GPT głównie przez 5-minutowy cache (23% rachunku wobec 9%) — co sprawdzić w logach, zanim zespół zacznie płacić za zwykłe przerwy.",
+   "dlaczego": "Kąt kosztowy z konkretnym kontrastem i prostym następnym krokiem dla zespołu.",
+   "rekomendowany": true
+  },
+  {
+   "id": "t4",
+   "link": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x",
+   "tytul_newsa": "Google prezentuje Gemini 4 Live i Live Translate – głos AI do 3 razy tańszy od konkurencji",
+   "kat": "Gemini 4 Live: minuta rozmowy ok. 2,3 centa wobec 5,5–7 centów u OpenAI — kiedy tańszy głos AI zmienia rachunek infolinii i dlaczego własne scenariusze trzeba i tak przetestować.",
+   "dlaczego": "Nowy produkt Google z ceną, którą łatwo porównać, i zastrzeżeniem o agentowych zadaniach.",
+   "rekomendowany": false
+  },
+  {
+   "id": "t5",
+   "link": "https://openai.com/pl-PL/index/joint-statement-recent-advances-cryptography/",
+   "tytul_newsa": "OpenAI i Anthropic znalazły luki w mechanizmach kryptograficznych podczas testów modeli",
+   "kat": "Modele OpenAI i Anthropic same znalazły słabości w części kryptografii; Cloudflare przesuwa migrację na koniec Q1 2027 — jak zespół może zacząć od spisu systemów opartych na RSA i krzywych eliptycznych.",
+   "dlaczego": "Duży news bezpieczeństwa z konkretnym, wykonalnym krokiem dla zespołu IT.",
+   "rekomendowany": false
+  },
+  {
+   "id": "t6",
+   "link": "https://fairplayforkids.org/breaking-news-amazon-de-lists-ai-chatbot-toys-for-children/",
+   "tytul_newsa": "Amazon usuwa większość zabawek z chatbotami AI dla dzieci",
+   "kat": "Amazon wycofuje większość zabawek z chatbotami AI dla dzieci tydzień po liście 150 organizacji — kanały sprzedaży zaczynają wymuszać zasady szybciej niż prawo.",
+   "dlaczego": "Zaskakująca historia z konsekwencją dla firm budujących produkty z AI.",
+   "rekomendowany": false
+  },
+  {
+   "id": "t7",
+   "link": "https://mamstartup.pl/ponad-14-mln-zl-na-nadzor-nad-algorytmami-oto-koszty-startu-polskiej-komisji-ds-ai/",
+   "tytul_newsa": "Ponad 14 mln zł na start polskiego nadzoru nad AI",
+   "kat": "14 mln zł na start polskiej Komisji Rozwoju i Bezpieczeństwa AI w budżecie na 2027 — co oznacza pierwszy pełny rok polskiego nadzoru nad AI dla firm.",
+   "dlaczego": "Polska scena AI z konkretną kwotą; wątek prawny, który Kuba lubi.",
+   "rekomendowany": false
+  },
+  {
+   "id": "t8",
+   "link": "https://newsletter.eng-leadership.com/p/now-that-ai-agents-write-most-of",
+   "tytul_newsa": "Jaka jest rola inżyniera, gdy agenci AI piszą większość kodu",
+   "kat": "Gdy agenci piszą większość kodu, wartość inżyniera zależy od wyboru problemów, odpowiedzialności i podnoszenia poziomu zespołu — jak o tym rozmawiać z zespołem i przy rekrutacji.",
+   "dlaczego": "Rola dewelopera i managera w zespole z agentami — najmocniejszy kąt Kuby.",
+   "rekomendowany": false
+  }
+ ]
+}

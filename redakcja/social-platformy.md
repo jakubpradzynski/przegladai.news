@@ -73,3 +73,4 @@ Najlepszy (najmocniejszy haczyk) idzie na wtorek.
 _(uzupełnia `ucz-sie` na podstawie dziennika — etap `social`: pola `x`, `komentarz`, `termin`)_
 - #47 w-7g4bp, w-fp505 (termin): 27.11 8:30 → 22.11 10:30 (niedziela) oraz 2.12 8:30 → 25.11 20:00 — terminy zbliżone do wydania, także wieczorne.
 - #48 t4, t7 (termin): 3.12 8:30 → 29.11 9:00 (niedziela) oraz 3.12 20:00 → 1.12 17:30 (poniedziałek) — terminy w pierwszych 4 dniach po wydaniu, niedziela już od 9:00, wieczór także ok. 17:30.
+- #50 glowny (termin): 11.12 9:30 → 9:00 — post główny wcześniej niż w #45–#49 (1×; wracamy do 9:30 jako domyślnego dopiero, gdy się potwierdzi; przy kolejnej zmianie na 9:00 ustaw 9:00 jako domyślne).
