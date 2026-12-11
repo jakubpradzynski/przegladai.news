@@ -55,7 +55,7 @@ _(miejsce na Twoje uwagi — AI tej sekcji nie zmienia)_
   Future Tools „OpenAI Launches Images 2.6 With GIF Support, 50% Faster Generation…” (AI: „nie”, duplikat), choć wziął też
   oryginał z openai.com — agregator dopisuje szczegóły (GIF, szybkość, API). Dlatego **duplikat agregatora zawsze „może”,
   z podpowiedzią „duplikat: <tytuł>”**; „nie” tylko przy tym samym linku albo gdy wpis niczego nie dodaje.
-- **Future Tools News: nigdy „tak”.** W #41 Kuba pominął wszystkie 3 wpisy ocenione tu na „tak” (GPT-6 — ten sam
+- **Future Tools News: nigdy „tak”.** (W #50: 0 z 20 „może” wziętych — drobne launche i duplikaty bez premiery czołowego modelu to „nie”.) W #41 Kuba pominął wszystkie 3 wpisy ocenione tu na „tak” (GPT-6 — ten sam
   news miał już z openai.com w `data.csv`; Runway Praxis-1; Team Human) i wziął 4 z „może” (plugin ChatGPT do notatek,
   EmbeddingGemma 2, raport a16z, ogłoszenie Trumpa). Premiery i stanowiska relacjonowane przez ten agregator
   to „może”; „tak” tylko gdy brak źródła pierwotnego w partii i `data.csv`. W #47 Kuba wziął tylko 2 z 46 „może” (Gemini 4 Neon, GPT-6.2 Astra and Sol — duplikaty premier
@@ -78,7 +78,8 @@ _(miejsce na Twoje uwagi — AI tej sekcji nie zmienia)_
   PKO „Genia”; gov.pl: PLLuM w sądzie; JVM Bloggers: rozpoznawanie LLM-ów), ale pominął ok. 13 innych — wciąż „może”,
   nie „tak”. Wpis o tym samym zdarzeniu z kilku polskich źródeł też zostaje „może” (Kuba bierze jedno z nich).
 - Premiera modelu w Antigravity/Google, gdy ten sam model ma już wpis ze źródła pierwotnego w partii
-  albo w wydaniu (Antigravity „Gemini 4 Argon in Google Antigravity” — AI „tak”, Kuba pominął w #42).
+  albo w wydaniu (Antigravity „Gemini 4 Argon in Google Antigravity” — AI „tak”, Kuba pominął w #42). Tak samo premiera modelu w produkcie Google
+  (blog Workspace „Nano Banana 3 comes to Google Pics” — AI „tak”, Kuba pominął #50): to „może”.
 - Badania i raporty z danymi (Anthropic Economic Index, raporty o rynku pracy).
 - Ogłoszenia narzędzi developerskich AI (Cursor, JetBrains AI, Antigravity), gdy to nowa funkcja,
   a nie poprawka.
@@ -88,12 +89,12 @@ _(miejsce na Twoje uwagi — AI tej sekcji nie zmienia)_
 
 - OpenAI News poza dużymi premierami i ruchami biznesowymi: w #45 Kuba pominął 16 z 16 wpisów ocenionych „może” (case study
   klientów, wewnętrzny security sprint, Model Spec, lobbing, granty), wziął tylko Images 2.6 („tak”). Case study klienta,
-  bezpieczeństwo/programy wewnętrzne i polityka bez nowego produktu = „nie” (w #47 znów 0 z 11 „może” wziętych, w #48 0 z 3 „może” i 0 z 13 „nie” — w #49 znów 0 z 5 „może” — razem 0 z 35 w czterech przeglądach — wpisy
+  bezpieczeństwo/programy wewnętrzne i polityka bez nowego produktu = „nie” (w #47 znów 0 z 11 „może” wziętych, w #48 0 z 3 „może” i 0 z 13 „nie” — w #49 znów 0 z 5 „może” — razem 0 z 35 w czterech przeglądach; w #50 znów 0 z 3 „może” — wpisy
   poza premierą modelu/produktu i dużym ruchem biznesowym dawaj „nie”); „może” tylko gdy to wyjaśnienie praktyki
   albo stanowisko lidera (jak „What FDE means at OpenAI”).
 - Polskie źródła (Mam Startup, Nowy Marketing): w #45 Kuba wziął 4 z 14 „może” — mObywatel z AI, PayU + Visa (agenci AI
   w zakupach), inwestycja Wonderful 200 mln PLN, wyrok za wyłudzanie tantiem przez muzykę z AI. Konkretne polskie wdrożenia,
-  inwestycje i incydenty z AI zostają „może”; Mam Startup bez słowa o AI nadal „nie” (52 „nie” bez wziętych). W #49 z Mam Startup wziął 2 z 13 „może” — oba o agentach AI w płatnościach (pizza zamówiona przez agenta, Visa Agentic Ready z polskimi fintechami); agenci AI w zakupach/płatnościach (też Nowy Marketing: IdoSell Agentic Checkout) i AI Act w gov.pl (wzięty) zostają „może”, a przy kolejnym trafieniu przechodzą do „tak”.
+  inwestycje i incydenty z AI zostają „może”; Mam Startup bez słowa o AI nadal „nie” (52 „nie” bez wziętych). W #50 z Mam Startup wziął 3 z 21 „może” (prognozy cen prądu z AI — IDEAS, koszty polskiej komisji ds. AI w budżecie, inwestycja w AI Hero) i z Nowy Marketing 1 z 3 (AI w świątecznych zakupach CEE) — polska polityka AI, inwestycje w polskie firmy AI i badania zostają „może”. W #49 z Mam Startup wziął 2 z 13 „może” — oba o agentach AI w płatnościach (pizza zamówiona przez agenta, Visa Agentic Ready z polskimi fintechami); agenci AI w zakupach/płatnościach (też Nowy Marketing: IdoSell Agentic Checkout) i AI Act w gov.pl (wzięty) zostają „może”, a przy kolejnym trafieniu przechodzą do „tak”.
 - Polskie źródła w #46: Kuba wziął 7 z „może” — gov.pl „Polska i Korea Południowa… AI” (i ten sam news z Mam Startup),
   Mam Startup: RTV Euro AGD + Gemini, Canva zwalnia przez koszty AI; Nowy Marketing: spór o AI w reklamie Diora;
   XYZ: Bielik 56 języków. Utwierdza to regułę „polskie wdrożenia, polityka i głośne incydenty z AI = może”.
@@ -119,8 +120,9 @@ _(miejsce na Twoje uwagi — AI tej sekcji nie zmienia)_
   (Saudi Aramco 49% Humain, 2,6 mld $ — AI „tak”, Kuba pominął #45) to „może”. W #45 z 41 wpisów The Decoder Kuba wziął 1
   (przejęcie Pierre przez OpenAI, AI: „może”) i pominął 40 „może”: W #46 powtórka: z 33 wpisów The Decoder ocenionych „może” Kuba wziął 0. **The Decoder bez dużego ruchu biznesowego czołowej firmy
   (badania, nowe modele i funkcje mniejszych firm, drobne zmiany cen i limitów) = „nie”**, z powodem „agregator, drobne”.
-  Przejęcia przez OpenAI/Anthropic/Google/Meta zostają „może”. **W #47 trzeci przegląd z rzędu: 0 z 33 „może” wziętych, w #48 czwarty: 0 z 15 „może” (i 0 z 35 „nie”), w #49 piąty: 0 z 12 „może” — ruchy kadrowe, stanowiska i głośne wątki (Riemann) też „nie”** — także duplikaty
+  Przejęcia przez OpenAI/Anthropic/Google/Meta zostają „może”. **W #47 trzeci przegląd z rzędu: 0 z 33 „może” wziętych, w #48 czwarty: 0 z 15 „może” (i 0 z 35 „nie”), w #49 piąty: 0 z 12 „może”, w #50 szósty: 0 z 10 „może” (i 0 z 40 „nie”) — ruchy kadrowe, stanowiska i głośne wątki (Riemann) też „nie”** — także duplikaty
   premier, które Decoder relacjonuje po źródle pierwotnym: dla Decodera duplikat = „nie” („agregator, duplikat”), wyjątek reguły o duplikatach agregatora dotyczy tylko Future Tools.
+- Wspólne oświadczenia czołowych laboratoriów (Anthropic News „Joint statement from Anthropic and OpenAI… cryptography” — AI „może”, Kuba wziął #50) i rundy ~100 mln $ w mniej znanych firmach (Viktor, Series B 100 mln $ — AI „może”, Kuba wziął #50) zostają „może”, przy powtórce „tak”.
 - Przed „tak” dla newsa o IPO Anthropic sprawdź, czy temat jest już w partii/`data.csv` z innego źródła
   (S-1 z anthropic.com i Future Tools — AI „tak”, Kuba pominął #44): drugi i kolejny wpis o tym samym to „nie” (duplikat).
 
@@ -170,27 +172,27 @@ potwierdzonych wieloma decyzjami Kuby.
 
 ## Skuteczność stron (historia)
 
-Ile wpisów ze strony trafiło do wydań (link albo ten sam temat), stan z `zarzadzaj.py lista`, 2026-12-03 (po przeglądzie #49):
+Ile wpisów ze strony trafiło do wydań (link albo ten sam temat), stan z `zarzadzaj.py lista`, 2026-12-10 (po przeglądzie #50):
 
 | Strona | Wzięte / wpisy | Komentarz |
 |---|---|---|
 | Addy Osmani | 8/10 | prawie wszystko — domyślnie „tak” |
 | Martin Fowler | 12/44 | artykuły tak, „Fragments” i osobiste nie |
-| OpenAI News | 18/281 | tylko duże premiery i stanowiska; case study, granty, regiony — nie |
-| Future Tools News | 82/996 | agregator, największe źródło tematów; brać duże newsy, drobne launche — nie; w przeglądzie 8.10 premiery i stanowiska („tak”) pominięte, a „może” (plugin, raport rynku, polityka) wzięte — wszystko tu „może” |
-| Anthropic News | 4/35, Research 1/41 | premiery modeli tak, reszta może |
+| OpenAI News | 18/284 | tylko duże premiery i stanowiska; case study, granty, regiony — nie |
+| Future Tools News | 82/1016 | agregator, największe źródło tematów; brać duże newsy, drobne launche — nie; w przeglądzie 8.10 premiery i stanowiska („tak”) pominięte, a „może” (plugin, raport rynku, polityka) wzięte — wszystko tu „może” |
+| Anthropic News | 5/38, Research 1/46 | premiery modeli tak, reszta może |
 | Google for Developers | 4/51 | premiery modeli i narzędzi AI; nowa funkcja SDK bez premiery — może |
 | Google Antigravity | 4/12 | premiery modeli w Antigravity, o ile ten sam model nie ma już wpisu ze źródła pierwotnego |
-| The Decoder | 18/546 | agregator; bierze tylko konkretne duże newsy biznesowe (IPO, Meta–Nvidia, emisja akcji), premiery modeli, stanowiska i spekulacje o rundach — może (4 „tak” pominięte w #44); w #45 wzięty 1 z 41 (przejęcie Pierre), więc bez dużego ruchu czołowej firmy — nie |
+| The Decoder | 18/556 | agregator; bierze tylko konkretne duże newsy biznesowe (IPO, Meta–Nvidia, emisja akcji), premiery modeli, stanowiska i spekulacje o rundach — może (4 „tak” pominięte w #44); w #45 wzięty 1 z 41 (przejęcie Pierre), więc bez dużego ruchu czołowej firmy — nie |
 | AIOAI.pl | 4/71 | polski agregator; duże tematy |
 | GitHub Blog | 3/78 | ewaluacja i code review z AI tak; własne case studies/rewrite bez przenośnej lekcji, Copilot for Beginners, raporty — nie |
 | Lovable | 5/38 | przejęcia i rundy tak, partnerstwa bez zmiany biznesowej — nie |
 | XYZ Technologia | 9/73 | polskie wywiady, startupy i wdrożenia AI — może; w #43 wzięte 4 z 6 „może” |
-| Mam Startup | 18/298 | polski agregator startupów i biznesu, prawie nic o AI — domyślnie „nie” (47 „nie” w #44, żaden nie wzięty), polskie tematy AI „może” (3 z 9 wziętych w #45: mObywatel, PayU + Visa, Wonderful; 1 z 10 w #44) |
-| CNBC AI (1/157), Ministerstwo Cyfryzacji (2/55) | 1 | pojedyncze trafienia (koszty obrony przed AI; PLLuM w sądzie); reszta „nie”/„może” |
+| Mam Startup | 21/319 | polski agregator startupów i biznesu, prawie nic o AI — domyślnie „nie” (47 „nie” w #44, żaden nie wzięty), polskie tematy AI „może” (3 z 9 wziętych w #45: mObywatel, PayU + Visa, Wonderful; 1 z 10 w #44) |
+| CNBC AI (1/168), Ministerstwo Cyfryzacji (3/58) | 1 | pojedyncze trafienia (koszty obrony przed AI; PLLuM w sądzie); reszta „nie”/„może” |
 | Manus, ElevenLabs, ElevenLabs Product, Netflix (LLM-as-a-Judge), Simon Couch, Ashpreet Bedi | 1–2 na stronę | rundy, premiery modeli u nich, teksty techniczne |
 | LangChain (4/158), JVM Bloggers (5/92) | 2–3 | posty inżynierskie o budowie agentów (LangChain), polskie teksty o AI w programowaniu (JVM) — „może”; reszta „nie” |
-| Stack Overflow AI, JetBrains, Google Workspace Updates, Google Innovation & AI, Cursor (poza premierami modeli), ICEYE, Viktor, Datadog, LeadDev, The Batch, Perplexity, The Information (0/168) | 0 | domyślnie „nie” lub „może” przy wyjątkowym temacie; JetBrains developer diary (bez premiery) — może, nie tak |
+| Stack Overflow AI, JetBrains, Google Workspace Updates, Google Innovation & AI, Cursor (poza premierami modeli), ICEYE, Viktor, Datadog, LeadDev, The Batch, Perplexity, The Information (0/170) | 0 | domyślnie „nie” lub „może” przy wyjątkowym temacie; JetBrains developer diary (bez premiery) — może, nie tak |
 
 ## Przykłady decyzji Kuby (AI → Kuba)
 
@@ -211,3 +213,5 @@ _(uzupełnia `ucz-sie` na podstawie `dziennik/strony_wybory.jsonl`)_
 - Ministerstwo Cyfryzacji „AI Act – nowe zasady… od 2 grudnia”, Nowy Marketing „Agentic Checkout w IdoSell” — AI: może, Kuba: wzięty (#49) — polskie przepisy AI i agentowe produkty polskich firm.
 - Future Tools „Google Plans to Transform Search Into AI Personal Knowledge Agent”, Airbnb „How Airbnb evaluates coding models” — AI: może, Kuba: wzięty (#49); z pozostałych 20 „może” Future Tools i 12 Decodera, 5 OpenAI, 3 The Information nic nie wziął — plany Big Techu i ewaluacja modeli kodujących u dużego zespołu to „może”.
 - Wszystkie 74 „może” → 6 wziętych (#49), 0 „tak” — zgodność wysoka tylko dla pominięć; 217 „nie” niewidzianych.
+- Google Workspace (blog.google) „Nano Banana 3 comes to Google Pics” — AI: tak, Kuba: pominął (#50) — premiera modelu w produkcie Google to „może”.
+- Anthropic News „Joint statement… cryptography”, Viktor „Raises $100M Series B”, Nowy Marketing „Świąteczne zakupy w erze AI”, Mam Startup (IDEAS, komisja AI, AI Hero) — AI: może, Kuba: wzięty (#50); 99 „może” → 6 wziętych, 1 „tak” pominięte, 262 „nie” niewidzianych.

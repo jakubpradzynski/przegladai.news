@@ -1,0 +1,69 @@
+{
+  "numer": 49,
+  "tematy": [
+    {
+      "id": "t1",
+      "link": "https://www.theneuron.ai/news/amazon-says-its-new-ergo-coding-model-can-hit-2200-tokens-a-second/",
+      "tytul_newsa": "Amazon prezentuje otwarty model Ergo do kodowania, do 2200 tokenów na sekundę",
+      "kat": "Ergo od Amazona: otwarty model do kodowania za 1 i 3 dolary za milion tokenów, a w jednym teście bije Claude Opus 5.5 i GPT-6 Astra — jak sprawdzić taki model na własnym zadaniu, zanim zmienimy dostawcę.",
+      "dlaczego": "Nowy model z konkretną ceną i ograniczeniem (preview, test, w którym przegrywa) pozwala pokazać, jak czytać benchmarki od dostawców.",
+      "rekomendowany": true
+    },
+    {
+      "id": "t2",
+      "link": "https://x.com/OpenRouter/status/2127441848339988867",
+      "tytul_newsa": "OpenRouter: Google po raz pierwszy w 2026 roku wyprzedził Anthropic w wydatkach użytkowników",
+      "kat": "Użytkownicy OpenRoutera po raz pierwszy w 2026 wydali więcej na modele Google niż Anthropic — co to mówi o tym, jak zespoły wybierają modele, i dlaczego dane z jednej platformy to nie cały rynek.",
+      "dlaczego": "Duża, konkretna liczba z rynku dostawców modeli, którą da się przełożyć na decyzje o budżecie i uzależnieniu od jednego dostawcy.",
+      "rekomendowany": true
+    },
+    {
+      "id": "t3",
+      "link": "https://www.gov.pl/web/cyfryzacja/ai-act--nowe-zasady-korzystania-ze-sztucznej-inteligencji-od-2-grudnia",
+      "tytul_newsa": "AI Act od 2 grudnia: zakaz intymnych deepfake'ów i obowiązek oznaczania treści AI",
+      "kat": "AI Act od 2 grudnia: zakaz intymnych deepfake'ów i obowiązek oznaczania treści AI, kary do 35 mln euro — co sprawdzić, jeśli zespół dostarcza generatory obrazów, wideo lub tekstu.",
+      "dlaczego": "Polska scena i wątek prawny z konkretnym terminem (obowiązuje od 2 grudnia); w #48 podobny temat (KBS i AI Act) trafił do publikacji.",
+      "rekomendowany": true
+    },
+    {
+      "id": "t4",
+      "link": "https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models/",
+      "tytul_newsa": "Jak Airbnb ocenia modele do kodowania na zadaniach z własnej pracy",
+      "kat": "Airbnb ma 14 zestawów testów z 241 prawdziwymi zadaniami i sprawdza każdy nowy model, zanim trafi do firmy; żaden dostawca nie wygrywa wszędzie — dlaczego warto mieć własny zestaw zadań i kierować zadania do modeli według typu.",
+      "dlaczego": "Wprost praktyka managera: jak oceniać modele na własnych zadaniach zamiast na benchmarkach; temat z tytułu wydania.",
+      "rekomendowany": false
+    },
+    {
+      "id": "t5",
+      "link": "https://mamstartup.pl/agent-ai-zamowil-i-oplacil-pizze-bez-karty-platniczej-pierwsza-taka-transakcja-w-wielkiej-brytanii/",
+      "tytul_newsa": "Agent AI zamówił i opłacił pizzę bez karty płatniczej",
+      "kat": "Agent zamówił i opłacił pizzę z konta bankowego, bez karty — jak działają zmienne płatności cykliczne (VRP) z limitem ustawionym w banku i co to zmienia dla płatności agentów.",
+      "dlaczego": "Zaskakująca, lekka historia z konkretnym mechanizmem (limit w banku), dobra na luźniejszy post; temat z tytułu wydania.",
+      "rekomendowany": false
+    },
+    {
+      "id": "t6",
+      "link": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "tytul_newsa": "Dario Amodei: musimy kontrolować tempo rozwoju AI – część 2",
+      "kat": "Dario Amodei opisuje „limit prędkości” dla AI: 60–90 dni, w których nowy model nie może być używany do ulepszania kolejnych, i testy przed premierą — co to oznacza dla zespołów budujących na modelach Anthropic.",
+      "dlaczego": "Duży temat polityki AI od szefa dostawcy, z praktycznym skutkiem: kolejne premiery mogą przyjść później.",
+      "rekomendowany": false
+    },
+    {
+      "id": "t7",
+      "link": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+      "tytul_newsa": "Jak Ramp stał się firmą AI-native: własny router, agent kodujący i 99% adopcji",
+      "kat": "Ramp: 99% inżynierów używa własnego agenta kodującego, commitów jest około sześć razy więcej, a liczba wydań została taka sama — czemu wąskim gardłem stają się testy i wdrożenie, a nie pisanie kodu.",
+      "dlaczego": "Case study z liczbami dla managerów: produktywność z AI a faktyczne tempo dostarczania.",
+      "rekomendowany": false
+    },
+    {
+      "id": "t8",
+      "link": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+      "tytul_newsa": "Dlaczego AI daje korzyści pojedynczym pracownikom, ale nie całym firmom",
+      "kat": "Mollick o „luce organizacyjnej”: AI pomaga pojedynczym pracownikom, ale nie firmom, bo brakuje wspólnych zasad pracy i biblioteki skilli — co może zrobić manager zespołu.",
+      "dlaczego": "Kąt managerski wprost: organizacja pracy z AI w zespole, nie kolejne licencje.",
+      "rekomendowany": false
+    }
+  ]
+}

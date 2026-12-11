@@ -1,0 +1,296 @@
+{
+  "numer": 50,
+  "tytul": "Wydanie #50: Viktor wart 2 mld dolarów, Nano Banana 3 i agent Muse w Polsce",
+  "posty": [
+    {
+      "id": "glowny",
+      "rodzaj": "glowny",
+      "temat": "Wstęp wydania",
+      "link_newsa": "",
+      "tytul_newsa": "",
+      "kat": "Viktor z wyceną 2 mld dolarów, Nano Banana 3 i agent Muse od Mety w Polsce.",
+      "linkedin": "Viktor, „pracownik AI” działający w Slacku jak członek zespołu, zebrał 100 mln dolarów przy wycenie 2 mld dolarów, niecały rok po starcie.\n\nMa ponad 80 tysięcy zespołów, a demo obejrzało 2,5 mln osób w tydzień. Razem z rundą firma uruchomiła Viktor Jobs: zamiast pojedynczych zadań dajesz cel, na przykład zamienić każdego nowego leada w klienta, a Viktor planuje pracę i prosi o zgodę przed nieodwracalnymi krokami, jak wydanie pieniędzy.\n\nGoogle pokazało Nano Banana 3, model obrazów nastawiony na kontrolę nad edycją. Zaznaczasz obiekt dotknięciem, rysunkiem lub opisem i zmieniasz tylko jego, a reszta sceny zostaje bez zmian. W API i w Google Flow model zwraca też edytowalne pliki SVG.\n\nMeta uruchomiła w Polsce agenta Muse, który sam rezerwuje podróże, robi zakupy i wypełnia formularze. Każdy agent pracuje na osobnym wirtualnym komputerze w chmurze, a przed wykonaniem zadania prosi o zgodę, więc na razie to Ty trzymasz rękę na przycisku ;)\n\nTo i ponad 25 innych newsów z tygodnia zebrałem w najnowszym wydaniu PrzeglądAI, link w komentarzu.\n\nCzy zakupy albo rezerwację podróży zlecasz już agentowi AI? Jak Tobie się to sprawdza?",
+      "komentarz": "Wydanie #50 PrzeglądAI: https://przegladai.substack.com/p/wydanie-50-viktor-wart-2-mld-dolarow-nano-banana-3-i-agent-muse-w-polsce",
+      "x": [
+        "Viktor, „pracownik AI” działający w Slacku, zebrał 100 mln dolarów przy wycenie 2 mld, niecały rok po starcie. Ma ponad 80 tysięcy zespołów, a demo obejrzało 2,5 mln osób w tydzień.",
+        "Razem z rundą uruchomił Viktor Jobs: zamiast pojedynczych zadań dajesz cel, np. zamienić każdego nowego leada w klienta. Viktor planuje pracę i prosi o zgodę przed nieodwracalnymi krokami, jak wydanie pieniędzy.",
+        "Google pokazało Nano Banana 3: zaznaczasz obiekt, zmieniasz tylko jego, a reszta sceny zostaje bez zmian. W API i w Google Flow model zwraca też edytowalne pliki SVG.",
+        "Meta uruchomiła w Polsce agenta Muse: rezerwuje podróże, robi zakupy, wypełnia formularze i przed zadaniem prosi o zgodę. Pełny przegląd tygodnia w #50 PrzeglądAI: https://przegladai.substack.com/p/wydanie-50-viktor-wart-2-mld-dolarow-nano-banana-3-i-agent-muse-w-polsce"
+      ],
+      "obrazek": {
+        "wybrany": "okladka",
+        "plik": "../okladka.jpeg",
+        "infografika": {
+          "rodzaj": "liczba",
+          "liczba": "2 mld $",
+          "podpis": "wycena Viktora po rundzie 100 mln dolarów, niecały rok po starcie",
+          "zrodlo": "viktor.com",
+          "styl": "notatka"
+        },
+        "prompt": "Minimalistyczna ilustracja na jasnym tle: biurko widziane z góry, otwarty laptop z jedną zieloną kropką oznaczającą „online”, obok odsunięty pusty fotel i kubek kawy, na krawędzi monitora jedna pomarańczowa karteczka jako jedyny akcent, wyciszone kolory, główny motyw na środku kadru z zapasem na brzegach, bez tekstu i bez ludzi, format 3:4.",
+        "mem": {
+          "szablon": "Two Buttons",
+          "link": "https://imgflip.com/memegenerator/Two-Buttons",
+          "podglad": "https://i.imgflip.com/4/1g8my4.jpg",
+          "tekst": "lewy przycisk: Agent robi zakupy sam\nprawy przycisk: Agent pyta o zgodę przed każdym krokiem"
+        },
+        "infografika_plik": "obrazki/glowny.png"
+      },
+      "termin": "2026-12-11 09:30",
+      "fakty": [
+        "Viktor: agent AI w Slacku, 100 mln dolarów w rundzie B prowadzonej przez DST Global, wycena 2 mld dolarów, ponad 80 tysięcy zespołów, demo obejrzało 2,5 mln osób w tydzień, Viktor Jobs: cel zamiast zadań, zgoda przed nieodwracalnymi krokami (viktor.com)",
+        "Nano Banana 3: edycja zaznaczonego obiektu (dotyk, rysunek, opis), reszta sceny bez zmian; w API i Google Flow edytowalne pliki SVG (blog.google)",
+        "Muse od Mety w Polsce i UE: rezerwuje podróże, robi zakupy, wypełnia formularze; osobny wirtualny komputer w chmurze; prosi o zgodę przed wykonaniem zadania (xyz.pl)",
+        "w wydaniu 29 newsów (ponad 25 innych)"
+      ],
+      "publikuj": true,
+      "uwaga_kuby": "",
+      "wynik": {}
+    },
+    {
+      "id": "t1",
+      "rodzaj": "temat",
+      "temat": "OpenRouter: dane z roku tokenów",
+      "link_newsa": "https://openrouter.ai/state-of-ai/2026",
+      "tytul_newsa": "State of AI 2026 – co pokazują dane z 3 kwadrylionów tokenów w OpenRouter",
+      "kat": "Cena za token spada, ale agenci zużywają tokenów znacznie więcej, więc budżet liczymy od kosztu zadania i nie wiążemy kodu z jednym modelem.",
+      "linkedin": "Średnia cena za milion płatnych tokenów w OpenRouter spadła od stycznia do listopada 2026 o 84%, z 0,88 do 0,14 dolara, a wydatki na płatne tokeny wzrosły w tym czasie 8,4 raza.\n\nOpenRouter to platforma, która daje dostęp do modeli wielu dostawców przez jedno API. W raporcie „State of AI 2026” podsumowała rok własnego ruchu: tokenów było 25 razy więcej niż rok wcześniej. Według platformy do spadku ceny najbardziej przyczynił się prompt caching, czyli tańsze ponowne użycie tego samego kontekstu, a zaraz za nim przejście na modele open-weight.\n\nAgenci robią tu dużą różnicę. W listopadzie klucze API zachowujące się jak agenci wygenerowały 79% tokenów, a w grudniu 2025 było to 19%. Platforma rozpoznaje je po zachowaniu klucza, na przykład po liczbie wywołań narzędzi, więc to szacunek. Ich zapytania są duże i często powtarzają ten sam kontekst, dlatego dobrze trafiają w cache i wychodzą tanio na token. Tyle że pojedyncze zapytanie jest ogromne: w październiku przeciętne zapytanie agenta niosło około 24 razy więcej tokenów niż zapytanie człowieka.\n\nDlatego cena za token niewiele mówi o rachunku. Wśród śledzonych kont firmowych OpenRouter, których ruch od czerwca do listopada rósł, 31% wydawało tyle samo albo mniej niż wcześniej, a reszta płaciła więcej. Dochodzi do tego zmienność modeli: 82% ruchu z października poszło do modeli młodszych niż trzy miesiące, a konta wydające co najmniej 10 tys. dolarów miesięcznie używały średnio 44 modeli.\n\nTrzeba pamiętać, że to ruch jednej platformy, a jej klienci wybrali agregator właśnie po to, żeby przełączać modele. Firma z umową u jednego dostawcy może wyglądać inaczej. Kierunek jest jednak czytelny: budżet i kod przywiązane do jednego modelu starzeją się szybciej niż umowa.\n\nCo z tego dla zespołu: w budżecie lepiej liczyć koszt ukończonego zadania agenta niż cenę za milion tokenów. Warto też mieć warstwę, która pozwala podmienić model, oraz mały zestaw własnych testów, żeby po podmianie sprawdzić jakość w jeden dzień.",
+      "komentarz": "Pełny przegląd tygodnia w #50 PrzeglądAI: https://przegladai.substack.com/p/wydanie-50-viktor-wart-2-mld-dolarow-nano-banana-3-i-agent-muse-w-polsce\nŹródło: https://openrouter.ai/state-of-ai/2026",
+      "x": [
+        "Średnia cena za milion płatnych tokenów w OpenRouter spadła od stycznia do listopada 2026 o 84%, z 0,88 do 0,14 dolara. Wydatki na płatne tokeny wzrosły w tym czasie 8,4 raza.",
+        "Według platformy najwięcej zrobił prompt caching, a zaraz za nim przejście na modele open-weight. W listopadzie klucze API zachowujące się jak agenci wygenerowały 79% tokenów, w grudniu 2025 było to 19%.",
+        "Tani token to nie to samo co tani rachunek. Przeciętne zapytanie agenta niosło w październiku około 24 razy więcej tokenów niż zapytanie człowieka, a 31% śledzonych kont firmowych z rosnącym ruchem wydawało tyle samo albo mniej.",
+        "Modele szybko się zmieniają: 82% ruchu z października poszło do modeli młodszych niż trzy miesiące. To dane jednej platformy, ale kierunek jest czytelny.",
+        "W budżecie licz koszt ukończonego zadania agenta, nie cenę za milion tokenów, i miej warstwę do podmiany modelu z własnymi testami. Więcej newsów z tygodnia w #50 PrzeglądAI: https://przegladai.substack.com/p/wydanie-50-viktor-wart-2-mld-dolarow-nano-banana-3-i-agent-muse-w-polsce"
+      ],
+      "obrazek": {
+        "wybrany": "brak",
+        "infografika": {
+          "rodzaj": "liczba",
+          "liczba": "84%",
+          "podpis": "tyle spadła od stycznia do listopada 2026 średnia cena za milion płatnych tokenów w OpenRouter, a wydatki na płatne tokeny wzrosły 8,4 raza",
+          "zrodlo": "OpenRouter, State of AI 2026",
+          "styl": "notatka"
+        },
+        "prompt": "Minimalistyczna ilustracja na papierowym tle: na stole jedna mała moneta obok bardzo wysokiego, chwiejnego stosu identycznych kartek z wydrukowanymi wierszami kodu, widok z lekkiej góry, miękkie światło dzienne, wyciszone kolory z jednym akcentem, główny motyw na środku kadru z zapasem na brzegach, bez tekstu i bez ludzi, format 3:4.",
+        "mem": {
+          "szablon": "Drake Hotline Bling",
+          "link": "https://imgflip.com/memegenerator/Drake-Hotline-Bling",
+          "podglad": "https://i.imgflip.com/4/30b1gx.jpg",
+          "tekst": "góra: Patrzeć tylko na cenę za milion tokenów\ndół: Liczyć koszt ukończonego zadania agenta"
+        },
+        "infografika_plik": "obrazki/t1.png"
+      },
+      "termin": "2026-12-13 10:30",
+      "fakty": [
+        "Cena średnia za 1 mln płatnych tokenów: 0,88 USD (początek stycznia) -> 0,14 USD (koniec listopada), -84%; płatne wydatki x8,4 (od początku stycznia do końca listopada) — raport OpenRouter",
+        "25x więcej tokenów niż rok wcześniej (127 bln -> 3,13 biliarda, w tytule 'kwadrylion' to angielskie quadrillion) — raport",
+        "Czynniki spadku ceny: prompt caching 33 pp, modele open-weight 28 pp — raport; w poście bez liczb, kolejność 'najbardziej/zaraz za nim'",
+        "Agenci: 79% tokenów w listopadzie, 19% w grudniu 2025; klasyfikator siedmiu sygnałów (m.in. wywołania narzędzi); raport zaznacza, że to zachowanie klucza, nie osoba",
+        "Zapytanie agenta ~24x więcej tokenów niż człowieka — dotyczy października, raport",
+        "Zdanie, że zapytania agentów 'często powtarzają kontekst, więc dobrze trafiają w cache': wniosek z danych raportu (cache read agentów 55% -> 91%) — do akceptacji",
+        "Z 2734 kont enterprise 57% zwiększyło dzienny ruch w listopadzie względem czerwca, z nich 31% wydawało tyle samo lub mniej — w poście: 'wśród kont firmowych z rosnącym ruchem, 31%'; dotyczy śledzonych kont OpenRouter",
+        "82% tokenów w październiku do modeli młodszych niż 3 miesiące; konta >=10 tys. USD miesięcznie: średnio 44 modele w październiku (23 w czerwcu) — raport",
+        "Zastrzeżenie o specyfice klientów OpenRouter i zdanie o starzeniu się kodu przywiązanego do jednego modelu to opinia Kuby/interpretacja; raport zastrzega, że obejmuje tylko ruch OpenRouter"
+      ],
+      "publikuj": true,
+      "uwaga_kuby": "",
+      "wynik": {}
+    },
+    {
+      "id": "w-uzmuz",
+      "rodzaj": "temat",
+      "temat": "Product builderzy: Atlassian i Faire",
+      "link_newsa": "https://www.theaithinker.com/p/how-to-reorganize-product-teams-around",
+      "tytul_newsa": "Jak reorganizować zespoły produktowe wokół „product builderów” z AI",
+      "kat": "AI przyspiesza kod, więc wąskim gardłem jest decyzja, co budować: pilotaż Atlassiana utknął bez decydenta, a Faire dał każdemu projektowi jednego.",
+      "linkedin": "W Atlassianie około dziesięciu projektów poprowadzili wybrani „AI builderzy” bez osobnych PM-ów i projektantów. Po mniej więcej miesiącu zespoły same wróciły do tradycyjnych ról.\n\nPoczątek był bardzo szybki. Jeden z PM-ów mówił, że zespół „działał szybciej niż kiedykolwiek”. Problem pojawił się później: nikt nie podejmował decyzji, co budować. Inżynierowie kończyli zadania szybciej i wracali z pytaniami, na które nie miał kto odpowiedzieć, bo osoby znające klienta same pisały kod. Szef AI i product craft w Atlassianie nazywa to brakiem „kierunku”.\n\nW Faire, hurtowej platformie dla sklepów i marek, zrobili to inaczej. Rolę „buildera” połączyli, ale projekty dzielą według tego, ile wymagają koordynacji, a nie jak trudny jest kod. Czasem prowadzi je sam inżynier, czasem razem z PM-em i projektantem, a przy ryzyku strategicznym prowadzi PM. Każdy projekt ma jedną wskazaną osobę decydującą. Do tego dochodzą pisane specyfikacje, agenci recenzujący zmiany i ocena osądu produktowego co dwa miesiące. Według Faire już po dwóch miesiącach programu 71% inżynierów produktowych dowiozło funkcję od początku do końca.\n\nWidzę tu prostą zależność: AI przyspiesza pisanie kodu, więc wąskim gardłem staje się decyzja. Gdy zbudowanie funkcji trwa dni, a nie tygodnie, każde „co dalej?” bez właściciela zatrzymuje zespół szybciej niż kiedyś. Do tego zbudowanie złej rzeczy jest dziś tańsze, więc przy braku decydenta takich pomyłek będzie po prostu więcej.\n\nZanim ktoś ogłosi zespół „builderów”, dobrze przejść listę najbliższych projektów i przy każdym zapisać nazwisko osoby, która decyduje o zakresie. Potem ocenić, ile współpracy z innymi zespołami wymaga. Zespoły zmniejszałbym na samym końcu, kiedy są już specyfikacje, recenzje i ograniczone uprawnienia do deployu.",
+      "komentarz": "Pełny przegląd tygodnia w #50 PrzeglądAI: https://przegladai.substack.com/p/wydanie-50-viktor-wart-2-mld-dolarow-nano-banana-3-i-agent-muse-w-polsce\nŹródło: https://www.theaithinker.com/p/how-to-reorganize-product-teams-around",
+      "x": [
+        "W Atlassianie ok. dziesięć projektów poprowadzili wybrani „AI builderzy” bez osobnych PM-ów i projektantów. Po mniej więcej miesiącu zespoły same wróciły do tradycyjnych ról.",
+        "Początek był szybki. Potem inżynierowie kończyli zadania i wracali z pytaniami o to, co budować, a nikt nie odpowiadał: ludzie znający klienta sami pisali kod. Szef AI w Atlassianie nazywa to brakiem „kierunku”.",
+        "W Faire każdy projekt ma jedną osobę decydującą. Projekty dzielą według potrzeby koordynacji, a nie trudności kodu: czasem prowadzi inżynier, czasem PM z projektantem.",
+        "Do tego pisane specyfikacje, agenci recenzujący zmiany i ocena osądu produktowego co dwa miesiące. Według Faire już po dwóch miesiącach programu 71% inżynierów produktowych dowiozło funkcję od początku do końca.",
+        "AI przyspiesza kod, więc wąskim gardłem robi się decyzja. Zanim ogłosisz zespół „builderów”: przy każdym projekcie zapisz, kto decyduje o zakresie. Zespoły zmniejszaj na końcu.\n\nWydanie #50: https://przegladai.substack.com/p/wydanie-50-viktor-wart-2-mld-dolarow-nano-banana-3-i-agent-muse-w-polsce"
+      ],
+      "obrazek": {
+        "wybrany": "infografika",
+        "infografika": {
+          "rodzaj": "liczba",
+          "liczba": "71%",
+          "podpis": "inżynierów produktowych w Faire miało już po dwóch miesiącach programu funkcję dowiezioną od początku do końca, według firmy. Każdy projekt ma jednego decydenta",
+          "zrodlo": "The AI Thinker",
+          "styl": "notatka",
+          "numer": 50
+        },
+        "prompt": "Minimalistyczna ilustracja na jasnym, papierowym tle: dziesięć identycznych drewnianych pionków ustawionych w rzędzie na biurku, z których dziewięć jest szarych, a jeden na końcu rzędu czerwony i trochę wyższy, obok leży kartka z odręcznie narysowaną listą pustych kratek. Miękkie światło dzienne, wyciszone kolory z jednym czerwonym akcentem, główny motyw na środku kadru z zapasem na brzegach, bez tekstu na obrazie, bez ludzi, bez robotów, format 3:4.",
+        "mem": {
+          "szablon": "Two Buttons",
+          "link": "https://imgflip.com/memegenerator/Two-Buttons",
+          "podglad": "https://i.imgflip.com/4/1g8my4.jpg",
+          "tekst": "lewy przycisk: Agent skończył funkcję w dwa dni\nprawy przycisk: Nikt nie wie, co budować dalej\npostać: Inżynier"
+        },
+        "infografika_plik": "obrazki/w-uzmuz.png",
+        "plik": "obrazki/w-uzmuz.png"
+      },
+      "termin": "2026-12-14 17:30",
+      "fakty": [
+        "Atlassian: ok. dziesięć projektów z wybranymi AI builderami bez osobnych PM-ów i projektantów, po ok. miesiącu powrót do tradycyjnych ról, nikt nie nakazał (The AI Thinker)",
+        "Cytat „szybciej niż kiedykolwiek” — jeden PM, według artykułu; „kierunek” — Sherif Mansour, szef AI i product craft w Atlassianie, wypowiedź jednej osoby",
+        "Faire: trzy poziomy projektów (niezależny, dynamiczny, zorkiestrowany) według koordynacji, nie trudności kodu; jeden wskazany decydent; specyfikacje, agent recenzujący faire-review, ocena co dwa miesiące",
+        "71% inżynierów produktowych dowiozło funkcję end to end w dwa miesiące po czterech miesiącach programu — dane własne Faire (artykuł wskazuje brak danych o incydentach i punktu odniesienia), badanie obejmuje 214 inżynierów",
+        "Faire opisany jako hurtowa platforma dla sklepów i marek (ok. 500 tys. sklepów, 100 tys. marek — nie użyte w poście)",
+        "Wnioski (wąskie gardło = decyzja, zmniejszać zespoły na końcu, ograniczone uprawnienia do deployu) — rekomendacje z artykułu i własne rozumowanie Kuby; zbudowanie złej rzeczy jest tańsze to opinia, nie fakt ze źródła"
+      ],
+      "publikuj": true,
+      "uwaga_kuby": "",
+      "wynik": {}
+    },
+    {
+      "id": "t2",
+      "rodzaj": "temat",
+      "temat": "Agent Inspect w Rampie",
+      "link_newsa": "https://newsletter.eng-leadership.com/p/how-ramp-and-uber-build-software",
+      "tytul_newsa": "Jak Ramp zbudował własnego agenta kodującego Inspect",
+      "kat": "Ważniejsze od wyboru modelu jest to, czy agent ma środowisko, w którym może zweryfikować własny wynik.",
+      "linkedin": "74% scalonych pull requestów w Rampie pochodzi od wewnętrznego agenta Inspect, a każdy z nich i tak zatwierdza człowiek.\n\nTo stan na październik 2026, a korzystanie z Inspecta jest w firmie dobrowolne. Agent działa w chmurowych maszynach wirtualnych, więc sesja nie zależy od otwartego laptopa, a kilka osób może pracować w jednej sesji albo przejąć zadanie po kimś. Obsługuje różne modele, ale to nie model jest tu najciekawszy.\n\nNajciekawsze jest to, że agent sprawdza własną pracę. W backendzie uruchamia testy, patrzy w telemetrię i sprawdza feature flagi, czyli przełączniki włączające funkcje. We froncie pokazuje zrzuty ekranu i podgląd na żywo, więc człowiek w review widzi nie tylko diff, ale też to, co agent faktycznie zobaczył na ekranie.\n\nDla mnie to jest główny powód, dla którego ta liczba w ogóle jest możliwa. Jeśli agent oddaje kod bez sprawdzenia, całą weryfikację przejmuje człowiek, a review staje się wąskim gardłem. Rozumiem, że 74% PR-ów to nie to samo co 74% pracy, bo PR-y bywają bardzo różnej wielkości. Ale model, który dostaje wynik testów i podgląd działającej aplikacji, ma szansę poprawić się sam, zanim ktokolwiek zajrzy w kod.\n\nDlatego zanim zaczniemy porównywać modele, dobrze sprawdzić, czy agent w ogóle ma gdzie uruchomić nasz projekt: czy podniesie aplikację z bazą danych, czy odpali testy bez ręcznej konfiguracji i czy zobaczy efekt zmiany w interfejsie. Jeśli tego nie ma, lepsza inwestycja to najpierw takie środowisko, a dopiero potem wybór modelu.",
+      "komentarz": "Pełny przegląd tygodnia w #50 PrzeglądAI: https://przegladai.substack.com/p/wydanie-50-viktor-wart-2-mld-dolarow-nano-banana-3-i-agent-muse-w-polsce\nŹródło: https://newsletter.eng-leadership.com/p/how-ramp-and-uber-build-software",
+      "x": [
+        "74% scalonych pull requestów w Rampie pochodzi od wewnętrznego agenta Inspect (stan na październik 2026). Każdy z nich zatwierdza człowiek, a korzystanie z agenta jest dobrowolne.",
+        "Inspect działa w chmurowych maszynach wirtualnych, więc sesja nie zależy od otwartego laptopa. Kilka osób może pracować w jednej sesji albo przejąć zadanie po kimś.",
+        "Agent sprawdza własną pracę. W backendzie uruchamia testy, czyta telemetrię i sprawdza feature flagi. We froncie pokazuje zrzuty ekranu i podgląd na żywo.",
+        "74% PR-ów to nie to samo co 74% pracy, bo PR-y są różnej wielkości. Ale agent, który dostaje wynik testów i widzi działającą aplikację, może poprawić się sam, zanim człowiek zajrzy w kod.",
+        "Zanim porównasz modele, sprawdź, czy agent ma gdzie uruchomić Wasz projekt: aplikację z bazą, testy bez ręcznej konfiguracji i podgląd zmiany w interfejsie.\n\nWydanie #50: https://przegladai.substack.com/p/wydanie-50-viktor-wart-2-mld-dolarow-nano-banana-3-i-agent-muse-w-polsce"
+      ],
+      "obrazek": {
+        "wybrany": "infografika",
+        "infografika": {
+          "rodzaj": "liczba",
+          "liczba": "74%",
+          "podpis": "scalonych pull requestów w Rampie pochodzi od agenta Inspect; każdy zatwierdza człowiek",
+          "zrodlo": "Engineering Leadership, stan na październik 2026",
+          "styl": "notatka",
+          "numer": 50
+        },
+        "prompt": "Minimalistyczna ilustracja: na jasnym drewnianym biurku leżą cztery kartki z odręczną listą kontrolną, trzy z nich w całości odhaczone zielonym długopisem, czwarta jeszcze pusta, obok mała lupa. Ciepłe, naturalne światło, papierowa faktura, główny motyw na środku kadru z zapasem na brzegach, format 3:4, bez tekstu na obrazie.",
+        "mem": {
+          "szablon": "Two Buttons",
+          "link": "https://imgflip.com/memegenerator/Two-Buttons",
+          "podglad": "https://i.imgflip.com/4/1g8my4.jpg",
+          "tekst": "lewy przycisk: Wybrać najnowszy model\nprawy przycisk: Dać agentowi testy i podgląd, żeby sam sprawdził wynik"
+        },
+        "infografika_plik": "obrazki/t2.png",
+        "plik": "obrazki/t2.png"
+      },
+      "termin": "2026-12-15 08:30",
+      "fakty": [
+        "74% scalonych PR-ów przez Inspect, stan na październik 2026, człowiek zatwierdza i scala każdy PR, korzystanie dobrowolne: widoczna część artykułu Engineering Leadership oraz opis z wydania #50 (dane.csv).",
+        "Maszyny wirtualne w chmurze (Modal), sesje wieloosobowe, testy/telemetria/feature flagi w backendzie, zrzuty ekranu i podgląd na żywo we froncie, obsługa wszystkich modeli frontier: widoczna część artykułu.",
+        "Sekcja o Uberze za paywallem, nie użyta. Cały artykuł otwarty tylko w widocznej części.",
+        "Zdania o wąskim gardle review, o tym, że 74% PR-ów to nie 74% pracy, oraz rada o środowisku dla agenta to rozumowanie Kuby, nie fakty ze źródła; 'człowiek widzi to, co agent zobaczył' to wniosek z zrzutów ekranu i podglądu."
+      ],
+      "publikuj": true,
+      "uwaga_kuby": "",
+      "wynik": {}
+    },
+    {
+      "id": "t3",
+      "rodzaj": "temat",
+      "temat": "Cache 5 minut kontra rachunek",
+      "link_newsa": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "tytul_newsa": "Dlaczego agenci kodujący na Claude kosztują więcej niż na GPT – wina 5-minutowego cache'u",
+      "kat": "O rachunku za agentów kodujących decyduje czas życia cache'u i rytm pracy zespołu, a nie sama cena za token; to dane jednej firmy, więc trzeba zmierzyć u siebie.",
+      "linkedin": "Jedna ośmiominutowa przerwa programisty zamienia odczyt z cache'u za 4 centy w zapis za 1,05 dolara, gdy agent pracuje na Opus 5.5 z kontekstem 210 tysięcy tokenów.\n\nFirma Requesty przeanalizowała 30 dni własnego ruchu agentów kodujących (m.in. Claude Code, Codex i OpenCode). Cache promptu to przetworzony początek kontekstu, który dostawca przechowuje, żeby agent nie płacił pełnej ceny za wysyłanie tej samej historii przy każdym kroku. U obu dostawców odczyt z cache'u kosztuje 0,05 ceny wejścia, a zapis 1,25. Różni się czas życia: w Claude domyślnie 5 minut, w GPT-6.1 Sol co najmniej 30.\n\nW tym ruchu 23% rachunku za Claude'a poszło na odbudowę cache'u po przerwach, a w GPT 9%. Sonnet 5.5 i GPT-6.1 Sol mają ten sam cennik za token, a rachunek wychodzi inny. Najwięcej kosztują krótkie przerwy, od 5 do 30 minut: cache Claude'a już wygasł, a GPT-a jeszcze działa. Po ponad 30 minutach tracą oba po równo.\n\nNajlepszym z przetestowanych obejść okazało się ponowne wysyłanie zapytania co ok. 4,5 minuty, które oszczędza 8–9% rachunku. Przejście od razu na cache godzinny nie jest remedium: zapis kosztuje wtedy dwie ceny wejścia zamiast 1,25, więc w 87–89% sesji wychodziło drożej.\n\nRozumiem, że to dane z ruchu jednej firmy, a nie z rozliczeń dostawców, więc u nas liczby mogą być inne. Ale mechanizm jest prosty i dotyczy każdego, kto ma w zespole ludzi robiących przerwy, spotkania i review. Porównanie modeli po samym cenniku za token pomija rytm pracy, a to on tu decyduje.\n\nZanim zmienisz dostawcę albo zaczniesz wymuszać dłuższy cache, sprawdź w logach rozliczeń, ile kroków po przerwie dłuższej niż 5 minut ma odczyt z cache'u bliski zera i zapis wielkości całego promptu. Jeśli to kilkanaście procent rachunku, masz konkretną liczbę do decyzji.",
+      "komentarz": "Pełny przegląd tygodnia w #50 PrzeglądAI: https://przegladai.substack.com/p/wydanie-50-viktor-wart-2-mld-dolarow-nano-banana-3-i-agent-muse-w-polsce\nŹródło: https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "x": [
+        "Jedna ośmiominutowa przerwa programisty zamienia odczyt z cache'u za 4 centy w zapis za 1,05 dolara. Tak wychodzi w sesji agenta na Opus 5.5 z kontekstem 210 tys. tokenów.",
+        "Requesty zmierzyło 30 dni własnego ruchu agentów kodujących: 23% rachunku za Claude'a poszło na odbudowę cache'u po przerwach, a w GPT 9%.",
+        "Cena za token jest podobna (Sonnet 5.5 i GPT-6.1 Sol mają ten sam cennik). Różni się czas życia cache'u: w Claude domyślnie 5 minut, w GPT-6.1 Sol co najmniej 30. Najdroższe są przerwy 5–30 minut.",
+        "Najlepsze obejście to ponowne wysyłanie zapytania co ok. 4,5 minuty (oszczędność 8–9%). Cache godzinny od początku wyszedł drożej w 87–89% sesji, bo zapis kosztuje 2 ceny wejścia zamiast 1,25.",
+        "To dane jednej firmy, nie obu dostawców. Sprawdź u siebie: ile kroków po przerwie >5 min ma odczyt z cache'u bliski zera i zapis całego promptu.\n\nPrzegląd tygodnia w #50 PrzeglądAI: https://przegladai.substack.com/p/wydanie-50-viktor-wart-2-mld-dolarow-nano-banana-3-i-agent-muse-w-polsce"
+      ],
+      "obrazek": {
+        "wybrany": "infografika",
+        "infografika": {
+          "rodzaj": "liczba",
+          "liczba": "23% vs 9%",
+          "podpis": "rachunku szło na odbudowę cache'u po przerwach programisty: Claude vs GPT (ruch jednej firmy, 30 dni)",
+          "zrodlo": "analiza ruchu Requesty",
+          "styl": "notatka"
+        },
+        "prompt": "Minimalistyczna ilustracja na jasnym, ciepłym tle: dwa analogowe minutniki kuchenne obok siebie, pierwszy z wskazówką ustawioną na 5 minut i już zadzwonionym dzwonkiem, drugi ustawiony na 30 minut i dopiero ruszający; jeden z nich ma pomarańczowy akcent, wyciszone kolory, główny motyw na środku kadru z zapasem na brzegach, bez tekstu i bez ludzi, format 3:4.",
+        "mem": {
+          "szablon": "Waiting Skeleton",
+          "link": "https://imgflip.com/memegenerator/Waiting-Skeleton",
+          "podglad": "https://i.imgflip.com/4/2fm6x.jpg",
+          "tekst": "góra: Wracam z 8-minutowej przerwy, żeby agent kodujący na Claude dalej pracował\ndół: Cache wygasł po 5 minutach, a rachunek pamięta wszystko"
+        },
+        "infografika_plik": "obrazki/t3.png",
+        "plik": "obrazki/t3.png"
+      },
+      "termin": "2026-12-16 08:30",
+      "fakty": [
+        "1,05 USD zapis vs 0,04 USD odczyt, 8-minutowa przerwa, sesja Opus 5.5 z 210 tys. tokenów: przykład z artykułu Requesty.",
+        "23% (23,1%) vs 9% (9,3%) rachunku na odbudowę cache'u po przerwach: analiza 30 dni (24.10–22.11) ruchu Requesty (Claude Code, OpenCode, Codex, Pi, Kilo); to dane autora, nie dostawców.",
+        "Odczyt 0,05x ceny wejścia, zapis 1,25x u obu; TTL 5 min (Claude) vs min. 30 min (GPT-6.1 Sol); Sonnet 5.5 i GPT-6.1 Sol ten sam cennik: z artykułu.",
+        "Przerwy 5–30 min: 15,2% rachunku Claude vs 0,8% GPT; po >30 min podobnie (7,8% vs 8,5%): z artykułu (w poście bez liczb, tylko opis).",
+        "Keep-alive co ok. 4,5 min: oszczędność ok. 8–9% netto; godzinny cache od tury 1: 87–89% sesji drożej, zapis 2,0x: z artykułu.",
+        "Opis metody z logów (tury po przerwie >300 s z odczytem bliskim zera): rekomendacja z artykułu, sformułowana własnymi słowami.",
+        "Zdanie 'Porównanie po cenniku pomija rytm pracy' to opinia Kuby, nie teza źródła."
+      ],
+      "publikuj": true,
+      "uwaga_kuby": "",
+      "wynik": {}
+    },
+    {
+      "id": "w-8gi09",
+      "rodzaj": "temat",
+      "temat": "Viktor Jobs: cel zamiast zadania",
+      "link_newsa": "https://viktor.com/blog/viktor-series-b",
+      "tytul_newsa": "Viktor, „pracownik AI” w Slacku, pozyskuje 100 mln dolarów przy wycenie 2 mld",
+      "kat": "Gdy agentowi dajesz cel, a nie zadanie, zespół musi ustalić właściciela celu, uprawnienia, budżet i to, co uznaje za krok nieodwracalny.",
+      "linkedin": "W Viktor Jobs zamiast zadania podajesz cel, na przykład „zamień każdego nowego leada w klienta”, a agent prosi o zgodę dopiero przed krokiem, którego nie da się cofnąć.\n\nViktor to agent AI działający w Slacku jak członek zespołu. Według firmy sam układa plan, wykonuje pracę, w razie potrzeby wciąga do niej kolegów z zespołu i działa, dopóki cel nie zostanie osiągnięty. O zgodę pyta przed krokami nieodwracalnymi, takimi jak wysłanie czegoś poza firmę albo wydanie pieniędzy. Jeden z klientów, agencja marketingowa ION ze 115 pracownikami, przebudowuje wokół Viktora swoje zespoły.\n\nWidzę tu zmianę innego rodzaju niż kolejny asystent. Przy zadaniu sprawdzasz jeden wynik. Przy celu agent sam wybiera drogę, więc oceniać trzeba całą ścieżkę, nie tylko końcowy efekt. Zgoda tylko przed krokami nieodwracalnymi ma sens, bo agent pytający o wszystko szybko przestaje pomagać. Oznacza jednak, że cała reszta dzieje się bez pytania, a ktoś musi zdecydować, co jest „nieodwracalne”. Mail do klienta to oczywisty przypadek, ale rabat, zmiana budżetu kampanii czy usunięcie rekordu z CRM już mniej.\n\nJest też pytanie o odpowiedzialność. Człowiek, który klika „zatwierdź”, odpowiada za ten jeden krok, a nie za dziesięć wcześniejszych decyzji agenta, które do niego doprowadziły. Dlatego cel powinien mieć właściciela w zespole: osobę, która go sformułowała i potem zagląda, co agent zrobił po drodze. Cel „każdy lead ma zostać klientem” nie mówi przecież, czy wolno obiecać rabat.\n\nZanim ktoś taki trafi do Waszego Slacka, dobrze ustalić cztery rzeczy:\n– Właściciel: jedna osoba odpowiada za cel i za przegląd tego, co agent zrobił.\n– Uprawnienia: dostęp tylko do systemów i danych potrzebnych do tego celu.\n– Budżet: kwota, którą agent może wydać bez pytania, i to, kto zatwierdza resztę.\n– Lista „nieodwracalnych” kroków spisana przez zespół, a nie zostawiona domyślnym ustawieniom.",
+      "komentarz": "Pełny przegląd tygodnia w #50 PrzeglądAI: https://przegladai.substack.com/p/wydanie-50-viktor-wart-2-mld-dolarow-nano-banana-3-i-agent-muse-w-polsce\nŹródło: https://viktor.com/blog/viktor-series-b",
+      "x": [
+        "W Viktor Jobs zamiast zadania podajesz cel, np. „zamień każdego nowego leada w klienta”. Agent sam planuje pracę i prosi o zgodę dopiero przed krokiem, którego nie da się cofnąć, np. wydaniem pieniędzy.",
+        "Przy zadaniu sprawdzasz jeden wynik. Przy celu agent sam wybiera drogę, więc oceniać trzeba całą ścieżkę. A zgoda tylko przed nieodwracalnymi krokami znaczy, że cała reszta dzieje się bez pytania.",
+        "Ktoś musi zdecydować, co jest „nieodwracalne”. Mail do klienta to oczywisty przypadek. Rabat, zmiana budżetu kampanii albo usunięcie rekordu z CRM już mniej.",
+        "Kto klika „zatwierdź”, odpowiada za jeden krok, a nie za dziesięć wcześniejszych decyzji agenta. Cel powinien więc mieć właściciela, który zagląda, co agent zrobił po drodze.",
+        "Przed włączeniem takiego agenta: właściciel celu, uprawnienia tylko do potrzebnych systemów, budżet bez pytania i lista kroków nieodwracalnych. Przegląd tygodnia: https://przegladai.substack.com/p/wydanie-50-viktor-wart-2-mld-dolarow-nano-banana-3-i-agent-muse-w-polsce"
+      ],
+      "obrazek": {
+        "wybrany": "prompt",
+        "infografika": {
+          "rodzaj": "lista",
+          "tytul": "Zanim agent dostanie cel",
+          "punkty": [
+            "Właściciel celu i przeglądu",
+            "Uprawnienia tylko do potrzebnych systemów",
+            "Budżet, który wolno wydać bez pytania",
+            "Lista kroków nieodwracalnych"
+          ],
+          "zrodlo": "Viktor (viktor.com), wnioski własne",
+          "numer": 50
+        },
+        "prompt": "Minimalistyczna ilustracja w ciepłych, papierowych kolorach: na drewnianym blacie ułożony rząd dziesięciu identycznych kartek, od lewej do prawej, jak kolejne kroki. Dziewięć pierwszych jest czystych, tylko ostatnia, z prawej, ma wyraźną okrągłą czerwoną pieczątkę zgody. Obok stoi mała, otwarta mosiężna kłódka. Główny motyw na środku kadru, zapas miejsca na brzegach, bez tekstu na obrazie, bez ludzi, format 3:4.",
+        "mem": {
+          "szablon": "Drake Hotline Bling",
+          "link": "https://imgflip.com/memegenerator/Drake-Hotline-Bling",
+          "podglad": "https://i.imgflip.com/4/30b1gx.jpg",
+          "tekst": "góra: Zlecam agentowi zadanie i sprawdzam wynik\ndół: Zlecam agentowi cel i sprawdzam wszystko, co zrobił po drodze"
+        },
+        "infografika_plik": "obrazki/w-8gi09.png"
+      },
+      "termin": "2026-12-17 08:30",
+      "fakty": [
+        "Runda 100 mln $ / wycena 2 mld $ / DST Global, 80 tys. zespołów, demo 2,5 mln wyświetleń w tydzień: wpis firmy Viktor (viktor.com/blog/viktor-series-b, 7.12.2026) — dane firmy; w poście użyto tylko ION i opisu Viktor Jobs.",
+        "Viktor Jobs: cel zamiast zadania, agent planuje, wykonuje, wciąga członków zespołu, działa do osiągnięcia celu; zgoda przed krokami nieodwracalnymi, np. wysłanie czegoś poza firmę lub wydanie pieniędzy — wpis firmy (opis „według firmy”).",
+        "ION: agencja marketingowa i doradcza dla gabinetów stomatologicznych i ortodontycznych w USA, 115 pracowników, przebudowuje zespoły wokół Viktora — wpis firmy.",
+        "Wpis nie podaje cen, budżetów ani szczegółów ustawień uprawnień; punkty o właścicielu celu, uprawnieniach, budżecie i liście kroków nieodwracalnych oraz przykłady (rabat, budżet kampanii, usunięcie rekordu z CRM) to własne wnioski/przykłady hipotetyczne, nie fakty ze źródła."
+      ],
+      "publikuj": true,
+      "uwaga_kuby": "",
+      "wynik": {}
+    }
+  ]
+}

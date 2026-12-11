@@ -1,0 +1,51 @@
+{
+  "tematy": [
+    "t1",
+    "t2",
+    "t3",
+    "w-8gi09",
+    "w-uzmuz"
+  ],
+  "szczegoly": [
+    {
+      "id": "t1",
+      "z_propozycji_ai": true,
+      "link": "https://openrouter.ai/state-of-ai/2026",
+      "tytul_newsa": "State of AI 2026 – co pokazują dane z 3 kwadrylionów tokenów w OpenRouter",
+      "kat": "Dane z 3 kwadrylionów tokenów w OpenRouter: od listopada 79% tokenów generują agenci, a średnia cena za milion tokenów spadła o 84% — co to mówi o budżetowaniu AI w zespole i o uzależnieniu od jednego dostawcy.",
+      "wskazowka": ""
+    },
+    {
+      "id": "t2",
+      "z_propozycji_ai": true,
+      "link": "https://newsletter.eng-leadership.com/p/how-ramp-and-uber-build-software",
+      "tytul_newsa": "Jak Ramp zbudował własnego agenta kodującego Inspect",
+      "kat": "Ramp: własny agent kodujący Inspect odpowiada za 74% scalonych pull requestów, a człowiek zatwierdza każdy — ważniejsze od modelu jest to, czy agent umie zweryfikować swój wynik.",
+      "wskazowka": ""
+    },
+    {
+      "id": "t3",
+      "z_propozycji_ai": true,
+      "link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "tytul_newsa": "Dlaczego agenci kodujący na Claude kosztują więcej niż na GPT – wina 5-minutowego cache'u",
+      "kat": "Agenci kodujący na Claude kosztują więcej niż na GPT głównie przez 5-minutowy cache (23% rachunku wobec 9%) — co sprawdzić w logach, zanim zespół zacznie płacić za zwykłe przerwy.",
+      "wskazowka": ""
+    },
+    {
+      "id": "w-8gi09",
+      "z_propozycji_ai": false,
+      "link": "https://viktor.com/blog/viktor-series-b",
+      "tytul_newsa": "Viktor, „pracownik AI” w Slacku, pozyskuje 100 mln dolarów przy wycenie 2 mld",
+      "kat": "",
+      "wskazowka": ""
+    },
+    {
+      "id": "w-uzmuz",
+      "z_propozycji_ai": false,
+      "link": "https://www.theaithinker.com/p/how-to-reorganize-product-teams-around",
+      "tytul_newsa": "Jak reorganizować zespoły produktowe wokół „product builderów” z AI",
+      "kat": "",
+      "wskazowka": ""
+    }
+  ]
+}
