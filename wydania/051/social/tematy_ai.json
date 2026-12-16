@@ -1,0 +1,69 @@
+{
+ "numer": 51,
+ "tematy": [
+  {
+   "id": "t1",
+   "link": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+   "tytul_newsa": "Open-weight zdobywa 62% tokenów, a udział Anthropic w wydatkach spada z 69% do 40%",
+   "kat": "Vercel w danych z AI Gateway: modele open-weight mają 62% tokenów (rok temu 7%), a mimo to modele zamknięte biorą większość pieniędzy; zespoły płacą za token ok. 3 razy więcej — co to znaczy dla budżetu AI w zespole i dla tego, które zadania warto kierować na tańsze modele.",
+   "dlaczego": "Duże liczby rynkowe z realnego ruchu, które da się przełożyć na decyzje o koszcie i wyborze dostawcy (kąt kosztowy — brakuje go w poleconych z #50).",
+   "rekomendowany": true
+  },
+  {
+   "id": "t2",
+   "link": "https://www.youtube.com/watch?v=asPA1ke_c8c",
+   "tytul_newsa": "Co się nie zmienia w tworzeniu produktów mimo AI – rozmowa z Jeffem Pattonem",
+   "kat": "Patton: AI często pozwala zespołom „po prostu szybciej robić głupie rzeczy” — różnica między output, outcome i impact i co z tego wynika dla managera, który mierzy tempo zespołu po wdrożeniu agentów kodujących.",
+   "dlaczego": "Kąt organizacji pracy i pomiaru zespołu, z którym Kuba ma własne doświadczenie managera; zróżnicowanie względem tematów o kosztach i produktach.",
+   "rekomendowany": true
+  },
+  {
+   "id": "t3",
+   "link": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-boots-10-billion-instinct-from-whatsapp/",
+   "tytul_newsa": "Meta usuwa z WhatsAppa agenta Instinct wycenianego na 10 mld dolarów",
+   "kat": "Startup z wyceną 10 mld dolarów traci kanał, bo właściciel platformy zmienia zasady, a własny agent Mety ma tam uprzywilejowany dostęp — ryzyko budowania agenta na cudzej platformie i co wpisać w plan.",
+   "dlaczego": "Newsy biznesowe i produktowe z agentowym wątkiem wygrywają z wąsko technicznymi (lekcja #47); konkretna historia z liczbami i wnioskiem dla zespołów budujących produkty.",
+   "rekomendowany": true
+  },
+  {
+   "id": "t4",
+   "link": "https://openai.com/pl-PL/index/introducing-gpt-6-3-astra/",
+   "tytul_newsa": "OpenAI prezentuje GPT-6.3 Astra – model, który pracuje nad zadaniem godzinami",
+   "kat": "Tryb trwały pozwala modelowi pracować nad jednym zadaniem godzinami, a nawet ponad dobę — jak zlecać takie zadania, po czym poznać, że wynik jest dobry, i co z kosztem, gdy cena za token się nie zmienia.",
+   "dlaczego": "Premiera z kątem praktycznym i kosztowym; jest już we wstępie, więc post pogłębiony daje inne spojrzenie niż opis.",
+   "rekomendowany": false
+  },
+  {
+   "id": "t5",
+   "link": "https://www.infoq.com/news/2026/12/uber-agent-skills/",
+   "tytul_newsa": "Jak Uber sprawdza, czy skille agentów AI naprawdę pomagają",
+   "kat": "Uber uruchamia to samo zadanie z skillem i bez niego, a niezależny sędzia wybiera lepszy wynik — prosty sposób, żeby przestać wierzyć, że instrukcja dla agenta pomaga, bo „wygląda rozsądnie”.",
+   "dlaczego": "Praktyka inżynierska z wnioskiem do zastosowania, ale Uber był tematem postu w #48 — wąsko techniczne tematy częściej przegrywają.",
+   "rekomendowany": false
+  },
+  {
+   "id": "t6",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "tytul_newsa": "Google prezentuje Gemini Decision 2 – model, który zamiast generować tekst, ocenia i klasyfikuje",
+   "kat": "Model zwraca prawdopodobieństwo odpowiedzi zamiast tekstu, w 120–170 ms i za 0,10 dolara za milion tokenów — tani sposób na routing, ocenę odpowiedzi agentów i reranking bez promptów i parsowania.",
+   "dlaczego": "Nietypowy produkt z konkretną ceną, który przekłada się na koszt i architekturę systemów z agentami.",
+   "rekomendowany": false
+  },
+  {
+   "id": "t7",
+   "link": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+   "tytul_newsa": "Użycie Claude'a się rozprasza i obejmuje coraz więcej zawodów",
+   "kat": "Najczęstsze 10% zadań to dziś 68% rozmów z Claude'em (wcześniej 79%), a próbę ćwierci zadań przekroczyły nowe zawody — co to mówi o tym, że AI wychodzi poza programistów, i o zadaniach, które zespoły dopiero zaczną zlecać.",
+   "dlaczego": "Duże liczby z danych o użyciu, ale to raport bez bezpośredniej decyzji dla zespołu — rzadziej polecany.",
+   "rekomendowany": false
+  },
+  {
+   "id": "t8",
+   "link": "https://xyz.pl/jak-ai-ocenia-giertycha-i-blaszczaka-to-zalezy-ktorego-modelu-zapytasz/",
+   "tytul_newsa": "Modele AI niestabilnie oceniają polskich polityków",
+   "kat": "Pięć modeli zapytano po dziesięć razy o 30 polskich polityków i w 26% przypadków ocena tej samej osoby różniła się o więcej niż punkt — czemu odpowiedzi modelu o wrażliwym temacie nie traktować jak pomiaru i jak sprawdzać stabilność w swoich zastosowaniach.",
+   "dlaczego": "Polska scena AI z konkretem i ciekawostką; wniosek o weryfikowaniu powtarzalności odpowiedzi modeli w zespołach.",
+   "rekomendowany": false
+  }
+ ]
+}

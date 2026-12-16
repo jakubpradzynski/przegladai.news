@@ -1,0 +1,175 @@
+{
+ "numer": 51,
+ "tytul": "Wydanie #51: GPT-6.3 Astra, Dario Amodei człowiekiem roku i Skydive na macOS",
+ "status": "robocze",
+ "posty": [
+  {
+   "id": "glowny",
+   "rodzaj": "glowny",
+   "temat": "Wstęp wydania",
+   "link_newsa": "",
+   "tytul_newsa": "",
+   "kat": "GPT-6.3 Astra z trybem trwałym, Dario Amodei człowiekiem roku „Time” i Skydive od OpenAI.",
+   "linkedin": "OpenAI pokazało GPT-6.3 Astra z trybem trwałym: model może pracować nad jednym zadaniem godzinami, a czasem ponad dobę, i to za tę samą cenę co poprzednia wersja.\n\nCena API zostaje na poziomie 8 dolarów za milion tokenów wejściowych i 40 za wyjściowe, a limity w planach Plus, Pro i Business rosną trzykrotnie. W zadaniach terminalowych model według OpenAI wygrywa z Claude Opus 5.5 i Fable 5.2, przy koszcie około dziesięć razy niższym niż Fable.\n\nMagazyn „Time” wybrał człowiekiem roku Dario Amodei z Anthropic. To drugi rok z rzędu, gdy tytuł trafia do branży AI, bo rok wcześniej dostali go „Architekci sztucznej inteligencji”. Redakcja nazywa Amodeia „zagadkowym paradoksem”: prowadzi jedną z najszybciej rosnących firm technologicznych, a jednocześnie ostrzega, że AI może doprowadzić do wyginięcia ludzkości.\n\nOpenAI pokazało też Skydive, który steruje macOS głosem i według firmy wykonuje zadanie z testu OSWorld w 2 minuty zamiast 11. Przed wysłaniem wiadomości czy trwałym usunięciem plików robi pauzę, więc ostatnie słowo nadal należy do Ciebie ;)\n\nTo i 24 inne newsy z tygodnia zebrałem w najnowszym wydaniu PrzeglądAI, link w komentarzu.\n\nCzy zlecałeś/aś już modelowi zadanie, które trwało dłużej niż godzinę? Jak Tobie się to sprawdziło?",
+   "komentarz": "Wydanie #51 PrzeglądAI: https://przegladai.substack.com/p/wydanie-51-gpt-6-3-astra-dario-amodei-czlowiekiem-roku-i-skydive-na-macos",
+   "x": [
+    "OpenAI pokazało GPT-6.3 Astra z trybem trwałym: model może pracować nad jednym zadaniem godzinami, a czasem ponad dobę. Cena API zostaje taka sama jak w GPT-6.2 Astra: 8 dolarów za milion tokenów wejściowych i 40 za wyjściowe.",
+    "Limity w planach Plus, Pro i Business rosną trzykrotnie, a szybkość obsługi API o 25%. W zadaniach terminalowych model według OpenAI wygrywa z Claude Opus 5.5 i Fable 5.2, przy koszcie około dziesięć razy niższym niż Fable.",
+    "Magazyn „Time” wybrał człowiekiem roku Dario Amodei z Anthropic. To drugi rok z rzędu, gdy tytuł trafia do branży AI. Redakcja nazywa go „zagadkowym paradoksem”: prowadzi szybko rosnącą firmę i ostrzega przed wyginięciem ludzkości.",
+    "Skydive od OpenAI steruje macOS głosem i według firmy robi zadanie z testu OSWorld w 2 minuty zamiast 11. Przed wysłaniem wiadomości i trwałym usunięciem plików robi pauzę. Pełny przegląd tygodnia w #51 PrzeglądAI: https://przegladai.substack.com/p/wydanie-51-gpt-6-3-astra-dario-amodei-czlowiekiem-roku-i-skydive-na-macos"
+   ],
+   "obrazek": {
+    "wybrany": "okladka",
+    "plik": "../okladka.jpeg",
+    "infografika": {
+     "rodzaj": "liczba",
+     "liczba": "2 min",
+     "podpis": "zamiast 11 minut: tyle według OpenAI zajmuje zadanie z testu OSWorld w Skydive",
+     "zrodlo": "openai.com",
+     "styl": "notatka"
+    },
+    "prompt": "Minimalistyczna ilustracja na jasnym tle: okno nocą, na parapecie otwarty laptop ze świecącym ekranem, obok mały budzik wskazujący trzecią w nocy i pusty kubek, za oknem widać tylko ciemne miasto z kilkoma jasnymi punktami, jedyny akcent to pomarańczowy budzik, wyciszone kolory, główny motyw na środku kadru z zapasem na brzegach, bez tekstu i bez ludzi, format 3:4.",
+    "mem": {
+     "szablon": "Drake Hotline Bling",
+     "link": "https://imgflip.com/memegenerator/Drake-Hotline-Bling",
+     "podglad": "https://i.imgflip.com/4/30b1gx.jpg",
+     "tekst": "góra: Pilnowanie agenta przez cały dzień\ndół: Zadanie na całą noc i sprawdzenie wyniku rano"
+    },
+    "infografika_plik": "obrazki/glowny.png"
+   },
+   "termin": "2026-12-18 09:30",
+   "fakty": [
+    "GPT-6.3 Astra: tryb trwały w Codex i Responses API, praca nad jednym zadaniem godzinami, czasem ponad dobę; cena API 8 dolarów za milion tokenów wejściowych i 40 za wyjściowe, jak w GPT-6.2 Astra; limity w planach Plus, Pro i Business ×3, przepustowość API +25%; w zadaniach terminalowych wygrywa z Claude Opus 5.5 i Fable 5.2 przy koszcie ok. 10 razy niższym niż Fable (openai.com)",
+    "Dario Amodei człowiekiem roku 2026 „Time”; drugi rok z rzędu tytuł dla branży AI (rok wcześniej „Architekci sztucznej inteligencji”); „zagadkowy paradoks”; ostrzega przed wyginięciem ludzkości (time.com)",
+    "Skydive: tryb w ChatGPT na macOS, sterowanie głosem i tekstem; zadanie z testu OSWorld ok. 2 minuty zamiast 11; pauza przed wysłaniem wiadomości i trwałym usunięciem plików (openai.com)",
+    "w wydaniu 27 newsów, w poście opisane 3, czyli 24 inne"
+   ],
+   "publikuj": true,
+   "uwaga_kuby": "[weryfikacja] „ponad 25 innych newsów” → „24 inne newsy” (w wydaniu 27 newsów, 3 opisane w poście)",
+   "wynik": {},
+   "weryfikacja": {
+    "id": "glowny",
+    "data": "2026-12-16 13:00",
+    "fakty": [
+     {
+      "fakt": "W wydaniu jest 24 inne newsy (poza trzema opisanymi w poście)",
+      "gdzie": "linkedin",
+      "status": "potwierdzony",
+      "zrodlo": "wydania/051/dane.csv",
+      "link": "",
+      "cytat": "27 wpisów w wydania/051/dane.csv",
+      "uwaga": "Policzone parserem CSV: 27 newsów, minus 3 opisane w poście (Astra, Skydive, Amodei) = 24. Poprawka zgodna."
+     },
+     {
+      "fakt": "GPT-6.3 Astra pracuje nad jednym zadaniem godzinami, czasem ponad dobę",
+      "gdzie": "linkedin, x",
+      "status": "potwierdzony",
+      "zrodlo": "https://openai.com/pl-PL/index/introducing-gpt-6-3-astra/",
+      "link": "https://openai.com/pl-PL/index/introducing-gpt-6-3-astra/#:~:text=Model%20mo%C5%BCe%20pracowa%C4%87%20samodzielnie%20przez%20wiele",
+      "cytat": "Model może pracować samodzielnie przez wiele godzin, czasem ponad dobę",
+      "uwaga": "Jedno źródło (materiał OpenAI o sobie); nie znalazłem niezależnego potwierdzenia."
+     },
+     {
+      "fakt": "Cena API bez zmian względem GPT-6.2 Astra: 8 USD za mln tokenów wejściowych, 40 USD wyjściowych",
+      "gdzie": "linkedin, x",
+      "status": "potwierdzony",
+      "zrodlo": "https://openai.com/pl-PL/index/introducing-gpt-6-3-astra/",
+      "link": "https://openai.com/pl-PL/index/introducing-gpt-6-3-astra/#:~:text=W%20API%20ceny%20za%20milion%20token%C3%B3w",
+      "cytat": "W API ceny za milion tokenów pozostają takie same jak dla GPT-6.2 Astra",
+      "uwaga": "Jedno źródło (materiał OpenAI). Kwoty 8 i 40 USD widoczne w tabeli cen."
+     },
+     {
+      "fakt": "Limity w planach Plus, Pro i Business rosną trzykrotnie",
+      "gdzie": "linkedin, x",
+      "status": "potwierdzony",
+      "zrodlo": "https://openai.com/pl-PL/index/introducing-gpt-6-3-astra/",
+      "link": "https://openai.com/pl-PL/index/introducing-gpt-6-3-astra/#:~:text=trzykrotnie%20zwi%C4%99kszamy%20limity%20korzystania",
+      "cytat": "trzykrotnie zwiększamy limity korzystania z GPT-6.3 Astra w porównaniu z GPT-6.2 Astra",
+      "uwaga": "Jedno źródło (materiał OpenAI)."
+     },
+     {
+      "fakt": "Przepustowość API rośnie o 25%",
+      "gdzie": "x",
+      "status": "potwierdzony",
+      "zrodlo": "https://openai.com/pl-PL/index/introducing-gpt-6-3-astra/",
+      "link": "https://openai.com/pl-PL/index/introducing-gpt-6-3-astra/#:~:text=W%20API%20zwi%C4%99kszamy%20te%C5%BC%20o%2025%25",
+      "cytat": "W API zwiększamy też o 25% szybkość obsługi",
+      "uwaga": "Jedno źródło (materiał OpenAI). Źródło: 25% szybkości obsługi (tryb standardowy i szybki); post mówi „przepustowość” - akceptowalne uproszczenie, ale precyzyjniej „szybkość obsługi”."
+     },
+     {
+      "fakt": "W zadaniach terminalowych GPT-6.3 Astra wygrywa z Claude Opus 5.5 i Fable 5.2 (wg OpenAI), koszt ok. 10 razy niższy niż Fable",
+      "gdzie": "linkedin, x",
+      "status": "potwierdzony",
+      "zrodlo": "https://openai.com/pl-PL/index/introducing-gpt-6-3-astra/",
+      "link": "https://openai.com/pl-PL/index/introducing-gpt-6-3-astra/#:~:text=koszt%20wykonania%20zadania%20wynosi%20zaledwie",
+      "cytat": "koszt wykonania zadania wynosi zaledwie jedną dziesiątą kosztu w przypadku modelu Fable",
+      "uwaga": "Jedno źródło, benchmark własny OpenAI (Terminal-Bench 4.1: 67,3% vs 65,8% i 65,8%; koszt na zadanie 4,40 USD vs 49,98 USD Fable, 14,30 USD Opus). Różnica w wyniku jest niewielka (1,5 pkt proc.); post słusznie zastrzega „według OpenAI”. „Około 10 razy” zgodne ze zdaniem źródła (z tabeli ok. 11 razy)."
+     },
+     {
+      "fakt": "„Time” wybrał Dario Amodei z Anthropic człowiekiem roku 2026",
+      "gdzie": "linkedin, x",
+      "status": "potwierdzony",
+      "zrodlo": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
+      "link": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/#:~:text=Dario%20Amodei%20Is%20TIME%27s%202026",
+      "cytat": "Dario Amodei Is TIME's 2026 Person of the Year",
+      "uwaga": "Potwierdzone w dwóch źródłach: time.com i Onet (\"Człowiekiem roku 2026 magazynu TIME został Dario Amodei\"). Przynależność do Anthropic wynika z kontekstu - nie weryfikowałem osobno cytatem."
+     },
+     {
+      "fakt": "Rok wcześniej tytuł dostali „Architekci sztucznej inteligencji” (drugi rok z rzędu dla branży AI)",
+      "gdzie": "linkedin, x",
+      "status": "potwierdzony",
+      "zrodlo": "https://wiadomosci.onet.pl/swiat/szef-amerykanskiego-giganta-ai-czlowiekiem-roku-magazynu-time/5c6tz7q",
+      "link": "https://wiadomosci.onet.pl/swiat/szef-amerykanskiego-giganta-ai-czlowiekiem-roku-magazynu-time/5c6tz7q#:~:text=Architekci%20sztucznej%20inteligencji",
+      "cytat": "Architekci sztucznej inteligencji",
+      "uwaga": "Onet podaje, że nagrodę za 2025 dostali „Architekci sztucznej inteligencji”. Wniosek „drugi rok z rzędu dla branży AI” to interpretacja Kuby, ale wynika wprost z faktu; zgodne z wiedzą ogólną."
+     },
+     {
+      "fakt": "Redakcja nazywa Amodeia „zagadkowym paradoksem”: prowadzi szybko rosnącą firmę, a ostrzega przed wyginięciem ludzkości",
+      "gdzie": "linkedin, x",
+      "status": "potwierdzony",
+      "zrodlo": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
+      "link": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/#:~:text=remains%20a%20perplexing%20paradox",
+      "cytat": "Yet Dario Amodei, 43, remains a perplexing paradox.",
+      "uwaga": "Time: „he leads one of the world's fastest-growing companies”, „he warns they risk causing human extinction”. Polskie „zagadkowy paradoks” to tłumaczenie (Onet: „Zagadkowy paradoks”). Dwa źródła zgodne."
+     },
+     {
+      "fakt": "Skydive steruje macOS głosem (tryb w aplikacji ChatGPT na macOS)",
+      "gdzie": "linkedin, x",
+      "status": "potwierdzony",
+      "zrodlo": "https://openai.com/index/meet-skydive/",
+      "link": "https://openai.com/index/meet-skydive/#:~:text=you%20can%20perform%20any%20task%20on",
+      "cytat": "you can perform any task on your computer just by talking to it",
+      "uwaga": "Jedno źródło (materiał OpenAI)."
+     },
+     {
+      "fakt": "Według OpenAI zadanie z testu OSWorld zajmuje w Skydive 2 minuty zamiast 11",
+      "gdzie": "linkedin, x, infografika",
+      "status": "potwierdzony",
+      "zrodlo": "https://openai.com/index/meet-skydive/",
+      "link": "https://openai.com/index/meet-skydive/#:~:text=Skydive%20takes%20around%202%20minutes",
+      "cytat": "Skydive takes around 2 minutes per task compared to 11 minutes before",
+      "uwaga": "Jedno źródło (materiał OpenAI). „11 minut” to czas wcześniejszej funkcji obsługi komputera w ChatGPT (OSWorld 2.1), źródło: „około 2 minut”; post mówi „według firmy” - OK. Infografika z podpisem „tyle według OpenAI zajmuje” poprawna."
+     },
+     {
+      "fakt": "Przed wysłaniem wiadomości i trwałym usunięciem plików Skydive robi pauzę",
+      "gdzie": "linkedin, x",
+      "status": "potwierdzony",
+      "zrodlo": "https://openai.com/index/meet-skydive/",
+      "link": "https://openai.com/index/meet-skydive/#:~:text=pause%20for%20a%20few%20seconds%20before",
+      "cytat": "pause for a few seconds before taking certain actions, like sending a message or permanently deleting files",
+      "uwaga": "Jedno źródło (materiał OpenAI)."
+     },
+     {
+      "fakt": "Spójność: całość",
+      "gdzie": "linkedin, x",
+      "status": "potwierdzony",
+      "zrodlo": "",
+      "link": "",
+      "cytat": "",
+      "uwaga": "LinkedIn i X mówią to samo (liczby, nazwy, okresy zgodne). Opinie Kuby (ostatnie słowo należy do Ciebie) nie są podawane jako fakty. Pytanie końcowe dotyczy trybu trwałego, głównego wątku. Jedyna uwaga: wszystkie liczby o GPT-6.3 i Skydive to deklaracje OpenAI - post to zaznacza przy benchmarkach i OSWorld, przy cenie/limitach jest to fakt z oficjalnego cennika."
+     }
+    ]
+   }
+  }
+ ]
+}

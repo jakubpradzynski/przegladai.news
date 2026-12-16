@@ -1,0 +1,51 @@
+{
+ "numer": 51,
+ "tytul": "Wydanie #51: GPT-6.3 Astra, Dario Amodei człowiekiem roku i Skydive na macOS",
+ "posty": [
+  {
+   "id": "glowny",
+   "rodzaj": "glowny",
+   "temat": "Wstęp wydania",
+   "link_newsa": "",
+   "tytul_newsa": "",
+   "kat": "GPT-6.3 Astra z trybem trwałym, Dario Amodei człowiekiem roku „Time” i Skydive od OpenAI.",
+   "linkedin": "OpenAI pokazało GPT-6.3 Astra z trybem trwałym: model może pracować nad jednym zadaniem godzinami, a czasem ponad dobę, i to za tę samą cenę co poprzednia wersja.\n\nCena API zostaje na poziomie 8 dolarów za milion tokenów wejściowych i 40 za wyjściowe, a limity w planach Plus, Pro i Business rosną trzykrotnie. W zadaniach terminalowych model według OpenAI wygrywa z Claude Opus 5.5 i Fable 5.2, przy koszcie około dziesięć razy niższym niż Fable.\n\nMagazyn „Time” wybrał człowiekiem roku Dario Amodei z Anthropic. To drugi rok z rzędu, gdy tytuł trafia do branży AI, bo rok wcześniej dostali go „Architekci sztucznej inteligencji”. Redakcja nazywa Amodeia „zagadkowym paradoksem”: prowadzi jedną z najszybciej rosnących firm technologicznych, a jednocześnie ostrzega, że AI może doprowadzić do wyginięcia ludzkości.\n\nOpenAI pokazało też Skydive, który steruje macOS głosem i według firmy wykonuje zadanie z testu OSWorld w 2 minuty zamiast 11. Przed wysłaniem wiadomości czy trwałym usunięciem plików robi pauzę, więc ostatnie słowo nadal należy do Ciebie ;)\n\nTo i 24 inne newsy z tygodnia zebrałem w najnowszym wydaniu PrzeglądAI, link w komentarzu.\n\nCzy zlecałeś/aś już modelowi zadanie, które trwało dłużej niż godzinę? Jak Tobie się to sprawdziło?",
+   "komentarz": "Wydanie #51 PrzeglądAI: https://przegladai.substack.com/p/wydanie-51-gpt-6-3-astra-dario-amodei-czlowiekiem-roku-i-skydive-na-macos",
+   "x": [
+    "OpenAI pokazało GPT-6.3 Astra z trybem trwałym: model może pracować nad jednym zadaniem godzinami, a czasem ponad dobę. Cena API zostaje taka sama jak w GPT-6.2 Astra: 8 dolarów za milion tokenów wejściowych i 40 za wyjściowe.",
+    "Limity w planach Plus, Pro i Business rosną trzykrotnie, a szybkość obsługi API o 25%. W zadaniach terminalowych model według OpenAI wygrywa z Claude Opus 5.5 i Fable 5.2, przy koszcie około dziesięć razy niższym niż Fable.",
+    "Magazyn „Time” wybrał człowiekiem roku Dario Amodei z Anthropic. To drugi rok z rzędu, gdy tytuł trafia do branży AI. Redakcja nazywa go „zagadkowym paradoksem”: prowadzi szybko rosnącą firmę i ostrzega przed wyginięciem ludzkości.",
+    "Skydive od OpenAI steruje macOS głosem i według firmy robi zadanie z testu OSWorld w 2 minuty zamiast 11. Przed wysłaniem wiadomości i trwałym usunięciem plików robi pauzę. Pełny przegląd tygodnia w #51 PrzeglądAI: https://przegladai.substack.com/p/wydanie-51-gpt-6-3-astra-dario-amodei-czlowiekiem-roku-i-skydive-na-macos"
+   ],
+   "obrazek": {
+    "wybrany": "okladka",
+    "plik": "../okladka.jpeg",
+    "infografika": {
+     "rodzaj": "liczba",
+     "liczba": "2 min",
+     "podpis": "zamiast 11 minut: tyle według OpenAI zajmuje zadanie z testu OSWorld w Skydive",
+     "zrodlo": "openai.com",
+     "styl": "notatka"
+    },
+    "prompt": "Minimalistyczna ilustracja na jasnym tle: okno nocą, na parapecie otwarty laptop ze świecącym ekranem, obok mały budzik wskazujący trzecią w nocy i pusty kubek, za oknem widać tylko ciemne miasto z kilkoma jasnymi punktami, jedyny akcent to pomarańczowy budzik, wyciszone kolory, główny motyw na środku kadru z zapasem na brzegach, bez tekstu i bez ludzi, format 3:4.",
+    "mem": {
+     "szablon": "Drake Hotline Bling",
+     "link": "https://imgflip.com/memegenerator/Drake-Hotline-Bling",
+     "podglad": "https://i.imgflip.com/4/30b1gx.jpg",
+     "tekst": "góra: Pilnowanie agenta przez cały dzień\ndół: Zadanie na całą noc i sprawdzenie wyniku rano"
+    },
+    "infografika_plik": "obrazki/glowny.png"
+   },
+   "termin": "2026-12-18 09:30",
+   "fakty": [
+    "GPT-6.3 Astra: tryb trwały w Codex i Responses API, praca nad jednym zadaniem godzinami, czasem ponad dobę; cena API 8 dolarów za milion tokenów wejściowych i 40 za wyjściowe, jak w GPT-6.2 Astra; limity w planach Plus, Pro i Business ×3, przepustowość API +25%; w zadaniach terminalowych wygrywa z Claude Opus 5.5 i Fable 5.2 przy koszcie ok. 10 razy niższym niż Fable (openai.com)",
+    "Dario Amodei człowiekiem roku 2026 „Time”; drugi rok z rzędu tytuł dla branży AI (rok wcześniej „Architekci sztucznej inteligencji”); „zagadkowy paradoks”; ostrzega przed wyginięciem ludzkości (time.com)",
+    "Skydive: tryb w ChatGPT na macOS, sterowanie głosem i tekstem; zadanie z testu OSWorld ok. 2 minuty zamiast 11; pauza przed wysłaniem wiadomości i trwałym usunięciem plików (openai.com)",
+    "w wydaniu 27 newsów, w poście opisane 3, czyli 24 inne"
+   ],
+   "publikuj": true,
+   "uwaga_kuby": "",
+   "wynik": {}
+  }
+ ]
+}
