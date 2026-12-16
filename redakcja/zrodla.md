@@ -21,6 +21,7 @@ Zwykłe pobranie (WebFetch) nie zwraca treści — od razu Chrome:
 - nytimes.com (linki z `unlocked_article_code`) — w Chrome widać początek tekstu; reszta po weryfikacji dostępu (2026-11-12)
 - theguardian.com, reuters.com — WebFetch nie pobiera, w Chrome treść czyta się w całości (2026-11-05)
 - news.sky.com — blokada Akamai (HTTP 403) dla WebFetch/curl, w Chrome treść czyta się w całości (2026-09-24)
+- livelabs.oracle.com — skrypt i WebFetch dostają timeout albo stronę błędu, w Chrome treść czyta się w całości (2026-12-16)
 
 ## Paywalle
 

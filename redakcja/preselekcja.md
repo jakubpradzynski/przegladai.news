@@ -172,38 +172,32 @@ potwierdzonych wieloma decyzjami Kuby.
 
 ## Skuteczność stron (historia)
 
-Ile wpisów ze strony trafiło do wydań (link albo ten sam temat), stan z `zarzadzaj.py lista`, 2026-12-10 (po przeglądzie #50):
+Ile wpisów ze strony trafiło do wydań (link albo ten sam temat), stan z `zarzadzaj.py lista`, 2026-12-16 (po przeglądzie #51):
 
 | Strona | Wzięte / wpisy | Komentarz |
 |---|---|---|
 | Addy Osmani | 8/10 | prawie wszystko — domyślnie „tak” |
-| Martin Fowler | 12/44 | artykuły tak, „Fragments” i osobiste nie |
-| OpenAI News | 18/284 | tylko duże premiery i stanowiska; case study, granty, regiony — nie |
-| Future Tools News | 82/1016 | agregator, największe źródło tematów; brać duże newsy, drobne launche — nie; w przeglądzie 8.10 premiery i stanowiska („tak”) pominięte, a „może” (plugin, raport rynku, polityka) wzięte — wszystko tu „może” |
-| Anthropic News | 5/38, Research 1/46 | premiery modeli tak, reszta może |
+| Martin Fowler | 12/45 | artykuły tak, „Fragments” i osobiste nie |
+| OpenAI News | 18/287 | tylko duże premiery i stanowiska; case study, granty, regiony — nie |
+| Future Tools News | 84/1036 | agregator, największe źródło tematów; brać duże newsy, drobne launche — nie; w przeglądzie 8.10 premiery i stanowiska („tak”) pominięte, a „może” (plugin, raport rynku, polityka) wzięte — wszystko tu „może” |
+| Anthropic News | 5/41, Research 2/50 | premiery modeli tak, reszta może |
 | Google for Developers | 4/51 | premiery modeli i narzędzi AI; nowa funkcja SDK bez premiery — może |
 | Google Antigravity | 4/12 | premiery modeli w Antigravity, o ile ten sam model nie ma już wpisu ze źródła pierwotnego |
-| The Decoder | 18/556 | agregator; bierze tylko konkretne duże newsy biznesowe (IPO, Meta–Nvidia, emisja akcji), premiery modeli, stanowiska i spekulacje o rundach — może (4 „tak” pominięte w #44); w #45 wzięty 1 z 41 (przejęcie Pierre), więc bez dużego ruchu czołowej firmy — nie |
+| The Decoder | 18/562 | agregator; bierze tylko konkretne duże newsy biznesowe (IPO, Meta–Nvidia, emisja akcji), premiery modeli, stanowiska i spekulacje o rundach — może (4 „tak” pominięte w #44); w #45 wzięty 1 z 41 (przejęcie Pierre), więc bez dużego ruchu czołowej firmy — nie |
 | AIOAI.pl | 4/71 | polski agregator; duże tematy |
 | GitHub Blog | 3/78 | ewaluacja i code review z AI tak; własne case studies/rewrite bez przenośnej lekcji, Copilot for Beginners, raporty — nie |
-| Lovable | 5/38 | przejęcia i rundy tak, partnerstwa bez zmiany biznesowej — nie |
-| XYZ Technologia | 9/73 | polskie wywiady, startupy i wdrożenia AI — może; w #43 wzięte 4 z 6 „może” |
-| Mam Startup | 21/319 | polski agregator startupów i biznesu, prawie nic o AI — domyślnie „nie” (47 „nie” w #44, żaden nie wzięty), polskie tematy AI „może” (3 z 9 wziętych w #45: mObywatel, PayU + Visa, Wonderful; 1 z 10 w #44) |
+| Lovable | 5/41 | przejęcia i rundy tak, partnerstwa bez zmiany biznesowej — nie |
+| XYZ Technologia | 10/80 | polskie wywiady, startupy i wdrożenia AI — może; w #43 wzięte 4 z 6 „może” |
+| Mam Startup | 21/319 (w #51 strona nie ładowała się ani skryptem, ani w Chrome) | polski agregator startupów i biznesu, prawie nic o AI — domyślnie „nie” (47 „nie” w #44, żaden nie wzięty), polskie tematy AI „może” (3 z 9 wziętych w #45: mObywatel, PayU + Visa, Wonderful; 1 z 10 w #44) |
 | CNBC AI (1/168), Ministerstwo Cyfryzacji (3/58) | 1 | pojedyncze trafienia (koszty obrony przed AI; PLLuM w sądzie); reszta „nie”/„może” |
 | Manus, ElevenLabs, ElevenLabs Product, Netflix (LLM-as-a-Judge), Simon Couch, Ashpreet Bedi | 1–2 na stronę | rundy, premiery modeli u nich, teksty techniczne |
 | LangChain (4/158), JVM Bloggers (5/92) | 2–3 | posty inżynierskie o budowie agentów (LangChain), polskie teksty o AI w programowaniu (JVM) — „może”; reszta „nie” |
-| Stack Overflow AI, JetBrains, Google Workspace Updates, Google Innovation & AI, Cursor (poza premierami modeli), ICEYE, Viktor, Datadog, LeadDev, The Batch, Perplexity, The Information (0/170) | 0 | domyślnie „nie” lub „może” przy wyjątkowym temacie; JetBrains developer diary (bez premiery) — może, nie tak |
+| Stack Overflow AI, JetBrains, Google Workspace Updates, Google Innovation & AI, Cursor (poza premierami modeli), ICEYE, Viktor, Datadog, LeadDev, The Batch, Perplexity, The Information (0/171) | 0 | domyślnie „nie” lub „może” przy wyjątkowym temacie; JetBrains developer diary (bez premiery) — może, nie tak |
 
 ## Przykłady decyzji Kuby (AI → Kuba)
 
 _(uzupełnia `ucz-sie` na podstawie `dziennik/strony_wybory.jsonl`)_
 
-- Future Tools News: „Google Launches Gemini 4 Neon…”, „OpenAI Launches GPT-6.2 Astra and Sol…” (duplikaty) — AI: może, Kuba: wzięty (#47); pozostałe 44 „może” z tego agregatora pominięte — duplikat „może” tylko dla premier czołowych modeli.
-- OpenAI News: 11 wpisów „może” — Kuba pominął wszystkie (#47, razem 0/27 z #46) — poza premierą i dużym ruchem biznesowym to „nie”.
-- The Decoder: 33 wpisy „może” (w tym duplikaty) — Kuba pominął wszystkie (#47, 3. raz) — dla Decodera duplikat = „nie”.
-- Cursor: „An update on our recent security incident” — AI: może, Kuba: wzięty (#47) — incydent w czołowym narzędziu AI.
-- JVM Bloggers: „Claude Code Review With Specialist Agents”, „The Harness Model v2” — AI: może, Kuba: wzięty (#47) — praktyczne teksty o agentach.
-- Mam Startup / XYZ: Nvidia po odejściu Huanga, Apple Health AI, LATO 4,7 mln $ — AI: może, Kuba: wzięty (#47); pozostałe 6 „może” z Mam Startup pominięte.
 - Anthropic News „Anthropic prices initial public offering”, OpenAI „GPT-6.2 Astra and Sol”, Martin Fowler „Generated Glossary” — AI: tak, Kuba: wzięty (#47) — wszystkie 3 „tak” trafione.
 - The Decoder: 50 wpisów (15 „może”) — Kuba pominął wszystkie (#48, 4. raz z rzędu) — bez dużego ruchu biznesowego czołowej firmy to „nie”, także stanowiska i ruchy kadrowe.
 - Future Tools News: „Anthropic Veteran Thariq Joins OpenAI…”, „Anthropic Launches Claude Ship…” — AI: może, Kuba: wzięty (#48); pozostałe 14 „może” pominięte — przejście kluczowej osoby między czołowymi labami i premiera produktu czołowego labu to „może”.
@@ -215,3 +209,7 @@ _(uzupełnia `ucz-sie` na podstawie `dziennik/strony_wybory.jsonl`)_
 - Wszystkie 74 „może” → 6 wziętych (#49), 0 „tak” — zgodność wysoka tylko dla pominięć; 217 „nie” niewidzianych.
 - Google Workspace (blog.google) „Nano Banana 3 comes to Google Pics” — AI: tak, Kuba: pominął (#50) — premiera modelu w produkcie Google to „może”.
 - Anthropic News „Joint statement… cryptography”, Viktor „Raises $100M Series B”, Nowy Marketing „Świąteczne zakupy w erze AI”, Mam Startup (IDEAS, komisja AI, AI Hero) — AI: może, Kuba: wzięty (#50); 99 „może” → 6 wziętych, 1 „tak” pominięte, 262 „nie” niewidzianych.
+- Wszystkie 75 „może” → 9 wziętych (#51), 0 „tak”, 213 „nie” niewidzianych (żadnego „nie” Kuba nie wziął — reguły odrzucenia trafne).
+- Anthropic Research „Economic Index data release”, JetBrains „How Kotlin developers are using AI today”, XYZ „Jak AI ocenia Giertycha i Błaszczaka?” — AI: może, Kuba: wzięty (#51) — cykliczne raporty i ankiety o użyciu AI oraz polskie badania modeli to „może” z przechyłem na „tak”.
+- LangChain „How we build evals for Deep Agents”, Netflix „How Netflix Sees Inside GenAI Requests”, ElevenLabs Product „ElevenAgents Architect” — AI: może, Kuba: wzięty (#51) — ewaluacja i obserwowalność agentów u dużych zespołów oraz funkcje agentowe zostają „może”; pozostałe 7 wpisów LangChain pominięte.
+- Future Tools „Gemini Decision 2”, „Siri AI w iOS 27.3” — AI: może, Kuba: wzięty (#51); pozostałych 16 „może” z Future Tools pominiętych — tylko premiery produktów Google i Apple.
