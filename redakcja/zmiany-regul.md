@@ -366,3 +366,15 @@ Spisane z analizy wydań #29–#38: tytuły, opisy, tagi, priorytety, wstęp, SE
 - social.md: wybór tematów #50 — z 8 propozycji 3 polecone + 2 własne, do publikacji tylko post główny; zalecenie różnicowania kątów (koszt / organizacja pracy / produkt) zamiast kilku postów o agentach kodujących (na podstawie: 5 postów pogłębionych bez publikacji, 3. wydanie z rzędu z 1–2 opublikowanymi).
 - Bez zmian reguł stylu: żadnej poprawki tekstu posta przez Kubę; korekty `[weryfikacja]` (okres 84% i 71%, zakres 31%, koszt zapisu cache'u) dotyczyły faktów, nie stylu.
 
+
+## 2026-12-16 — wydanie #51 (preselekcja wpisów ze stron)
+
+- preselekcja.md: bez zmian reguł „tak/może/nie” — z 75 „może” Kuba wziął 9 (cykliczne raporty i ankiety o AI, ewaluacja i obserwowalność agentów, funkcje agentowe, premiery Google i Apple z Future Tools), 0 „tak”, żadnego z 213 „nie” (reguły odrzucenia trafne, nic nie zawężam). Zaktualizowana tabela skuteczności stron i przykłady decyzji.
+- Do obserwacji: Mam Startup nie ładował się w #51 (timeout także w Chrome); raporty cykliczne (Anthropic Economic Index) i badania modeli — przy powtórce przenieść z „może” do „tak”.
+
+## 2026-12-16 — wydanie #51
+
+- tytuly.md: przykłady — nazwa systemu zostaje „macOS” zamiast „Maka” (1×) oraz własny tytuł wydania złożony z tematów dwóch propozycji (na podstawie: 1× poprawiony tytuł newsa, tytuł wydania napisany po rozmowie).
+- wstep.md, seo.md: przykłady #51 — wstęp i SEO pod własny tytuł przyjęte bez zmian; reguły formatu bez zmian (potwierdzone #41–#45).
+- priorytety.md (selekcja): odrzucone duplikaty i wysoko oceniane wpisy o Gemini Agent (VentureBeat), Siri 27.3, eseje bez konkretów; z rezerwy funkcje agentowe i praktyka budowy agentów; kolejność „największy news pierwszy” potwierdzona czwarty raz (na podstawie: 5× odrzucony_top, 2× wybrany_z_rezerwy, 3× zmiana kolejności).
+- Bez zmian reguł „Nie używać” w opisach — żadnej poprawki opisu przez Kubę w #51 (dopisek „[1h 3 min]” w #50 to format Substacka).

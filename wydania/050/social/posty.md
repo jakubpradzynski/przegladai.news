@@ -1,6 +1,6 @@
 # Posty social — Wydanie #50: Viktor wart 2 mld dolarów, Nano Banana 3 i agent Muse w Polsce
 
-## 2026-12-11 09:00 — Wstęp wydania
+## [OPUBLIKOWANE] 2026-12-11 09:00 — Wstęp wydania
 
 Weryfikacja faktów: 14/14 potwierdzone
 
