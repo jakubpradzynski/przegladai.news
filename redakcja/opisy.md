@@ -51,6 +51,8 @@ pytanie **„co to znaczy dla mnie?”**, a nie tylko „co się stało?”. Sam
 - Wyniki finansowe: zawsze z oceną skali („wzrost ponad 40-krotny w dwa lata”, „strata głównie księgowa”) i tym,
   co z tego wynika dla kogoś, kto interesuje się inwestowaniem. Szczegóły struktury (klasy akcji, instrumenty
   finansowe) pomijamy, zostaje to, co zmienia sens: kto kupuje, ile, po co, czy rozwadnia, dokąd idą pieniądze.
+- **Wynik z symulacji albo szacunku nazywamy po imieniu** (#52 GPT-Ada: „5 razy szybszy rdzeń” → szacowana wydajność z symulacji,
+  średnia z projektów, które przeszły testy). Tego samego pilnujemy przy tezach autora: „jego zdaniem”, z zakresem („mniejsze firmy”).
 - Wprost mówimy, czy wynik jest dobry czy słaby, gdy da się to uzasadnić porównaniem.
 
 ## Autorzy, firmy, źródła

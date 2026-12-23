@@ -392,3 +392,8 @@ Spisane z analizy wydań #29–#38: tytuły, opisy, tagi, priorytety, wstęp, SE
 - tagi.md: polski news z polskiego serwisu dostaje sam `Polska` (3× w #52; zastępuje „Nowości, Polska” z #42/#46); przykład narzędzia developerskiego → „Bliżej technologii” (2×).
 - priorytety.md: selekcja #52 (26/30 TOP, z rezerwy polskie newsy i Perplexity) i kolejność.
 - tytuly.md, wstep.md, seo.md: przykłady #52 — własny tytuł Kuby i tekst pod niego.
+
+## 2026-12-23 — wydanie #52 (posty social)
+
+- social.md: tydzień świąteczny — tylko post główny, 0 z 7 tematów wybranych; bez zmian reguł stylu (korekty posta pochodziły z weryfikacji faktów).
+- opisy.md: wyniki z symulacji i tezy autora nazywać wprost (na podstawie: korekta weryfikacji GPT-Ada i SaaS).

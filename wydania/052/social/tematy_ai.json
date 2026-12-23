@@ -1,0 +1,61 @@
+{
+ "numer": 52,
+ "tematy": [
+  {
+   "id": "t1",
+   "link": "https://tomtunguz.com/security-saves-saas/",
+   "tytul_newsa": "Czy koszty bezpieczeństwa uratują SaaS?",
+   "kat": "Własna aplikacja jest tania w budowie, ale coraz droższa w obronie – po atakach na cyber_Folks to pytanie warto dodać do decyzji „kupić czy zbudować”.",
+   "dlaczego": "Temat z tytułu wydania: koszty i świeży polski kontekst, który dotyka każdego zespołu z własnymi narzędziami.",
+   "rekomendowany": true
+  },
+  {
+   "id": "t2",
+   "link": "https://xyz.pl/lech-kaniuk-rusza-na-zakupy-jego-startup-przejal-konkurenta-i-chce-placic-klientom-za-bledy-ai/",
+   "tytul_newsa": "Kepta Lecha Kaniuka przejmuje Lexable i chce płacić klientom za błędy AI",
+   "kat": "Gwarancja finansowa za błędy agenta to coś, czego zwykły czat nie daje – i pytanie, kto u nas odpowiada za pomyłki AI.",
+   "dlaczego": "Polski startup, znane nazwisko i zaskakujący pomysł na produkt.",
+   "rekomendowany": true
+  },
+  {
+   "id": "t3",
+   "link": "https://www.anthropic.com/institute/scaling-agents",
+   "tytul_newsa": "Anthropic ma już ośmiokrotnie więcej działających agentów AI niż pracowników",
+   "kat": "Przy 43 tysiącach agentów problemem staje się podział pracy i nadzór, a nie sama liczba agentów.",
+   "dlaczego": "Mocne liczby i lekcja o organizacji pracy, do przełożenia na mały zespół.",
+   "rekomendowany": true
+  },
+  {
+   "id": "t4",
+   "link": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+   "tytul_newsa": "Perplexity prezentuje agenta do kodowania, który zmienia modele w trakcie zadania",
+   "kat": "Zmiana modelu w środku zadania to sposób, żeby nie wiązać zespołu z jednym dostawcą.",
+   "dlaczego": "Nowy produkt z tytułu wydania, łatwy do odniesienia do Codex i Claude Code.",
+   "rekomendowany": false
+  },
+  {
+   "id": "t5",
+   "link": "https://buildingandexploring.substack.com/p/what-did-the-agents-actually-ship",
+   "tytul_newsa": "Co naprawdę dowieźli agenci AI? Przegląd 337 wdrożeń z roku",
+   "kat": "Wąskim gardłem jest dziś sprawdzanie kodu, więc przeglądy trzeba dzielić według ryzyka.",
+   "dlaczego": "Konkretne dane ze Stripe i praktyczny wniosek dla zespołu.",
+   "rekomendowany": false
+  },
+  {
+   "id": "t6",
+   "link": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+   "tytul_newsa": "Jak Y Combinator przestawił się na AI – rozmowa z Jaredem Friedmanem",
+   "kat": "Gdy agenci pomagają urosnąć bazie kodu czterokrotnie w dziewięć miesięcy, pytanie brzmi, kto to utrzyma.",
+   "dlaczego": "Zaskakująca liczba z YC, dobra historia o startupach.",
+   "rekomendowany": false
+  },
+  {
+   "id": "t7",
+   "link": "https://openai.com/pl-PL/index/voyager/",
+   "tytul_newsa": "OpenAI prezentuje GPT-Ada i program wczesnego dostępu Voyager",
+   "kat": "Najmocniejsze modele przestają być od razu dla wszystkich, co zmienia grę dla mniejszych firm.",
+   "dlaczego": "Największy news tygodnia i temat o dostępie, nie o benchmarkach.",
+   "rekomendowany": false
+  }
+ ]
+}

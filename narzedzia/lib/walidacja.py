@@ -11,7 +11,7 @@ from . import repo
 
 TIME_RE = re.compile(r'^(\d+h( \d+ min)?|\d+ min)$')
 MEDIA_HOSTS = ('youtube.com', 'youtu.be', 'vimeo.com', 'open.spotify.com', 'podcasts.apple.com',
-               'lspace.beehiiv.com')
+               'lspace.beehiiv.com', 'latent.space')
 TAG_FIXES = {'za paywałem': 'Za paywallem', 'za paywalem': 'Za paywallem'}
 
 

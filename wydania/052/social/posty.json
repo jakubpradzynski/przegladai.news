@@ -1,0 +1,189 @@
+{
+  "numer": 52,
+  "tytul": "Wydanie #52: GPT-Ada, Perplexity for Engineering i czy koszty bezpieczeństwa uratują SaaS?",
+  "status": "gotowe",
+  "posty": [
+    {
+      "id": "glowny",
+      "rodzaj": "glowny",
+      "temat": "Wstęp wydania",
+      "link_newsa": "",
+      "tytul_newsa": "",
+      "kat": "Koszty bezpieczeństwa AI i polskie ataki, na koniec życzenia świąteczne.",
+      "linkedin": "Jedna z dużych instytucji finansowych w rok zwiększyła budżet na bezpieczeństwo AI dziesięciokrotnie i przeznacza na nie już połowę wydatków na AI.\n\nTomasz Tunguz, inwestor venture capital, pyta więc, czy koszty bezpieczeństwa uratują SaaS. Jego zdaniem mniejszym firmom łatwiej będzie kupić narzędzie, które ktoś zabezpiecza dla tysięcy klientów, niż samemu bronić własnej aplikacji. U nas też jest o czym myśleć: włamywacz na serwer cyber_Folks korzystał z agentów AI, a niedawno ucierpiały też Orlen i Tauron.\n\nPoza tym OpenAI pokazało GPT-Ada, który w symulacji projektował rdzenie procesora o średnio 5 razy większej szacowanej wydajności niż wzorzec. Na start dostają go tylko wybrane firmy.\n\nA Perplexity for Engineering pozwala zmienić model w połowie zadania bez utraty historii, co przydaje się, gdy nie chcesz wiązać się z jednym dostawcą.\n\nTo wszystko z najnowszego wydania PrzeglądAI. A przy okazji życzę Ci wesołych, spokojnych świąt i przyszłego roku przynajmniej tak ciekawego jak ten, który właśnie się kończy 🎄",
+      "komentarz": "Pełny przegląd tygodnia w #52 PrzeglądAI: https://przegladai.substack.com/p/wydanie-52-gpt-ada-perplexity-for-engineering-i-czy-koszty-bezpieczenstwa-uratuja-saas",
+      "x": [
+        "Jedna z dużych instytucji finansowych w rok zwiększyła budżet na bezpieczeństwo AI 10 razy. To już połowa jej wydatków na AI.",
+        "Czy to uratuje SaaS? Według Tunguza mniejszym firmom łatwiej będzie kupić narzędzie niż bronić własnego. Włamywacz na serwer cyber_Folks korzystał z agentów AI.",
+        "Do tego GPT-Ada od OpenAI (na start dla wybranych firm) i Perplexity for Engineering ze zmianą modelu w połowie zadania.",
+        "Wesołych świąt i równie ciekawego przyszłego roku! Cały przegląd tygodnia: https://przegladai.substack.com/p/wydanie-52-gpt-ada-perplexity-for-engineering-i-czy-koszty-bezpieczenstwa-uratuja-saas"
+      ],
+      "obrazek": {
+        "wybrany": "okladka",
+        "infografika": {
+          "rodzaj": "liczba",
+          "liczba": "10×",
+          "podpis": "Tyle w rok wzrósł budżet na bezpieczeństwo AI w jednej z dużych instytucji finansowych",
+          "zrodlo": "Goldman Sachs, za tomtunguz.com",
+          "styl": "notatka"
+        },
+        "prompt": "Minimalistyczna ilustracja: na drewnianym biurku leży otwarty laptop zamknięty na zwykłą kłódkę z łańcuszkiem, obok mały świąteczny piernik i kubek herbaty. Ciepłe, naturalne światło, dużo pustej przestrzeni, główny motyw na środku kadru z zapasem na brzegach. Bez tekstu, bez ludzi, bez robotów i hologramów. Format 3:4.",
+        "mem": {
+          "szablon": "Change My Mind",
+          "link": "https://imgflip.com/memegenerator/Change-My-Mind",
+          "podglad": "https://i.imgflip.com/4/24y43o.jpg",
+          "tekst": "tabliczka: Własna aplikacja jest tania tylko do chwili, gdy trzeba jej bronić"
+        },
+        "plik": "../okladka.jpeg",
+        "infografika_plik": "obrazki/glowny.png"
+      },
+      "termin": "2026-12-25 09:30",
+      "fakty": [
+        "10× i połowa wydatków na AI: tomtunguz.com/security-saves-saas (za Goldman Sachs)",
+        "cyber_Folks: Mam Startup, narzędzie ARTEX z agentami AI",
+        "Orlen i Tauron: aioai.pl, AI niepotwierdzone",
+        "GPT-Ada 5×: openai.com/pl-PL/index/voyager",
+        "Perplexity: perplexity.ai blog"
+      ],
+      "publikuj": true,
+      "uwaga_kuby": "[weryfikacja] GPT-Ada: 5× to szacowana wydajność z symulacji, nie zmierzona szybkość; teza o SaaS przypisana Tunguzowi i zawężona do mniejszych firm; cyber_Folks w X: „korzystał z agentów”.",
+      "wynik": {},
+      "weryfikacja": {
+        "id": "glowny",
+        "data": "2026-12-23 16:48",
+        "fakty": [
+          {
+            "fakt": "GPT-Ada w symulacji projektował rdzenie procesora o średnio 5 razy większej szacowanej wydajności niż wzorzec",
+            "gdzie": "linkedin",
+            "status": "potwierdzony",
+            "zrodlo": "https://openai.com/pl-PL/index/voyager/",
+            "link": "https://openai.com/pl-PL/index/voyager/#:~:text=%C5%9Bredni%C4%85%20szacowan%C4%85%20przepustowo%C5%9B%C4%87%20r%C3%B3wn%C4%85",
+            "cytat": "Projekty naszego modelu, które przeszły testy, osiągnęły średnią szacowaną przepustowość równą 5,0-krotności przepustowości rdzenia referencyjnego.",
+            "uwaga": "Poprawione zdanie zgadza się ze źródłem (ponownie sprawdzone). Średnia dotyczy projektów, które przeszły testy; 'wydajność' to szacowana przepustowość (instrukcje na cykl z symulacji razy szacowane taktowanie). Materiał OpenAI o sobie; jedno źródło pierwotne, media tylko je powtarzają, niezależnego pomiaru brak."
+          },
+          {
+            "fakt": "Zdaniem Tunguza mniejszym firmom łatwiej będzie kupić narzędzie, które ktoś zabezpiecza dla tysięcy klientów, niż samemu bronić własnej aplikacji",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://tomtunguz.com/security-saves-saas/",
+            "link": "https://tomtunguz.com/security-saves-saas/#:~:text=They%20will%20prefer%20packaged%20AI%20SaaS",
+            "cytat": "They will prefer packaged AI SaaS, whose security costs are amortized over 10,000 customers.",
+            "uwaga": "Teza przypisana autorowi i zawężona do mniejszych firm, zgodnie ze źródłem (przykłady: dentysta, weterynarz, średnia firma przemysłowa; największe mogą bronić się same). 'Tysiące' wobec 10 000 w źródle jest w porządku. Wpis X ma to samo. To opinia Tunguza, jedno źródło."
+          },
+          {
+            "fakt": "Jedna z dużych instytucji finansowych w rok zwiększyła budżet na bezpieczeństwo AI dziesięciokrotnie (Goldman Sachs, za tomtunguz.com)",
+            "gdzie": "linkedin, x, infografika",
+            "status": "potwierdzony",
+            "zrodlo": "https://tomtunguz.com/security-saves-saas/",
+            "link": "https://tomtunguz.com/security-saves-saas/#:~:text=one%20grew%20its%20AI%20security%20budget",
+            "cytat": "Goldman Sachs interviewed two large financial institutions : one grew its AI security budget 10x year over year",
+            "uwaga": "Drugie źródło: BigGo Finance (https://finance.biggo.com/news/f463750e-4936-443b-8b97-4b0e2d0c8898), ale to omówienie tego samego raportu Goldman Sachs z 23.11.2026 i to z niego korzysta Tunguz. Samego raportu nie udało się otworzyć, więc w praktyce jedno źródło pierwotne. Próba to dwie instytucje; druga planuje w 2027 wzrost budżetu o ok. 25%."
+          },
+          {
+            "fakt": "Ta instytucja przeznacza na bezpieczeństwo AI już połowę wydatków na AI",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://tomtunguz.com/security-saves-saas/",
+            "link": "https://tomtunguz.com/security-saves-saas/#:~:text=security%20now%20takes%2050",
+            "cytat": "security now takes 50% of its total AI spend, mostly on model token fees",
+            "uwaga": "Potwierdza też BigGo Finance (omówienie tego samego raportu Goldman Sachs). Raportu nie widziałem."
+          },
+          {
+            "fakt": "Tomasz Tunguz, inwestor venture capital",
+            "gdzie": "linkedin",
+            "status": "potwierdzony",
+            "zrodlo": "https://tomtunguz.com/about/",
+            "link": "https://tomtunguz.com/about/#:~:text=General%20Partner%20at%20Theory%20Ventures",
+            "cytat": "Tomasz Tunguz is a General Partner at Theory Ventures, where he invests in AI-first software startups.",
+            "uwaga": "Drugie źródło: strona Theory Ventures i profile w wynikach wyszukiwania (TechCrunch)."
+          },
+          {
+            "fakt": "Tunguz pyta, czy koszty bezpieczeństwa uratują SaaS",
+            "gdzie": "linkedin, x, okładka",
+            "status": "potwierdzony",
+            "zrodlo": "https://tomtunguz.com/security-saves-saas/",
+            "link": "https://tomtunguz.com/security-saves-saas/#:~:text=Security%20Saves%20SaaS",
+            "cytat": "Security in the age of AI is more expensive than in the past : can businesses afford it, & could it drive applications to resurge in 2027?",
+            "uwaga": "Tytuł wpisu z 21.12.2026: „Security Saves SaaS?”."
+          },
+          {
+            "fakt": "Włamywacz na serwer cyber_Folks korzystał z agentów AI",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://mamstartup.pl/atak-z-uzyciem-ai-na-infrastrukture-cyber_folks-co-wydarzylo-sie-w-nocy-z-12-na-13-grudnia/",
+            "link": "https://mamstartup.pl/atak-z-uzyciem-ai-na-infrastrukture-cyber_folks-co-wydarzylo-sie-w-nocy-z-12-na-13-grudnia/#:~:text=wskazuj%C4%85%20na%20wykorzystanie%20narz%C4%99dzia%20artex",
+            "cytat": "Zebrane przez zespoły techniczne ślady wskazują na wykorzystanie narzędzia artex, opartego na agentach i subagentach AI",
+            "uwaga": "Drugie źródło: Sekurak (https://sekurak.pl/incydent-wyciek-w-cyberfolks-atak-z-wykorzystaniem-ai/) cytuje ten sam komunikat firmy. To wstępne ustalenia samej cyber_Folks, bez niezależnej weryfikacji; można dodać 'według firmy'. LinkedIn i X mają już to samo brzmienie."
+          },
+          {
+            "fakt": "Niedawno ucierpiały też Orlen i Tauron",
+            "gdzie": "linkedin",
+            "status": "potwierdzony",
+            "zrodlo": "https://aioai.pl/cyberatak-na-orlen-tauron-ai-gawkowski/",
+            "link": "https://aioai.pl/cyberatak-na-orlen-tauron-ai-gawkowski/#:~:text=hakerzy%20zaatakowali%20infrastruktur%C4%99%20Orlenu",
+            "cytat": "W czwartek 17 grudnia 2026 r. hakerzy zaatakowali infrastrukturę Orlenu",
+            "uwaga": "Drugie źródło: Forsal (https://forsal.pl/kraj/aktualnosci/artykuly/11418789,cyberatak-na-orlen-alarm-w-tauronie-to-nie-wszystko.html). W Tauronie 17.12 informowano o możliwym nieuprawnionym dostępie do danych części klientów."
+          },
+          {
+            "fakt": "W sprawie Orlenu i Tauronu nikt nie potwierdził użycia AI",
+            "gdzie": "linkedin",
+            "status": "potwierdzony",
+            "zrodlo": "https://aioai.pl/cyberatak-na-orlen-tauron-ai-gawkowski/",
+            "link": "https://aioai.pl/cyberatak-na-orlen-tauron-ai-gawkowski/#:~:text=ani%20rz%C4%85d%2C%20ani%20obie%20firmy",
+            "cytat": "Jak dotąd ani rząd, ani obie firmy nie potwierdziły publicznie, by w którejkolwiek z tych spraw napastnicy użyli AI.",
+            "uwaga": "Drugie źródło: Forsal („Nie ma jednak potwierdzenia, że sztuczna inteligencja odegrała rolę”). Stan na 23.12; post ma termin 25.12, więc warto rzucić okiem przed publikacją."
+          },
+          {
+            "fakt": "OpenAI pokazało model GPT-Ada",
+            "gdzie": "linkedin, x, okładka",
+            "status": "potwierdzony",
+            "zrodlo": "https://openai.com/pl-PL/index/voyager/",
+            "link": "https://openai.com/pl-PL/index/voyager/#:~:text=nowy%20program%2C%20kt%C3%B3ry%20przybli%C5%BCa%20firmom",
+            "cytat": "Przedstawiamy OpenAI Voyager — nowy program, który przybliża firmom i organizacjom badawczym najnowsze osiągnięcia AI.",
+            "uwaga": "Drugie źródło: Digital Trends (https://www.digitaltrends.com/computing/gpt-ada-can-build-chips-robots-and-games-openai-just-wont-let-you-near-it/)."
+          },
+          {
+            "fakt": "Na start GPT-Ada dostają tylko wybrane firmy",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://www.digitaltrends.com/computing/gpt-ada-can-build-chips-robots-and-games-openai-just-wont-let-you-near-it/",
+            "link": "https://www.digitaltrends.com/computing/gpt-ada-can-build-chips-robots-and-games-openai-just-wont-let-you-near-it/#:~:text=to%20allow%20a%20select%20few%20businesses",
+            "cytat": "OpenAI has introduced a new program called Voyager to allow a select few businesses and academics to use some of its AI models",
+            "uwaga": "Zgodne ze stroną OpenAI. Obok firm dostęp dostają też organizacje badawcze; skrót nie zmienia sensu."
+          },
+          {
+            "fakt": "Perplexity for Engineering pozwala zmienić model w połowie zadania bez utraty historii",
+            "gdzie": "linkedin, x",
+            "status": "potwierdzony",
+            "zrodlo": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+            "link": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering#:~:text=the%20task%20keeps%20its%20history",
+            "cytat": "an engineer can switch to a model from a different provider and the task keeps its history",
+            "uwaga": "Materiał firmy o własnym produkcie. TNW (https://thenextweb.com/news/perplexity-for-engineering-coding-agent-claude-code-codex) opisuje to samo na podstawie zapowiedzi; niezależnych testów nie znalazłem. Cytat ze strony Perplexity pobrany przez WebFetch."
+          },
+          {
+            "fakt": "Spójność: całość",
+            "gdzie": "linkedin, x, infografika, mem, komentarz",
+            "status": "potwierdzony",
+            "zrodlo": "wydania/052/social/posty.json",
+            "link": "",
+            "cytat": "",
+            "uwaga": "Liczby i sens na LinkedIn, w X i na infografice są zgodne; wpisy X mieszczą się w limicie. Poza postem: wydania/052/dane.csv i substack.html nadal mówią o projektach '5 razy szybszych od wzorca', co przeczy źródłu (szacowana przepustowość z symulacji) i poprawionemu postowi."
+          }
+        ]
+      }
+    }
+  ],
+  "_dziennik": [
+    "decyzja:glowny:b8ffd7cc",
+    "temat:t1:fb4a4d31",
+    "temat:t2:0465c587",
+    "temat:t3:c9c7d96b",
+    "temat:t4:94703794",
+    "temat:t5:0ba7492e",
+    "temat:t6:221d9b2f",
+    "temat:t7:1436dd35",
+    "uwaga:glowny:6a08f4d7",
+    "zmiana:glowny:linkedin:886c07af",
+    "zmiana:glowny:x:5140297b"
+  ]
+}
