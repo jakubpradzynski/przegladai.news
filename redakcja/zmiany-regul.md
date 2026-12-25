@@ -378,3 +378,22 @@ Spisane z analizy wydań #29–#38: tytuły, opisy, tagi, priorytety, wstęp, SE
 - wstep.md, seo.md: przykłady #51 — wstęp i SEO pod własny tytuł przyjęte bez zmian; reguły formatu bez zmian (potwierdzone #41–#45).
 - priorytety.md (selekcja): odrzucone duplikaty i wysoko oceniane wpisy o Gemini Agent (VentureBeat), Siri 27.3, eseje bez konkretów; z rezerwy funkcje agentowe i praktyka budowy agentów; kolejność „największy news pierwszy” potwierdzona czwarty raz (na podstawie: 5× odrzucony_top, 2× wybrany_z_rezerwy, 3× zmiana kolejności).
 - Bez zmian reguł „Nie używać” w opisach — żadnej poprawki opisu przez Kubę w #51 (dopisek „[1h 3 min]” w #50 to format Substacka).
+
+## 2026-12-23 — wydanie #52 (preselekcja wpisów ze stron)
+
+- preselekcja.md: nowe „może” dla cyberataków z AI na polskie firmy (z przechyłem na „tak”; 2× wzięte) oraz dla nowych programów czołowych labów i protokołów agentowych (OpenAI Voyager, A2UI). Reguł odrzucenia nie zawężam (żadnego z 255 „nie” Kuba nie wziął). Zaktualizowana tabela skuteczności i przykłady.
+
+## 2026-12-23 — wydanie #51 (Substack)
+
+- Bez zmian reguł: jedyny wpis to przycisk „Zasubskrybuj teraz” z Substacka doklejony do wstępu (artefakt porównania, nie poprawka Kuby).
+
+## 2026-12-23 — wydanie #52
+
+- tagi.md: polski news z polskiego serwisu dostaje sam `Polska` (3× w #52; zastępuje „Nowości, Polska” z #42/#46); przykład narzędzia developerskiego → „Bliżej technologii” (2×).
+- priorytety.md: selekcja #52 (26/30 TOP, z rezerwy polskie newsy i Perplexity) i kolejność.
+- tytuly.md, wstep.md, seo.md: przykłady #52 — własny tytuł Kuby i tekst pod niego.
+
+## 2026-12-23 — wydanie #52 (posty social)
+
+- social.md: tydzień świąteczny — tylko post główny, 0 z 7 tematów wybranych; bez zmian reguł stylu (korekty posta pochodziły z weryfikacji faktów).
+- opisy.md: wyniki z symulacji i tezy autora nazywać wprost (na podstawie: korekta weryfikacji GPT-Ada i SaaS).

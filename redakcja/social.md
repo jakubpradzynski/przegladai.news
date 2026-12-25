@@ -125,6 +125,9 @@ W #48 Kuba z 7 propozycji wybrał 5 (polecone: IPO Anthropic i Sierra; niepoleca
 
 W #50 Kuba z 8 propozycji wybrał 3 polecone (OpenRouter, Ramp, cache Claude'a) i **dodał 2 własne**: Viktora (rundę 100 mln $, już w poście głównym) i teksty o „product builderach”. Pominął Gemini 4 Live, kryptografię, zabawki Amazona, polską komisję AI i rolę inżyniera. **Do publikacji zaznaczył tylko post główny** (z terminem 9:00), a wszystkie pięć pogłębionych zostawił bez publikacji i bez poprawek tekstu — 3. wydanie, w którym opublikowano 1–2 posty (#46, #47, #50). Wniosek: nie ma sensu proponować więcej niż 3–4 postów; wybrane tematy z liczbami (OpenRouter, Ramp, cache) nie wystarczyły, gdy wiele z nich dotyczyło agentów kodujących i kosztów — przy kolejnym wydaniu **zróżnicuj kąty** (jeden post o koszcie, jeden o organizacji pracy, jeden o produkcie/ciekawostce) zamiast trzech o agentach kodujących.
 
+W #52 (wydanie świąteczne, 25.12) Kuba nie wybrał żadnego z 7 tematów i przygotował tylko post główny — tekst przyjął bez poprawek
+stylu (życzenia zamiast pytania na końcu były jednorazową prośbą). Przed świętami i długimi weekendami nie zakładaj postów pogłębionych.
+
 Rzadziej polecamy: czyste premiery modeli z samymi benchmarkami (chyba że jest kąt kosztowy
 albo praktyczny), newsy prawne bez wpływu na codzienną pracę, temat, który był postem w poprzednim tygodniu.
 Każda propozycja ma: **kąt** (jedno zdanie: co Kuba ma do powiedzenia) i **dlaczego** (czemu to zadziała u odbiorców).

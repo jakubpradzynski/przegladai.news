@@ -22,6 +22,7 @@ Zwykłe pobranie (WebFetch) nie zwraca treści — od razu Chrome:
 - theguardian.com, reuters.com — WebFetch nie pobiera, w Chrome treść czyta się w całości (2026-11-05)
 - news.sky.com — blokada Akamai (HTTP 403) dla WebFetch/curl, w Chrome treść czyta się w całości (2026-09-24)
 - livelabs.oracle.com — skrypt i WebFetch dostają timeout albo stronę błędu, w Chrome treść czyta się w całości (2026-12-16)
+- pi.website — HTTP 429 / „Vercel Security Checkpoint” dla WebFetch i curl, w Chrome treść czyta się w całości (2026-12-23)
 
 ## Paywalle
 
@@ -30,6 +31,7 @@ Zwykle za paywallem (tag `Za paywallem`, gdy kluczowa część jest płatna):
 - newsletter.eng-leadership.com — część wydań płatna
 - wsj.com, forbes.com, bloomberg.com, theinformation.com, ft.com
 - reuters.com — czasem
+- washingtonpost.com — HTTP 403 dla WebFetch; w Chrome tylko tytuł i pierwszy akapit (2026-12-23)
 
 ## Trackery w linkach z newsletterów
 

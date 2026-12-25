@@ -41,6 +41,11 @@ albo Polak w roli głównej (np. tekst Jakuba Pachockiego z OpenAI w #37). Łąc
 i z polskiego streszczenia globalnego badania EY (Mam Startup) — tag zostaje, gdy temat dotyczy polskiej firmy,
 instytucji, rynku lub prawa (Trasti, Żabka Jush, Politechnika Lubelska).
 
+**Polski news z polskiego serwisu dostaje sam tag `Polska`** (od #52, 3×: asystent Allegro, ElevenLabs i Kotoba, atak na
+cyber_Folks z Mam Startup) — bez `Nowości i ogłoszenia` ani `Bliżej technologii`, więc trafia do grupy „Tylko Polska”.
+Zastępuje to wcześniejszy zwyczaj „Nowości i ogłoszenia, Polska” dla polskich wdrożeń (#42, #46). Ogłoszenie produktu
+ze źródła pierwotnego firmy (blog ElevenLabs o Lipsync) zachowuje parę `Nowości i ogłoszenia, Polska`.
+
 ### Za paywallem
 **Oznaczenie idzie do pola `Tagi` jako `Za paywallem` (po innych tagach: `Bliżej technologii, Za paywallem`), nie jako dopisek w opisie.**
 W #49 Kuba 2× usunął „ [Za paywallem]” z końca opisu (Pragmatic Engineer o Rampie, Engineering Leadership o Stripe/OpenAI/Spotify)
@@ -71,11 +76,6 @@ Zawsze spacja przed `min` (w #34 było „1h 30min” — to błąd).
 
 _(uzupełnia `ucz-sie` na podstawie dziennika)_
 
-- #46 Tagi (Anthropic roadshow przed IPO): „Nowości i ogłoszenia” → bez tagu — wieści o IPO to biznes/rynek, nie premiera produktu (jak pozostałe wpisy o IPO w grupie „Bez tagu”; 1×).
-- #46 Tagi (RTV Euro AGD, Mam Startup): „Polska” → „Nowości i ogłoszenia, Polska” — wdrożenie nowego agenta w sieci sklepów to ogłoszenie, jak otwarcie centrum w #42 (2×; polskie wdrożenie produktu = „Nowości i ogłoszenia, Polska”).
-
-- #41 Tagi (EmbeddingGemma 2, Google): „Bliżej technologii” → „Nowości i ogłoszenia” — premiera modelu z bloga Google to ogłoszenie, nawet gdy jest developerska i techniczna (1×; przy powtórce: oficjalne premiery modeli z blogów firm zawsze „Nowości”).
-- #41 Tagi (Nolla Derm): „Nowości i ogłoszenia” → bez tagu — materiał z marketingowej strony firmy (AI w medycynie) to ciekawostka, nie oficjalna premiera (1×).
 - #42 Tagi (Decisions API, aioai.pl): „Bliżej technologii, Polska” → „Nowości i ogłoszenia” — premiera API OpenAI to ogłoszenie, a polskie omówienie zagranicznego tematu nie jest „Polską” (2× jak EmbeddingGemma 2 w #41).
 - #42 Tagi (EY CEO Outlook, Mam Startup): „Polska” → bez tagu — globalne badanie 1200 prezesów, polski tylko komentarz i język serwisu.
 - #42 Tagi (Politechnika Lubelska, XYZ): „Polska” → „Nowości i ogłoszenia, Polska” — otwarcie centrum dla przemysłu to ogłoszenie.
@@ -86,3 +86,5 @@ _(uzupełnia `ucz-sie` na podstawie dziennika)_
 - #48 Tagi (Chrome DevTools dla agentów, Google): „Nowości i ogłoszenia” → „Bliżej technologii” — narzędzie czysto developerskie (CLI, audyt Lighthouse, wtyczka do Claude Code) to materiał dla ludzi z branży, nawet gdy ogłasza je Google; reguła „ogłoszenia narzędzi developerskich z technicznym materiałem = Bliżej technologii” (jak ADK dla Kotlina, Antigravity Custom Agents), 1×.
 - #50 Tagi (Agent Muse od Mety w Polsce, xyz.pl): „Nowości i ogłoszenia, Polska” → „Nowości i ogłoszenia” — globalny produkt Meta uruchomiony także w Polsce to nie temat polski; „Polska” tylko gdy polska firma, instytucja, prawo albo polski wątek w roli głównej (2×: #42 polskie omówienie API OpenAI i #50). Przy tym samym newsie Kuba **dodał** „Polska” Viktorowi („Nowości i ogłoszenia, Polska” z viktor.com) — startup założony w Polsce.
 - #50 Tagi (Instagram ogranicza zasięg nieoznaczonych treści AI, TechCrunch): „Nowości i ogłoszenia” → bez tagu — zmiana regulaminu platformy to polityka/zasady, nie premiera produktu (1×).
+- #52 Tagi (Allegro, Kotoba, cyber_Folks — Mam Startup): „Nowości i ogłoszenia, Polska” / „Bliżej technologii, Polska” → „Polska” — 3×, reguła wyżej.
+- #52 Tagi (Perplexity for Engineering): „Nowości i ogłoszenia” → „Bliżej technologii” — ogłoszenie narzędzia czysto developerskiego (agent kodujący) to technologia (2× po Chrome DevTools w #48).

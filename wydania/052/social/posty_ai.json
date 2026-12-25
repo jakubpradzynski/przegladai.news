@@ -1,0 +1,52 @@
+{
+  "numer": 52,
+  "tytul": "Wydanie #52: GPT-Ada, Perplexity for Engineering i czy koszty bezpieczeństwa uratują SaaS?",
+  "posty": [
+    {
+      "id": "glowny",
+      "rodzaj": "glowny",
+      "temat": "Wstęp wydania",
+      "link_newsa": "",
+      "tytul_newsa": "",
+      "kat": "Koszty bezpieczeństwa AI i polskie ataki, na koniec życzenia świąteczne.",
+      "linkedin": "Jedna z dużych instytucji finansowych w rok zwiększyła budżet na bezpieczeństwo AI dziesięciokrotnie i przeznacza na nie już połowę wydatków na AI.\n\nTomasz Tunguz, inwestor venture capital, pyta więc, czy koszty bezpieczeństwa uratują SaaS. Łatwiej kupić narzędzie, które ktoś zabezpiecza dla tysięcy klientów, niż samemu bronić własnej aplikacji. U nas też jest o czym myśleć: włamywacz na serwer cyber_Folks korzystał z agentów AI, a niedawno ucierpiały też Orlen i Tauron (tam użycia AI nikt nie potwierdził).\n\nPoza tym OpenAI pokazało GPT-Ada, który w teście zaprojektował rdzeń procesora średnio 5 razy szybszy od wzorca. Na start dostają go tylko wybrane firmy.\n\nA Perplexity for Engineering pozwala zmienić model w połowie zadania bez utraty historii, co przydaje się, gdy nie chcesz wiązać się z jednym dostawcą.\n\nTo wszystko z najnowszego wydania PrzeglądAI. A przy okazji życzę Ci wesołych, spokojnych świąt i przyszłego roku przynajmniej tak ciekawego jak ten, który właśnie się kończy 🎄",
+      "komentarz": "Pełny przegląd tygodnia w #52 PrzeglądAI: https://przegladai.substack.com/p/wydanie-52-gpt-ada-perplexity-for-engineering-i-czy-koszty-bezpieczenstwa-uratuja-saas",
+      "x": [
+        "Jedna z dużych instytucji finansowych w rok zwiększyła budżet na bezpieczeństwo AI 10 razy. To już połowa jej wydatków na AI.",
+        "Czy to uratuje SaaS? Narzędzie zabezpieczane dla tysięcy klientów bywa prostsze niż samodzielna obrona własnej aplikacji. Na serwer cyber_Folks włamywacz wszedł z pomocą agentów AI.",
+        "Do tego GPT-Ada od OpenAI (na start dla wybranych firm) i Perplexity for Engineering ze zmianą modelu w połowie zadania.",
+        "Wesołych świąt i równie ciekawego przyszłego roku! Cały przegląd tygodnia: https://przegladai.substack.com/p/wydanie-52-gpt-ada-perplexity-for-engineering-i-czy-koszty-bezpieczenstwa-uratuja-saas"
+      ],
+      "obrazek": {
+        "wybrany": "okladka",
+        "infografika": {
+          "rodzaj": "liczba",
+          "liczba": "10×",
+          "podpis": "Tyle w rok wzrósł budżet na bezpieczeństwo AI w jednej z dużych instytucji finansowych",
+          "zrodlo": "Goldman Sachs, za tomtunguz.com",
+          "styl": "notatka"
+        },
+        "prompt": "Minimalistyczna ilustracja: na drewnianym biurku leży otwarty laptop zamknięty na zwykłą kłódkę z łańcuszkiem, obok mały świąteczny piernik i kubek herbaty. Ciepłe, naturalne światło, dużo pustej przestrzeni, główny motyw na środku kadru z zapasem na brzegach. Bez tekstu, bez ludzi, bez robotów i hologramów. Format 3:4.",
+        "mem": {
+          "szablon": "Change My Mind",
+          "link": "https://imgflip.com/memegenerator/Change-My-Mind",
+          "podglad": "https://i.imgflip.com/4/24y43o.jpg",
+          "tekst": "tabliczka: Własna aplikacja jest tania tylko do chwili, gdy trzeba jej bronić"
+        },
+        "plik": "../okladka.jpeg",
+        "infografika_plik": "obrazki/glowny.png"
+      },
+      "termin": "2026-12-25 09:30",
+      "fakty": [
+        "10× i połowa wydatków na AI: tomtunguz.com/security-saves-saas (za Goldman Sachs)",
+        "cyber_Folks: Mam Startup, narzędzie ARTEX z agentami AI",
+        "Orlen i Tauron: aioai.pl, AI niepotwierdzone",
+        "GPT-Ada 5×: openai.com/pl-PL/index/voyager",
+        "Perplexity: perplexity.ai blog"
+      ],
+      "publikuj": true,
+      "uwaga_kuby": "",
+      "wynik": {}
+    }
+  ]
+}
